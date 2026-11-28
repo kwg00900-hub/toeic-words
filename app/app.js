@@ -167,7 +167,7 @@ function renderHome() {
         <div style="padding-top:0"><span>복습</span><span>${plan.due}개</span></div>
         <div><span>새 단어</span><span>${plan.fresh}개</span></div>
         <div style="padding-bottom:18px"><span>예상 시간</span><span>약 ${plan.minutes}분 · 레슨 ${plan.lessons}개</span></div></div>
-        <button class="btn primary" data-act="intro">${st.daily.lessons ? "이어서 학습하기" : "오늘 학습 시작"}</button></div>`
+        <button class="btn primary" data-act="intro">${loadPause() ? "레슨 이어서 하기" : st.daily.lessons ? "이어서 학습하기" : "오늘 학습 시작"}</button></div>`
     : `<div class="card"><p style="font:500 var(--t5);color:var(--grey700);margin-bottom:16px">복습할 단어가 생기면 여기에 알려드릴게요.</p>
         <button class="btn primary" data-act="intro" data-extra="1">새 단어 10개 더 배우기</button></div>`;
   $app.innerHTML = `<div class="screen"><div class="body">
@@ -185,10 +185,10 @@ function renderIntro() {
   const no = st.daily.lessons + 1;
   const total = Math.max(no, st.daily.lessons + plan.lessons);
   $app.innerHTML = `<div class="screen"><div class="navbar"><button class="icon-btn" aria-label="뒤로" data-act="home">${icon("back")}</button></div>
-    <div class="body"><div class="top"><span class="badge blue">레슨 ${no} / ${total}</span><p class="title">단어 ${items.length}개를\n익혀요</p>
-    <p class="sub">${rev && nw ? "쉬운 복습 단어부터 시작해요." : rev ? "복습만 있는 레슨이에요." : "새 단어를 하나씩 소개할게요."}</p></div>
+    <div class="body"><div class="top"><span class="badge blue">레슨 ${no} / ${total}</span><p class="title">${ui.resume ? `남은 단어 ${items.length}개를\n이어서 풀어요` : `단어 ${items.length}개를\n익혀요`}</p>
+    <p class="sub">${ui.resume ? "멈춘 곳부터 이어서 해요." : rev && nw ? "쉬운 복습 단어부터 시작해요." : rev ? "복습만 있는 레슨이에요." : "새 단어를 하나씩 소개할게요."}</p></div>
     <div class="kv"><div><span>복습</span><span>${rev}개</span></div><div><span>새 단어</span><span>${nw}개</span></div><div><span>예상 시간</span><span>약 ${lessonMinutes(items)}분</span></div></div></div>
-    <div class="cta"><button class="btn primary" data-act="start">시작하기</button></div></div>`;
+    <div class="cta"><button class="btn primary" data-act="start">${ui.resume ? "이어서 하기" : "시작하기"}</button></div></div>`;
 }
 
 // ── 05~09 lesson player ──
@@ -204,11 +204,35 @@ function startLesson(items) {
   render();
 }
 
+// An unfinished lesson is kept (same day only) so quitting or closing the app resumes it instead of building a new one.
+const PAUSE_KEY = "toeic-lesson";
+function savePause() {
+  const from = lesson.i + (lesson.cur?.answered ? 1 : 0);
+  if (from >= lesson.steps.length) return localStorage.removeItem(PAUSE_KEY);
+  localStorage.setItem(PAUSE_KEY, JSON.stringify({ day: E.dayKey(Date.now()), steps: lesson.steps.slice(from), total: lesson.total,
+    solved: [...lesson.solved], first: [...lesson.first], claim: [...lesson.claim], isNew: [...lesson.isNew], ms: Date.now() - lesson.started }));
+}
+function loadPause() {
+  try {
+    const p = JSON.parse(localStorage.getItem(PAUSE_KEY));
+    if (p?.day === E.dayKey(Date.now()) && p.steps?.length && p.steps.every((x) => words[x.id - 1])) return p;
+  } catch {}
+  localStorage.removeItem(PAUSE_KEY);
+  return null;
+}
+function resumeLesson(p) {
+  lesson = { steps: p.steps, i: 0, total: p.total, solved: new Set(p.solved), first: new Map(p.first), claim: new Set(p.claim),
+    isNew: new Set(p.isNew), streak: 0, cur: null, started: Date.now() - p.ms };
+  prepStep();
+  render();
+}
+
 function prepStep() {
   const s = lesson.steps[lesson.i];
   lesson.cur = s.kind === "q"
     ? { ...E.makeQuestion(words, words[s.id - 1], s.type), t0: performance.now(), hinted: false, hintsShown: 0, answered: null, played: false }
     : { showDerivs: false };
+  savePause();
 }
 
 function introHtml(w, bar) {
@@ -291,9 +315,11 @@ function lessonAnswer(i) {
     lesson.steps.splice(Math.min(lesson.i + 4, lesson.steps.length), 0, { kind: "q", id, type: "meaning" });
     render();
   }
+  savePause();
 }
 
 function finishLessonUI() {
+  localStorage.removeItem(PAUSE_KEY);
   E.finishLesson(st, Date.now());
   E.logLesson(st, Date.now(), Date.now() - lesson.started);
   save();
@@ -486,6 +512,7 @@ async function importData(file) {
   const now = Object.keys(st.cards).length, n = Object.keys(next.cards).length;
   if (!confirm(`지금 기록(단어 ${now}개)을 파일의 기록(단어 ${n}개)으로 바꿀까요?`)) return;
   localStorage.setItem(`${KEY}-before-import-${Date.now()}`, JSON.stringify(st)); // keep the replaced record
+  localStorage.removeItem(PAUSE_KEY);
   st = next;
   save();
   render();
@@ -504,7 +531,7 @@ const act = {
     lesson = null;
     ui = { view: "home" };
     render();
-    toast("푼 문제까지 저장했어요");
+    toast("멈춘 곳부터 이어서 할 수 있어요");
   },
   home: () => { lesson = null; ui = { view: "home" }; render(); },
   book: () => { ui = { view: "book" }; render(); },
@@ -514,12 +541,20 @@ const act = {
   toggle: ({ id }) => { ui.open = ui.open === +id ? null : +id; render(); },
   sayId: ({ id }) => speak(words[id - 1].word),
   intro: ({ extra }) => {
+    const pause = loadPause();
+    if (pause) {
+      const qs = pause.steps.filter((x) => x.kind === "q").map((x) => x.id);
+      const left = qs.filter((id) => !pause.solved.includes(id));
+      const ids = [...new Set(left.length ? left : qs)];
+      ui = { view: "intro", resume: pause, items: ids.map((id) => ({ id, isNew: pause.isNew.includes(id) })) };
+      return render();
+    }
     const items = E.buildLesson(words, st, Date.now(), { extraNew: extra === "1" });
     if (!items.length) return toast("지금은 새로 배울 단어가 없어요");
     ui = { view: "intro", items };
     render();
   },
-  start: () => startLesson(ui.items),
+  start: () => (ui.resume ? resumeLesson(ui.resume) : startLesson(ui.items)),
   next: () => {
     lesson.i++;
     if (lesson.i >= lesson.steps.length) return finishLessonUI();
