@@ -29,10 +29,10 @@
 [data-theme=dark] .sheet{box-shadow:0 -8px 24px rgba(0,0,0,.4)}
 [data-theme=dark] #island{box-shadow:0 0 0 1px rgba(255,255,255,.08)}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
-html,body{height:100%}
+html,body{position:fixed;inset:0;overflow:hidden} /* the page itself never scrolls or bounces; only .body does */
 body{font-family:var(--font);background:var(--bg);color:var(--grey900);-webkit-font-smoothing:antialiased;overscroll-behavior:none}
 button{font-family:var(--font);color:inherit;cursor:pointer}
-#app{max-width:430px;margin:0 auto;height:100dvh;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px)}
+#app{max-width:430px;margin:0 auto;height:100%;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px)}
 .screen{flex:1;display:flex;flex-direction:column;min-height:0}
 
 .navbar{height:48px;display:flex;align-items:center;gap:12px;padding:0 12px;flex:none}
@@ -43,7 +43,7 @@ button{font-family:var(--font);color:inherit;cursor:pointer}
 .progress .bar{flex:1;height:6px;background:var(--grey100);border-radius:3px;overflow:hidden}
 .progress .bar i{display:block;height:100%;background:var(--blue500);border-radius:3px;transition:width .3s}
 .progress span{font:600 var(--t7);color:var(--grey600);min-width:36px;text-align:right}
-.body{flex:1;padding:0 20px 16px;display:flex;flex-direction:column;overflow-y:auto}
+.body{flex:1;padding:0 20px 16px;display:flex;flex-direction:column;overflow-y:auto;overscroll-behavior:contain}
 .body > *{flex-shrink:0} /* long screens scroll instead of squashing charts */
 .top{padding:24px 0}
 .title{font:700 var(--t2);letter-spacing:-.02em;white-space:pre-line}
@@ -184,4 +184,50 @@ button.row:active{background:var(--greyOpacity100);box-shadow:0 0 0 8px var(--gr
 .opt svg{animation:pop .3s .05s both cubic-bezier(.2,.9,.3,1.6)}
 @keyframes pop{0%{transform:scale(.96)}60%{transform:scale(1.03)}100%{transform:scale(1)}}
 @keyframes shake{0%,100%{transform:none}20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
+
+/* ── 화면 전환 ── */
+#island{view-transition-name:island}
+#toast{view-transition-name:toast}
+.tabbar{view-transition-name:tabbar}
+::view-transition-group(root){animation-duration:.34s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.34s;animation-timing-function:cubic-bezier(.2,.8,.2,1);mix-blend-mode:normal}
+html[data-nav=push]::view-transition-old(root){animation-name:out-left}
+html[data-nav=push]::view-transition-new(root){animation-name:in-right;box-shadow:-8px 0 24px rgba(0,0,0,.12)}
+html[data-nav=back]::view-transition-old(root){animation-name:out-right;z-index:1;box-shadow:-8px 0 24px rgba(0,0,0,.12)}
+html[data-nav=back]::view-transition-new(root){animation-name:in-left}
+html[data-nav=next]::view-transition-old(root){animation-name:glide-out;animation-duration:.22s}
+html[data-nav=next]::view-transition-new(root){animation-name:glide-in;animation-duration:.3s}
+@keyframes in-right{from{transform:translateX(100%)}}
+@keyframes out-left{to{transform:translateX(-28%);opacity:.5}}
+@keyframes out-right{to{transform:translateX(100%)}}
+@keyframes in-left{from{transform:translateX(-28%);opacity:.5}}
+@keyframes glide-in{from{transform:translateX(48px);opacity:0}}
+@keyframes glide-out{to{transform:translateX(-48px);opacity:0}}
+/* View Transitions가 없는 iOS(17 이하)용 */
+.screen.enter-push,.screen.enter-next{animation:glide-in .3s cubic-bezier(.2,.8,.2,1)}
+.screen.enter-back{animation:in-left-soft .3s cubic-bezier(.2,.8,.2,1)}
+@keyframes in-left-soft{from{transform:translateX(-48px);opacity:0}}
+/* 탭 전환: 내용이 차례로 떠오름 */
+.screen.enter-tab .body > *{animation:rise .45s cubic-bezier(.2,.8,.2,1) both}
+.screen.enter-tab .body > :nth-child(2){animation-delay:.04s}
+.screen.enter-tab .body > :nth-child(3){animation-delay:.08s}
+.screen.enter-tab .body > :nth-child(4){animation-delay:.12s}
+.screen.enter-tab .body > :nth-child(5){animation-delay:.16s}
+.screen.enter-tab .body > :nth-child(n+6){animation-delay:.2s}
+@keyframes rise{from{transform:translateY(14px);opacity:0}}
+
+/* ── 화면 안 ── */
+.fresh .bar-track i{animation:grow .7s cubic-bezier(.2,.8,.2,1) both;transform-origin:bottom}
+.fresh .bar-col:nth-child(2) i{animation-delay:.04s}.bar-col:nth-child(3) i{animation-delay:.08s}.bar-col:nth-child(4) i{animation-delay:.12s}
+.bar-col:nth-child(5) i{animation-delay:.16s}.bar-col:nth-child(6) i{animation-delay:.2s}.bar-col:nth-child(7) i{animation-delay:.24s}
+@keyframes grow{from{transform:scaleY(0)}}
+.fresh .cal-cell{animation:fade-in .4s both}
+@keyframes fade-in{from{opacity:0;transform:scale(.8)}}
+.word-detail{animation:rise .25s cubic-bezier(.2,.8,.2,1)}
+.fresh .score{animation:rise .5s cubic-bezier(.2,.8,.2,1.3) both}
+.sheet-wrap{background:rgba(0,0,0,.2);animation:fade-in-bg .2s both}
+@keyframes fade-in-bg{from{background:transparent}}
+.sheet{animation:up .34s cubic-bezier(.2,.9,.3,1.1)}
+.fresh .word{animation:rise .3s cubic-bezier(.2,.8,.2,1)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:0s!important}}
+@media (prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}

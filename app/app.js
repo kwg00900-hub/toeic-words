@@ -353,7 +353,7 @@ function renderResult() {
   }).join("");
   $app.innerHTML = `<div class="screen"><div class="navbar"></div><div class="body">
     <div class="top"><span class="badge blue">레슨 ${ui.no} / ${ui.no + plan.lessons} 완료</span>
-    <p class="score">${ui.ok}<small> / ${ui.total}</small></p><p class="sub">${ui.total}개 중 ${ui.ok}개를 한 번에 맞혔어요.</p></div>
+    <p class="score"><span data-count="${ui.ok}">0</span><small> / ${ui.total}</small></p><p class="sub">${ui.total}개 중 ${ui.ok}개를 한 번에 맞혔어요.</p></div>
     <p class="section-label">${ui.wrong.length ? `다시 볼 단어 ${ui.wrong.length}개` : "틀린 단어 없이 끝냈어요."}</p>${list}</div>
     <div class="cta">${next.length
       ? `<button class="btn primary" data-act="intro">다음 레슨 · 약 ${lessonMinutes(next)}분</button><button class="text-btn full" data-act="home">오늘은 여기까지 할게요</button>`
@@ -607,7 +607,38 @@ document.addEventListener("visibilitychange", () => {
   if (!document.hidden && !lesson && !diag && ["home", "book", "stats"].includes(ui.view)) render();
 });
 
+// ── screen transitions: deeper screen slides in from the right, going back slides out, tabs fade up, questions glide ──
+const DEPTH = { home: 0, book: 0, stats: 0, memory: 1, words: 1, intro: 1, lesson: 2, result: 3 };
+const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
+let lastScreen = null;
 function render() {
+  const [name, sub] = diag ? ["diag", diag.i] : !st.onboarded ? ["onboard", 0] : lesson ? ["lesson", lesson.i] : [ui.view, ui.tier || ""];
+  const id = `${name}:${sub}`;
+  const prev = lastScreen;
+  lastScreen = { name, id };
+  if (!prev || prev.id === id || reduceMotion.matches) return draw(prev?.id !== id);
+  const d0 = DEPTH[prev.name] ?? 1, d1 = DEPTH[name] ?? 1;
+  const nav = prev.name === name ? "next" : d0 === 0 && d1 === 0 ? "tab" : d1 > d0 ? "push" : "back";
+  if (nav === "tab" || !document.startViewTransition) {
+    draw(true);
+    $app.querySelector(".screen")?.classList.add(`enter-${nav}`);
+    return;
+  }
+  document.documentElement.dataset.nav = nav;
+  document.startViewTransition(() => draw(true));
+}
+
+function countUp(el) {
+  const end = +el.dataset.count, t0 = performance.now();
+  const tick = (t) => {
+    const k = Math.min(1, (t - t0) / 700);
+    el.textContent = Math.round(end * (1 - (1 - k) ** 3));
+    if (k < 1) requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+}
+
+function draw(fresh) {
   // toasts sit above the tab bar; elsewhere they would cover the bottom CTA
   if (diag || lesson || !["home", "book", "stats"].includes(ui.view) || !st.onboarded) $toast.classList.remove("show");
   // keep the list where it was when re-rendering the same screen (e.g. opening a word)
@@ -619,7 +650,9 @@ function render() {
   else if (lesson) renderLesson();
   else ({ intro: renderIntro, result: renderResult, book: renderBook, words: renderWords, memory: renderMemory, stats: renderStats }[ui.view] || renderHome)();
   if (keep) $app.querySelector(".body").scrollTop = keep;
+  if (fresh) $app.querySelector(".screen")?.classList.add("fresh"); // entrance animations run once per screen, not on every re-render
   $app.querySelectorAll("[data-w]").forEach((el) => { el.offsetWidth; el.style.width = `${el.dataset.w}%`; });
+  $app.querySelectorAll("[data-count]").forEach(!fresh || reduceMotion.matches ? (el) => { el.textContent = el.dataset.count; } : countUp);
 }
 
 // iOS Safari only shows :active press states when a touch listener exists
