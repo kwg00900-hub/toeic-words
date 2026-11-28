@@ -93,11 +93,16 @@ button{font-family:var(--font);color:inherit;cursor:pointer}
 .row .main p+p{font:400 var(--t7);color:var(--grey600);margin-top:2px}
 .row .state{font:600 var(--t7);display:flex;align-items:center;gap:4px;flex:none}
 .row .state svg{width:16px;height:16px}
+.chev{font:500 20px/1 var(--font);color:var(--grey400);flex:none}
+.word-item+.word-item{border-top:1px solid var(--grey100)}
+.word-detail{padding:0 0 14px}
+.word-detail .ex{font-size:15px;line-height:22px}
 .ok{color:var(--green600)}.doing{color:var(--blue600)}.locked{color:var(--grey500)}
 .mini-bar{height:4px;background:var(--grey100);border-radius:2px;margin-top:8px;overflow:hidden}
 .mini-bar i{display:block;height:100%;background:var(--blue500)}
 .stat{display:flex;gap:12px;margin-top:12px}
-.stat div{flex:1;background:var(--grey50);border-radius:16px;padding:16px}
+.stat > *{flex:1;background:var(--grey50);border-radius:16px;padding:16px;border:0;text-align:left;color:var(--grey900)}
+.stat > button:active{background:var(--grey100)}
 .stat p:first-child{font:500 var(--t7);color:var(--grey600)}
 .stat p+p{font:700 var(--t4);margin-top:4px}
 .tabbar{display:flex;flex:none;border-top:1px solid var(--grey100);padding-bottom:var(--safe-b);background:var(--bg)}

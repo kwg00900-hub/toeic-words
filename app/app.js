@@ -161,7 +161,7 @@ function renderHome() {
   $app.innerHTML = `<div class="screen"><div class="body">
     <div class="top" style="padding-top:20px"><p class="sub" style="margin:0 0 4px;font-size:15px">${streak ? `${streak}일째 공부하고 있어요` : "오늘부터 시작해요"}</p>
     <p class="title t3">${plan.total ? `오늘 공부할 단어 ${plan.total}개` : "오늘 할 일을 다 했어요"}</p></div>${card}
-    <div class="stat"><div><p>기억하고 있는 단어</p><p>${E.rememberedCount(st, now).toLocaleString()}개</p></div><div><p>지금 단계</p><p>${E.TIER_LABEL[stage]}</p></div></div>
+    <div class="stat"><button data-act="memory"><p>기억하고 있는 단어 ›</p><p>${E.rememberedCount(st, now).toLocaleString()}개</p></button><button data-act="book"><p>지금 단계 ›</p><p>${E.TIER_LABEL[stage]}</p></button></div>
     </div>${tabbar("home")}</div>`;
 }
 
@@ -317,13 +317,15 @@ function renderBook() {
   const rows = E.TIERS.map((t) => {
     const p = E.tierProgress(words, st, t);
     const pct = Math.floor(p.ratio * 100);
+    const row = (main, state) => `<button class="row" data-act="tier" data-t="${t}"><div class="main">${main}</div>${state}<span class="chev" aria-hidden="true">›</span></button>`;
     if (!open.has(t)) {
-      return `<button class="row" data-act="locked" data-t="${t}"><div class="main"><p style="color:var(--grey500)">${E.TIER_LABEL[t]}</p><p>${E.unlockRule[t]}</p></div><span class="state locked">${icon("lock")}잠김</span></button>`;
+      return row(`<p style="color:var(--grey500)">${E.TIER_LABEL[t]}</p><p>${E.unlockRule[t]}</p>`, `<span class="state locked">${icon("lock")}잠김</span>`);
     }
     if (p.done === p.total) {
-      return `<div class="row"><div class="main"><p>${E.TIER_LABEL[t]}</p><p>${p.total}개 · ${TIER_SUB[t]}</p></div><span class="state ok">${icon("check")}완료</span></div>`;
+      return row(`<p>${E.TIER_LABEL[t]}</p><p>${p.total}개 · ${TIER_SUB[t]}</p>`, `<span class="state ok">${icon("check")}완료</span>`);
     }
-    return `<div class="row"><div class="main"><p>${E.TIER_LABEL[t]}</p><p>${p.total}개 · ${TIER_SUB[t]} · ${p.done}개 익힘</p><div class="mini-bar"><i style="width:${pct}%"></i></div></div><span class="state doing">${icon("dot")}${pct}%</span></div>`;
+    return row(`<p>${E.TIER_LABEL[t]}</p><p>${p.total}개 · ${TIER_SUB[t]} · ${p.done}개 익힘</p><div class="mini-bar"><i style="width:${pct}%"></i></div>`,
+      `<span class="state doing">${icon("dot")}${pct}%</span>`);
   }).join("");
   $app.innerHTML = `<div class="screen"><div class="body"><div class="top" style="padding-top:20px"><p class="title t3">단어장</p></div>${rows}
     <p class="section-label" style="margin-top:32px">학습 기록 백업</p>
@@ -331,6 +333,62 @@ function renderBook() {
     <button class="row" data-act="importData"><div class="main"><p>기록 불러오기</p><p>내보낸 파일로 지금 기록을 바꿔요</p></div></button>
     <input type="file" id="importFile" accept="application/json,.json" hidden>
     </div>${tabbar("book")}</div>`;
+}
+
+// ── word lists: tier list (from 단어장) and remembered words (from 홈) ──
+function nextReview(due) {
+  const days = Math.round((due - E.startOfDay(Date.now())) / DAY);
+  return days <= 0 ? "오늘 복습" : days === 1 ? "내일 복습" : `${days}일 뒤 복습`;
+}
+
+/** one word row; tapping it opens example, collocations, derivatives and pronunciation in place */
+function wordRow(w, sub, right) {
+  const open = ui.open === w.id;
+  const detail = !open ? "" : `<div class="word-detail">
+    <p class="ex">${bold(w.example)}</p>
+    ${w.collocations.length ? `<p class="pos" style="margin-top:8px">자주 쓰는 표현 · ${esc(w.collocations.join(", "))}</p>` : ""}
+    ${w.derivatives.length ? `<div class="chips">${w.derivatives.map((d) => `<span>${esc(d)}</span>`).join("")}</div>` : ""}
+    <button class="text-btn blue" data-act="sayId" data-id="${w.id}">${icon("speaker")}발음 듣기</button></div>`;
+  return `<div class="word-item"><button class="row" data-act="toggle" data-id="${w.id}" aria-expanded="${open}">
+    <div class="main"><p>${esc(w.word)}</p><p>${esc(sub)}</p></div>${right}</button>${detail}</div>`;
+}
+
+function backBar(to) {
+  return `<div class="navbar"><button class="icon-btn" aria-label="뒤로" data-act="${to}">${icon("back")}</button></div>`;
+}
+
+function renderWords() {
+  const t = ui.tier;
+  const p = E.tierProgress(words, st, t);
+  const locked = !E.openTiers(words, st).has(t);
+  const list = words.filter((w) => w.tier === t).map((w) => {
+    const c = st.cards[w.id];
+    const state = !c ? `<span class="state locked">새 단어</span>`
+      : c.s >= 3 ? `<span class="state ok">${icon("check")}익힘</span>`
+      : `<span class="state doing">${icon("dot")}익히는 중</span>`;
+    return wordRow(w, w.meaning, state);
+  }).join("");
+  $app.innerHTML = `<div class="screen">${backBar("book")}<div class="body">
+    <div class="top" style="padding-top:8px"><p class="title t3">${E.TIER_LABEL[t]}</p><p class="sub">${p.total}개 중 ${p.done}개 익힘 · ${TIER_SUB[t]}</p></div>
+    ${locked ? `<div class="hint" style="margin:0 0 8px;display:flex;gap:8px;align-items:center;background:var(--grey100)"><span style="width:18px;height:18px;display:flex;color:var(--grey500)">${icon("lock")}</span>학습은 ${E.unlockRule[t].replace("열려요", "열려요. 목록은 미리 볼 수 있어요.")}</div>` : ""}
+    ${list}</div></div>`;
+}
+
+function renderMemory() {
+  const now = Date.now();
+  const studied = Object.entries(st.cards).map(([id, c]) => ({ w: words[id - 1], c, r: E.retrievability(c, now) }))
+    .sort((a, b) => a.r - b.r);
+  const list = studied.map(({ w, c, r }) => {
+    const pct = Math.round(r * 100);
+    return wordRow(w, `${E.shortMeaning(w)} · ${nextReview(c.due)}`,
+      `<span class="state" style="color:${pct < 80 ? "var(--red600)" : "var(--grey700)"}">${pct}%</span>`);
+  }).join("");
+  $app.innerHTML = `<div class="screen">${backBar("home")}<div class="body">
+    <div class="top" style="padding-top:8px"><p class="sub" style="margin:0 0 4px;font-size:15px">기억하고 있는 단어</p>
+    <p class="score" style="font-size:40px;line-height:48px">${E.rememberedCount(st, now).toLocaleString()}<small>개</small></p>
+    <p class="sub">공부한 단어 ${studied.length.toLocaleString()}개를 지금 떠올릴 확률로 계산했어요.</p></div>
+    ${studied.length ? `<p class="section-label">잊기 쉬운 단어부터 · 오른쪽 숫자는 떠올릴 확률</p>${list}`
+      : `<p class="sub">아직 공부한 단어가 없어요. 첫 레슨을 끝내면 여기에 쌓여요.</p>`}</div></div>`;
 }
 
 // ── backup ──
@@ -401,7 +459,10 @@ const act = {
   },
   home: () => { lesson = null; ui = { view: "home" }; render(); },
   book: () => { ui = { view: "book" }; render(); },
-  locked: ({ t }) => toast(`${t}단계는 ${E.unlockRule[t]}`, true),
+  tier: ({ t }) => { ui = { view: "words", tier: t, open: null }; render(); },
+  memory: () => { ui = { view: "memory", open: null }; render(); },
+  toggle: ({ id }) => { ui.open = ui.open === +id ? null : +id; render(); },
+  sayId: ({ id }) => speak(words[id - 1].word),
   intro: ({ extra }) => {
     const items = E.buildLesson(words, st, Date.now(), { extraNew: extra === "1" });
     if (!items.length) return toast("지금은 새로 배울 단어가 없어요");
@@ -448,11 +509,17 @@ document.addEventListener("visibilitychange", () => {
 function render() {
   // toasts sit above the tab bar; elsewhere they would cover the bottom CTA
   if (diag || lesson || !["home", "book"].includes(ui.view) || !st.onboarded) $toast.classList.remove("show");
+  // keep the list where it was when re-rendering the same screen (e.g. opening a word)
+  const key = diag || lesson ? null : `${ui.view}:${ui.tier || ""}`;
+  const keep = key && key === lastKey ? $app.querySelector(".body")?.scrollTop : 0;
+  lastKey = key;
   if (diag) renderDiag();
   else if (!st.onboarded) renderOnboard();
   else if (lesson) renderLesson();
-  else ({ intro: renderIntro, result: renderResult, book: renderBook }[ui.view] || renderHome)();
+  else ({ intro: renderIntro, result: renderResult, book: renderBook, words: renderWords, memory: renderMemory }[ui.view] || renderHome)();
+  if (keep) $app.querySelector(".body").scrollTop = keep;
 }
+let lastKey = null;
 
 async function init() {
   st = load();
