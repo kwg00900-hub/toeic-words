@@ -420,3 +420,49 @@ withhold|v|보류하다, 원천 징수하다
 workaround|n|임시 해결책
 working capital|phr|운전 자본
 zealous|adj|열성적인
+contingent liability|n|우발 채무
+contingent worker|n|임시직 근로자, 계약직
+contingency fund|n|비상 자금, 예비비
+subject to alteration|phr|변경될 수 있는
+open to revision|phr|수정의 여지가 있는
+obedience|n|복종, 순종
+abate|v|(강도·문제가) 약해지다, 줄다
+concede|v|(마지못해) 인정하다; 내주다
+deterrent|n|억제 요인
+precedence|n|우선(권)
+concurrent|adj|동시에 일어나는
+deduce|v|추론하다
+in lieu of|phr|~ 대신에
+on the grounds that|phr|~라는 이유로
+without prejudice to|phr|~을 침해하지 않고
+override|v|무효로 하다, ~보다 우선하다
+acquiesce|v|(마지못해) 따르다, 묵인하다
+delineate|v|상세히 기술하다, 윤곽을 그리다
+definitive|adj|최종적인, 확정적인
+warranted|adj|정당한, 타당한
+ambiguity|n|모호함
+exemption|n|면제
+noncompliance|n|불이행, 위반
+ratification|n|비준, 승인
+restitution|n|배상, 반환
+stipulation|n|조항, 규정
+sustainability|n|지속 가능성
+variance|n|차이, 변동
+tenable|adj|(주장이) 옹호될 수 있는
+accountability|n|책임(성)
+indemnity|n|배상(금), 손해 보상
+waiver|n|권리 포기(서), 면제
+attributable to|phr|~에 기인하는
+whereupon|conj|그러자 (곧), 그 결과
+insofar as|phr|~하는 한에서는
+contaminate|v|오염시키다
+unwillingness|n|꺼림, 내키지 않음
+reassurance|n|안심시키는 말, 확언
+enlargement|n|확대, 확장
+bothersome|adj|성가신
+destructive|adj|파괴적인
+transmission|n|전송, 전달
+enlightening|adj|깨우침을 주는, 유익한
+minimally|adv|최소한으로
+impartially|adv|공정하게
+densely|adv|빽빽하게, 밀집하여

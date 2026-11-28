@@ -425,7 +425,7 @@ leak|n;v|누출; 새다
 leave|n;v|휴가; 떠나다, 남기다
 legal|adj|법률의, 합법적인
 liability|n|책임, 부채
-liable|adj|책임이 있는
+liable|adj|책임이 있는(for), ~하기 쉬운(to do)
 lighting|n|조명
 literature|n|문헌, 인쇄물, 문학
 load|n;v|짐, 작업량; 싣다
@@ -855,3 +855,14 @@ unforeseen|adj|예측하지 못한
 unveil|v|공개하다, 발표하다
 vacate|v|비우다
 validity|n|유효성
+in accordance with|phr|~에 따라
+on a trial basis|phr|시험적으로
+initiate|v|시작하다, 착수하다
+owing to|phr|~ 때문에
+personalized|adj|개인 맞춤형의
+spot|v;n|발견하다; 장소
+track|v;n|추적하다; 경로
+contributor|n|기고가; 기부자, 공헌자
+processing|n|처리
+intention|n|의도
+distributor|n|유통업체, 배급업자

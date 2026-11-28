@@ -16,6 +16,11 @@ def rows(path, nfields):
         yield n, parts
 
 
+# ids are what learning records point at, so an existing word keeps its id forever; new words get the next free ids
+old_ids = {}
+if (HERE / "words.json").exists():
+    old_ids = {w["word"].lower(): w["id"] for w in json.loads((HERE / "words.json").read_text(encoding="utf-8"))}
+
 seen, out, dupes = {}, [], []
 for tier in TIERS:
     for n, (word, pos, meaning) in rows(HERE / f"{tier}.txt", 3):
@@ -25,7 +30,17 @@ for tier in TIERS:
             dupes.append(f"{word} ({seen[key]} & {tier})")
             continue
         seen[key] = tier
-        out.append({"id": len(out) + 1, "word": word, "pos": pos, "meaning": meaning, "tier": tier})
+        out.append({"id": old_ids.get(key), "word": word, "pos": pos, "meaning": meaning, "tier": tier})
+
+lost = set(old_ids) - set(seen)
+assert not lost, f"words removed from the lists would orphan learning records: {sorted(lost)[:10]}"
+next_id = max(old_ids.values(), default=0)
+for w in out:
+    if w["id"] is None:
+        next_id += 1
+        w["id"] = next_id
+out.sort(key=lambda w: w["id"])  # the app looks words up as words[id - 1]
+assert [w["id"] for w in out] == list(range(1, len(out) + 1))
 
 by_word = {w["word"].lower(): w for w in out}
 unknown, fixes = [], 0

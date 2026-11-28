@@ -852,3 +852,32 @@ worldwide|adj;adv|전 세계적인; 전 세계에
 wrap|v|포장하다, 싸다
 write-up|n|기사, 보고서
 zone|n|구역
+contingency plan|n|비상 계획
+subject to change|phr|변경될 수 있는
+acre|n|에이커(약 4,047㎡)
+criterion|n|기준 (복수 criteria)
+scrutiny|n|정밀 조사, 면밀한 검토
+pursuant to|phr|~에 따라 (격식)
+deploy|v|배치하다; (자원을) 활용하다
+exacerbate|v|악화시키다
+allegation|n|(증거 없는) 주장, 혐의
+amendment|n|수정(안), 개정
+in the event of|phr|~의 경우에
+hassle|n;v|번거로운 일; 귀찮게 하다
+rigid|adj|엄격한, 융통성 없는
+custom-made|adj|주문 제작한
+tailored|adj|맞춤의, 딱 맞게 만든
+obstruct|v|막다, 방해하다
+pollutant|n|오염 물질
+motive|n|동기
+exhibitor|n|전시 업체, 출품자
+booklet|n|소책자
+amid|prep|~ 가운데, ~ 속에서
+strategic|adj|전략적인
+constructive|adj|건설적인
+routinely|adv|정기적으로, 일상적으로
+persuasive|adj|설득력 있는
+thoughtful|adj|사려 깊은
+evidently|adv|분명히
+harbor|n|항구
+negotiable|adj|협상 가능한

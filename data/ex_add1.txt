@@ -1,0 +1,408 @@
+word|example|collocation|derivatives|meaning_fix
+contingent liability|The auditor listed the lawsuit as a [contingent liability].|-|-|
+contingent worker|The firm hires [contingent workers] during the holiday season.|-|-|
+contingency plan|Every department must prepare a [contingency plan] for power failures.|-|-|
+contingency fund|The repairs were paid for out of the [contingency fund].|-|-|
+subject to change|All prices listed are [subject to change] without notice.|-|-|
+subject to alteration|The tour itinerary is [subject to alteration] due to weather.|-|-|
+open to revision|The draft budget is still [open to revision].|-|-|
+obedience|The policy requires strict [obedience] to safety rules.|-|obey(v); obedient(adj)|
+acre|The new factory sits on fifty [acres] of land.|-|acreage(n)|
+abate|Flights resumed once the storm had [abated].|-|-|
+concede|The manager [conceded] that the deadline was unrealistic.|concede defeat|concession(n)|
+deterrent|Higher fines act as a [deterrent] to late payments.|-|deter(v)|
+precedence|Customer safety takes [precedence] over speed.|take precedence over|precede(v); precedent(n)|
+criterion|Experience is the main [criterion] for selecting a supervisor.|meet the criteria|-|
+concurrent|The two sessions will be [concurrent], so choose one.|-|concurrently(adv)|
+scrutiny|The expense reports came under close [scrutiny].|under scrutiny|scrutinize(v)|
+pursuant to|[Pursuant to] the agreement, payment is due within 30 days.|-|-|
+deduce|From the sales data, we [deduced] that demand was falling.|-|deduction(n)|
+in lieu of|Employees may take extra leave [in lieu of] overtime pay.|-|-|
+on the grounds that|The request was denied [on the grounds that] it was incomplete.|-|-|
+without prejudice to|The offer is made [without prejudice to] your legal rights.|-|-|
+override|The director [overrode] the committee's decision.|-|overriding(adj)|
+in accordance with|Waste must be disposed of [in accordance with] local regulations.|-|-|
+on a trial basis|The new schedule will be introduced [on a trial basis].|-|-|
+initiate|The city [initiated] a review of its parking rules.|initiate a project|initiative(n); initiation(n)|
+deploy|The company [deployed] extra staff to handle the rush.|-|deployment(n)|
+exacerbate|The road closures [exacerbated] the delivery delays.|-|-|
+allegation|The firm denied the [allegations] of overcharging.|deny an allegation|allege(v)|
+amendment|The board approved an [amendment] to the contract.|make an amendment|amend(v)|
+in the event of|[In the event of] a fire, use the stairs.|-|-|
+acquiesce|The supplier finally [acquiesced] to our pricing terms.|acquiesce in; acquiesce to|-|
+delineate|The contract [delineates] each party's responsibilities.|-|delineation(n)|
+definitive|We will announce a [definitive] schedule next week.|-|definitively(adv)|
+warranted|A full investigation is not [warranted] at this time.|-|warrant(v;n)|
+ambiguity|Please remove any [ambiguity] from the instructions.|-|ambiguous(adj)|
+exemption|Small businesses may apply for a tax [exemption].|tax exemption|exempt(adj;v)|
+noncompliance|[Noncompliance] with the rules may result in a fine.|-|comply(v); compliance(n)|
+ratification|The agreement takes effect upon [ratification] by the board.|-|ratify(v)|
+restitution|The court ordered the company to pay [restitution] to customers.|make restitution|-|
+stipulation|The lease includes a [stipulation] against pets.|-|stipulate(v)|
+sustainability|The report focuses on the [sustainability] of our supply chain.|-|sustainable(adj); sustain(v)|
+variance|There is a large [variance] between the forecast and actual sales.|-|vary(v); variation(n)|
+tenable|Their position is no longer [tenable] after the audit.|-|-|
+accountability|The new system increases [accountability] for spending.|-|accountable(adj)|
+indemnity|The policy provides [indemnity] against fire damage.|-|indemnify(v)|
+waiver|Participants must sign a [waiver] before the tour.|sign a waiver|waive(v)|
+due to|The flight was canceled [due to] heavy fog.|-|-|
+owing to|[Owing to] high demand, the item is out of stock.|-|-|
+attributable to|The drop in sales is largely [attributable to] the weather.|-|attribute(v)|
+whereupon|The alarm sounded, [whereupon] everyone left the building.|-|-|
+insofar as|The plan works [insofar as] the budget allows.|-|-|
+hassle|Online check-in saves you the [hassle] of waiting in line.|hassle-free|-|
+rigid|The factory follows a [rigid] production schedule.|rigid rules|rigidly(adv); rigidity(n)|
+exceed the speed limit|Drivers who [exceed the speed limit] will be fined.|-|-|
+in excess of|Orders [in excess of] $100 ship for free.|-|excessive(adj)|
+ask to be reseated|The passenger [asked to be reseated] near the exit.|-|-|
+contend with|Shop owners must [contend with] rising rents.|-|contender(n)|
+compete with|Local stores struggle to [compete with] online retailers.|-|competition(n); competitive(adj)|
+allow for|The schedule [allows for] possible weather delays.|-|-|
+come to an end|The promotion will [come to an end] on Friday.|-|-|
+come to a halt|Production [came to a halt] when the power went out.|-|-|
+place A on standby|The airline [placed the passengers on standby].|-|-|
+keep A satisfied|Fast delivery [keeps our customers satisfied].|-|-|
+keep A informed of B|Please [keep me informed of] any changes to the plan.|-|-|
+be invited to do|All staff [are invited to attend] the year-end party.|-|invitation(n)|
+upon receipt of|Payment is due [upon receipt of] the invoice.|-|-|
+appeal to|The new menu is designed to [appeal to] younger diners.|-|appealing(adj)|
+be fully booked|The hotel [is fully booked] for the conference week.|-|-|
+confirm the appointment|Please call to [confirm the appointment] a day in advance.|-|confirmation(n)|
+be faced with|The company [is faced with] a shortage of skilled workers.|-|-|
+inform A of B|We will [inform you of] the results by e-mail.|-|information(n)|
+notify A of B|The bank will [notify customers of] the new fees.|-|notification(n)|
+advise A of B|Please [advise us of] any change in your address.|-|-|
+custom-made|She ordered a [custom-made] desk for her office.|-|-|
+made to order|All of our suits are [made to order].|-|-|
+personalized|Members receive [personalized] training plans.|personalized service|personalize(v)|
+tailored|We offer programs [tailored] to each client's needs.|tailored to|tailor(v)|
+take A into consideration|We will [take your experience into consideration].|-|-|
+take A into account|The price [takes shipping costs into account].|-|-|
+take advantage of|[Take advantage of] our summer discount.|-|advantageous(adj)|
+handle with care|Fragile items should be [handled with care].|-|-|
+promote A to B|Ms. Lee was [promoted to] regional manager.|-|promotion(n)|
+nominate A as B|The board [nominated Mr. Cho as] its new chair.|-|nomination(n)|
+return a damaged item|You may [return a damaged item] within 14 days.|-|-|
+secure a contract|The firm [secured a contract] with the city.|-|-|
+address a concern|The CEO [addressed concerns] about job cuts.|-|-|
+address an audience|The mayor will [address an audience] of local business owners.|-|-|
+object to|Several residents [objected to] the new parking fees.|-|objection(n)|
+recover from|The tourism industry has [recovered from] the downturn.|-|recovery(n)|
+be intended to do|The workshop [is intended to help] new managers.|-|intention(n)|
+be designed to do|The app [is designed to simplify] expense reports.|-|-|
+be entitled to|Full-time staff [are entitled to] paid holidays.|-|entitlement(n)|
+implement a recycling program|The office will [implement a recycling program] next month.|-|-|
+delegate A to B|Managers should [delegate routine tasks to] their teams.|-|delegation(n)|
+account for|Online sales [account for] 40 percent of revenue.|-|-|
+contribute to|Better lighting [contributed to] higher productivity.|-|contribution(n)|
+look into|Our team will [look into] the billing error.|-|-|
+differ in|The two models [differ in] size and price.|-|difference(n)|
+obstruct|Tall trees [obstruct] the view from the window.|-|obstruction(n)|
+quality control|All products go through strict [quality control].|-|-|
+quality assurance|She works in the [quality assurance] department.|-|-|
+take on|He agreed to [take on] the extra project.|-|-|
+tend to do|Prices [tend to rise] during the holidays.|-|tendency(n)|
+be apt to do|New users [are apt to make] simple errors.|-|-|
+be likely to do|The meeting [is likely to run] late.|-|likelihood(n)|
+have a tendency to do|The printer [has a tendency] to jam.|-|-|
+depending on|Delivery takes two to five days [depending on] location.|-|-|
+compensate for|Higher volume will [compensate for] the lower price.|-|compensation(n)|
+make up for|We worked Saturday to [make up for] lost time.|-|-|
+a detailed description of|The brochure gives [a detailed description of] each room.|-|-|
+be committed to|We [are committed to] reducing waste.|-|commitment(n)|
+be dedicated to|The foundation [is dedicated to] supporting local artists.|-|dedication(n)|
+be supposed to do|The shipment [was supposed to arrive] yesterday.|-|-|
+be due to do|The new store [is due to open] in May.|-|-|
+return A to B|Please [return the keys to] the front desk.|-|-|
+submit A to B|[Submit your expense report to] the accounting team.|-|submission(n)|
+obtain A from B|You can [obtain a parking permit from] the security office.|-|-|
+transfer A to B|She was [transferred to] the Tokyo office.|-|transfer(n)|
+relocate A to B|The company will [relocate its headquarters to] Busan.|-|relocation(n)|
+be present at|All board members must [be present at] the vote.|-|presence(n)|
+be in attendance|More than 300 guests [were in attendance].|-|attendance(n)|
+enroll in|Employees may [enroll in] free language classes.|-|enrollment(n)|
+register for|[Register for] the seminar by June 1.|-|registration(n)|
+sign up for|Over 50 people [signed up for] the tour.|-|-|
+conduct an inspection|Officials will [conduct an inspection] of the factory.|-|inspector(n)|
+undertake an investigation|The agency [undertook an investigation] into the accident.|-|-|
+keep up with|It is hard to [keep up with] changes in technology.|-|-|
+keep pace with|Production cannot [keep pace with] demand.|-|-|
+keep abreast of|Managers must [keep abreast of] market trends.|-|-|
+keep the appointment|If you cannot [keep the appointment], please call us.|-|-|
+be interested in|Anyone who [is interested in] the position should apply.|-|interest(n)|
+in light of|[In light of] the storm, the event was postponed.|-|-|
+operating expense|The company cut its [operating expenses] by 10 percent.|-|-|
+consumer spending|[Consumer spending] rose sharply in December.|-|-|
+publicly accessible facilities|The city plans more [publicly accessible facilities] downtown.|-|-|
+compared with|Sales were up 5 percent [compared with] last year.|-|comparison(n)|
+extended hours|The library will have [extended hours] during exam week.|-|-|
+designated area|Smoking is allowed only in the [designated area].|-|designate(v)|
+recall defective goods|The manufacturer had to [recall defective goods] from stores.|-|-|
+attach A to B|Please [attach a photo to] your application.|-|attachment(n)|
+be allocated to|Extra funds [were allocated to] marketing.|-|allocation(n)|
+be obstructed by|The view [is obstructed by] a new building.|-|obstruction(n)|
+establish a committee|The council voted to [establish a committee] on housing.|-|-|
+chair a committee|Ms. Park will [chair the committee] this year.|-|chairperson(n)|
+in an effort to|[In an effort to] save paper, we print on both sides.|-|-|
+prolonged exposure|[Prolonged exposure] to sunlight may damage the fabric.|-|prolong(v)|
+eagerly awaited|The [eagerly awaited] sequel opens this weekend.|-|-|
+resolve the issue|The technician [resolved the issue] within an hour.|-|resolution(n)|
+subject A to B|All bags will be [subjected to] security checks.|-|-|
+fill A with B|Volunteers [filled the boxes with] donated food.|-|-|
+outstanding payment|Please settle any [outstanding payments] by Friday.|-|-|
+draw on|The author [drew on] her years of experience.|-|-|
+rely on|Many firms [rely on] outside suppliers.|-|reliance(n); reliable(adj)|
+depend on|Our success [depends on] customer feedback.|-|dependence(n)|
+highly anticipated|The [highly anticipated] product sold out in hours.|-|-|
+assume responsibility for|Mr. Han will [assume responsibility for] the project.|-|-|
+be scheduled to do|The train [is scheduled to depart] at 9:15.|-|-|
+continuing rise|The [continuing rise] in fuel costs worries airlines.|-|-|
+provide A with B|We [provide guests with] free breakfast.|-|provision(n)|
+spot|She [spotted] an error in the report.|-|-|
+track|You can [track] your package online.|track record|tracking(n)|
+devote A to B|He [devotes his weekends to] volunteer work.|-|devotion(n)|
+chance of rain|There is a 70 percent [chance of rain] tomorrow.|-|-|
+bring A to a halt|The strike [brought production to a halt].|-|-|
+the majority of|[The majority of] subscribers renewed their plans.|-|-|
+take pleasure in|We [take pleasure in] welcoming you to the team.|-|-|
+until further notice|The pool is closed [until further notice].|-|-|
+be postponed until|The meeting [was postponed until] the following day.|-|postponement(n)|
+in combination with|The drug works best [in combination with] exercise.|-|combine(v)|
+pollutant|The factory reduced the [pollutants] it releases.|-|pollute(v); pollution(n)|
+the remainder of|She will work from home for [the remainder of] the week.|-|-|
+a variety of|The store sells [a variety of] kitchen tools.|-|various(adj); vary(v)|
+under warranty|The laptop is still [under warranty].|-|-|
+participate in|Over 200 firms will [participate in] the trade fair.|-|participation(n)|
+take part in|Everyone is welcome to [take part in] the survey.|-|-|
+institute a new policy|The firm will [institute a new policy] on remote work.|-|institution(n)|
+respond to inquiries|Our staff [respond to inquiries] within 24 hours.|-|response(n)|
+at your earliest convenience|Please reply [at your earliest convenience].|-|-|
+contributor|She is a regular [contributor] to the business magazine.|-|contribute(v); contribution(n)|
+become operational|The new plant will [become operational] next spring.|-|operation(n)|
+expertise in|We need someone with [expertise in] tax law.|-|expert(n)|
+preference for|Customers show a strong [preference for] online booking.|-|prefer(v); preferable(adj)|
+contaminate|The chemicals [contaminated] the water supply.|-|contamination(n)|
+benefit from|Small businesses will [benefit from] the tax cut.|-|beneficial(adj)|
+interest rate|The bank raised its [interest rate] to 4 percent.|-|-|
+be reserved for|These seats [are reserved for] guests of honor.|-|reservation(n)|
+to one's satisfaction|The problem was solved [to the client's satisfaction].|-|satisfaction(n)|
+remove A from B|Please [remove your belongings from] the lockers.|-|removal(n)|
+solicit bids|The city is [soliciting bids] for the bridge project.|-|-|
+win a bid|A local firm [won the bid] to build the stadium.|-|-|
+launch a campaign|The company will [launch a campaign] to promote recycling.|-|-|
+arrange an appointment|Call our office to [arrange an appointment].|-|arrangement(n)|
+alert A to B|The system [alerts users to] suspicious log-ins.|-|-|
+come up with|The team [came up with] a creative solution.|-|-|
+per person|The tour costs $50 [per person].|-|-|
+unwillingness|His [unwillingness] to compromise ended the talks.|-|unwilling(adj)|
+be unwilling to do|The landlord [was unwilling to lower] the rent.|-|-|
+be reluctant to do|Many shoppers [are reluctant to pay] for delivery.|-|reluctance(n)|
+be willing to do|We [are willing to offer] a 10 percent discount.|-|willingness(n)|
+be reimbursed for|Staff will [be reimbursed for] travel expenses.|-|reimbursement(n)|
+processing|Order [processing] takes one business day.|processing fee|process(v;n)|
+proceed with|The council voted to [proceed with] the plan.|-|procedure(n)|
+renew the lease|The café decided to [renew the lease] for two years.|-|renewal(n)|
+compete for|Hundreds of applicants [competed for] the job.|-|-|
+motive|The [motive] behind the merger is to cut costs.|-|motivate(v)|
+intention|We have every [intention] of meeting the deadline.|-|intend(v); intentional(adj)|
+differ from|This year's results [differ from] last year's.|-|different(adj)|
+bill A for B|The hotel [billed the guest for] room service.|-|-|
+customer service representative|A [customer service representative] will call you back.|-|-|
+terminate the contract|Either party may [terminate the contract] with notice.|-|termination(n)|
+energy efficiency|New windows will improve the building's [energy efficiency].|-|efficient(adj)|
+exhibitor|More than 100 [exhibitors] will attend the trade show.|-|exhibit(v;n); exhibition(n)|
+make revisions to|The editor [made revisions to] the final chapter.|-|revise(v)|
+voice concern about|Residents [voiced concern about] the noise.|-|-|
+power outage|The [power outage] lasted three hours.|-|-|
+value|We [value] your feedback.|-|valuable(adj)|
+booklet|A free [booklet] explains the new benefits.|-|-|
+delays in|We apologize for the [delays in] our response.|-|-|
+branch manager|The [branch manager] approved the loan.|-|-|
+make allowances for|The budget [makes allowances for] rising costs.|-|-|
+enforce the regulations|Inspectors [enforce the regulations] strictly.|-|enforcement(n)|
+would rather A than B|I [would rather take] the train than drive.|-|-|
+be appreciative of|We [are appreciative of] your patience.|-|appreciation(n)|
+be grateful for|We [are grateful for] your support.|-|gratitude(n)|
+be advantageous to|The location [is advantageous to] our business.|-|advantage(n)|
+in spite of|[In spite of] the rain, the event was a success.|-|-|
+not A but B|The issue is [not price but quality].|-|-|
+be applicable to|The discount [is applicable to] online orders only.|-|apply(v)|
+be superior to|The new model [is superior to] the old one.|-|superiority(n)|
+reassurance|Customers want [reassurance] that their data is safe.|-|reassure(v)|
+be comparable to|Our prices [are comparable to] those of other stores.|-|compare(v)|
+neither A nor B|[Neither the manager nor] her assistant was available.|-|-|
+be recognized for|The chef [was recognized for] her creative menu.|-|recognition(n)|
+be honored for|He [was honored for] 30 years of service.|-|honor(n)|
+as long as|You may use the room [as long as] you clean up.|-|-|
+both A and B|The job requires [both experience and] creativity.|-|-|
+take measures|The city [took measures] to reduce traffic.|-|-|
+take steps|We are [taking steps] to improve service.|-|-|
+be equipped with|Every room [is equipped with] a projector.|-|equipment(n)|
+be furnished with|The apartment [is furnished with] modern appliances.|-|furniture(n)|
+be outfitted with|The vans [are outfitted with] GPS trackers.|-|-|
+charge A to B|Please [charge the meal to] my room.|-|-|
+compensate A for B|The airline [compensated passengers for] the delay.|-|compensation(n)|
+run the risk of|Late applicants [run the risk of] missing out.|-|-|
+have no intention of|We [have no intention of] raising prices.|-|-|
+keep records of|Please [keep records of] all expenses.|-|-|
+keep track of|This app helps you [keep track of] your spending.|-|-|
+track down|The clerk [tracked down] the missing order.|-|-|
+convert A into B|They [converted the warehouse into] offices.|-|conversion(n)|
+succeed in|She [succeeded in] cutting costs by 20 percent.|-|success(n)|
+incorporate A into B|We [incorporated your suggestions into] the design.|-|incorporation(n)|
+regard A as B|Many [regard him as] the best designer in the firm.|-|-|
+look upon A as B|Staff [look upon the policy as] a step forward.|-|-|
+work shift|The night [work shift] starts at 10 p.m.|-|-|
+be responsive to|The company [is responsive to] customer needs.|-|response(n)|
+be responsible for|Ms. Kim [is responsible for] hiring.|-|responsibility(n)|
+media coverage|The launch received wide [media coverage].|-|-|
+sales figures|Monthly [sales figures] will be released tomorrow.|-|-|
+out of the office|I will be [out of the office] until Monday.|-|-|
+beyond expectations|The event succeeded [beyond expectations].|-|-|
+circulation department|Call the [circulation department] to cancel your subscription.|-|circulate(v)|
+lapse in|The accident was due to a [lapse in] maintenance.|-|-|
+signs of wear|The carpet shows [signs of wear].|-|-|
+performance appraisal|Annual [performance appraisals] are held in December.|-|appraise(v)|
+thanks to|[Thanks to] your help, we finished early.|-|-|
+on account of|The game was delayed [on account of] bad weather.|-|-|
+because of|The road is closed [because of] repairs.|-|-|
+make a complaint|To [make a complaint], please call our hotline.|-|complain(v)|
+opportunities for advancement|The job offers many [opportunities for advancement].|-|advance(v)|
+experiment with|The chef likes to [experiment with] new flavors.|-|experimental(adj)|
+conclusive proof|There is no [conclusive proof] that the plan will work.|-|conclude(v)|
+attend to|I have an urgent matter to [attend to].|-|attention(n)|
+authorized dealership|Buy parts only from an [authorized dealership].|-|authorize(v)|
+regardless of|The fee is the same [regardless of] age.|-|-|
+irrespective of|Everyone is paid equally, [irrespective of] gender.|-|-|
+in place|Safety measures are now [in place].|-|-|
+instead of|Use the stairs [instead of] the elevator.|-|-|
+in place of|Ms. Yoon will speak [in place of] the director.|-|-|
+be accompanied by|The application must [be accompanied by] a résumé.|-|-|
+in addition to|[In addition to] a salary, we offer bonuses.|-|additional(adj)|
+as well as|The hotel has a gym [as well as] a pool.|-|-|
+concern over|There is growing [concern over] rising prices.|-|-|
+anxiety about|Many workers feel [anxiety about] the merger.|-|anxious(adj)|
+on one's way to|I'll pick up coffee [on my way to] work.|-|-|
+without consent|No data may be shared [without consent].|-|consent(v)|
+in a timely manner|Please respond [in a timely manner].|-|timely(adj)|
+enlargement|The [enlargement] of the laboratory will take a year.|-|enlarge(v)|
+congratulate A on B|We [congratulate you on] your promotion.|-|congratulations(n)|
+available for lease|Two floors are [available for lease].|-|-|
+throughout the year|The museum is open [throughout the year].|-|-|
+be hardly worth the cost|The upgrade [is hardly worth the cost].|-|-|
+despite the fact that|[Despite the fact that] it rained, many people came.|-|-|
+qualify for|You may [qualify for] a discount.|-|qualification(n)|
+distributor|The firm is the largest [distributor] of medical supplies.|-|distribute(v); distribution(n)|
+be exchanged for|Gift cards cannot [be exchanged for] cash.|-|exchange(n)|
+in writing|All complaints must be submitted [in writing].|-|-|
+amid|The store opened [amid] increasing competition.|-|-|
+in the midst of|We are [in the midst of] a busy season.|-|-|
+in the middle of|The call came [in the middle of] the meeting.|-|-|
+get through|We need to [get through] this list by noon.|-|-|
+serve as|The lobby will [serve as] a waiting area.|-|-|
+claim the right to|The company [claimed the right to] the property.|-|-|
+conclude with|The festival will [conclude with] a parade.|-|conclusion(n)|
+compare A with B|[Compare this price with] other offers.|-|comparison(n)|
+reflect the opinions of|The new menu [reflects the opinions of] our customers.|-|reflection(n)|
+terms and conditions|Please read the [terms and conditions] carefully.|-|-|
+outstanding balance|Your [outstanding balance] is $120.|-|-|
+be specifically designed for|The chair [is specifically designed for] office use.|-|-|
+be widely recognized as|She [is widely recognized as] a leader in design.|-|-|
+draw a conclusion|It is too early to [draw a conclusion] from the study.|-|-|
+enhance one's reputation|The award will [enhance the company's reputation].|-|enhancement(n)|
+in exchange for|Members get free parking [in exchange for] a yearly fee.|-|-|
+ascribe A to B|He [ascribed his success to] hard work.|-|-|
+in line with|Prices rose [in line with] inflation.|-|-|
+in keeping with|[In keeping with] tradition, the CEO gave a speech.|-|-|
+in compliance with|All work is done [in compliance with] safety rules.|-|comply(v)|
+be ideally suited to|The space [is ideally suited to] small events.|-|-|
+resolve conflicts|The manager helped [resolve conflicts] among the staff.|-|resolution(n)|
+prove to be|The new system [proved to be] reliable.|-|proof(n)|
+be involved in|He [is involved in] several charity projects.|-|involvement(n)|
+allocate resources|We must [allocate resources] carefully.|-|allocation(n)|
+subscription to|She bought a [subscription to] a weekly magazine.|-|subscribe(v); subscriber(n)|
+reach an agreement|The two sides finally [reached an agreement].|-|-|
+at competitive prices|We sell quality goods [at competitive prices].|-|competitive(adj)|
+adversely affect|The strike may [adversely affect] sales.|-|adverse(adj)|
+adhere to|All staff must [adhere to] the dress code.|adhere strictly to|adherence(n)|
+react favorably to|Investors [reacted favorably to] the news.|-|reaction(n)|
+address a problem|We must [address the problem] quickly.|-|-|
+seating capacity|The hall has a [seating capacity] of 500.|-|-|
+strategic|The store is in a [strategic] location.|-|strategy(n); strategically(adv)|
+be compatible with|The software [is compatible with] most devices.|-|compatibility(n)|
+bothersome|The constant noise was [bothersome] to guests.|-|bother(v)|
+professional ethics|The course covers [professional ethics] for accountants.|-|-|
+be eligible for|Full-time staff [are eligible for] bonuses.|-|eligibility(n)|
+constructive|Thank you for your [constructive] feedback.|constructive criticism|construct(v)|
+destructive|The storm was the most [destructive] in years.|-|destroy(v); destruction(n)|
+highly qualified|We hire only [highly qualified] engineers.|-|qualification(n)|
+request for|We received a [request for] more information.|-|-|
+demand for|[Demand for] electric cars is growing.|-|-|
+transmission|The [transmission] of data was interrupted.|-|transmit(v)|
+in the foreseeable future|Prices are unlikely to fall [in the foreseeable future].|-|-|
+be attentive to|Our staff [are attentive to] every detail.|-|attention(n)|
+secure a venue|We need to [secure a venue] for the conference.|-|-|
+routinely|The website is [routinely] updated.|-|routine(n;adj)|
+enlightening|The lecture was truly [enlightening].|-|enlighten(v)|
+thoroughly examine|Auditors will [thoroughly examine] the records.|-|thorough(adj)|
+persuasive|She made a [persuasive] case for the plan.|-|persuade(v)|
+be worth -ing|The museum [is worth visiting].|-|worth(adj)|
+be consistent with|The results [are consistent with] earlier studies.|-|consistency(n)|
+thoughtful|Thank you for the [thoughtful] gift.|-|thought(n)|
+be uncertain about|Many [are uncertain about] the new rules.|-|uncertainty(n)|
+have access to|Only researchers [have access to] the lab.|-|accessible(adj)|
+be based on|The film [is based on] a true story.|-|basis(n)|
+engage in|The two firms will [engage in] talks next week.|-|engagement(n)|
+be related to|Bonuses [are related to] performance.|-|relation(n)|
+prohibit A from -ing|The rules [prohibit customers from smoking] inside.|-|prohibition(n)|
+prevent A from -ing|The fence [prevents animals from entering].|-|prevention(n)|
+refrain from|Please [refrain from] using phones during the show.|-|-|
+abstain from|Two members [abstained from] voting.|-|-|
+set forth|The guidelines [set forth] the steps clearly.|-|-|
+be capable of|The machine [is capable of] printing 50 pages a minute.|-|capability(n)|
+go into effect|The new law will [go into effect] in July.|-|-|
+take effect|The price change will [take effect] next month.|-|-|
+out of date|This map is [out of date].|-|-|
+be reflective of|The prices [are reflective of] the high quality.|-|reflect(v)|
+form a committee|The staff [formed a committee] to plan the party.|-|-|
+under control|The fire is now [under control].|-|-|
+upon request|A copy is available [upon request].|-|-|
+with ease|She handled the situation [with ease].|-|-|
+relating to|Please send all documents [relating to] the case.|-|-|
+be conveniently located|The hotel [is conveniently located] near the station.|-|-|
+generally speaking|[Generally speaking], prices rise in summer.|-|-|
+stay open late|The mall will [stay open late] on Fridays.|-|-|
+minimally|The changes will [minimally] affect users.|-|minimal(adj)|
+impartially|The judges evaluated each entry [impartially].|-|impartial(adj)|
+evidently|[Evidently], the plan was not working.|-|evident(adj)|
+in terms of|[In terms of] price, this option is the best.|-|-|
+in particular|We need staff with sales experience [in particular].|-|particularly(adv)|
+by way of|We traveled to Seoul [by way of] Tokyo.|-|-|
+densely|This is the most [densely] populated area.|-|dense(adj); density(n)|
+harbor|Boats filled the [harbor] for the festival.|-|-|
+at once|Please report any damage [at once].|-|-|
+readily available|Parts are [readily available] online.|-|-|
+receive approval|The plan [received approval] from the board.|-|approve(v)|
+effective immediately|[Effective immediately], all visitors must sign in.|-|-|
+rely heavily on|The region [relies heavily on] tourism.|-|-|
+lead to|The new process [led to] higher productivity.|-|-|
+settle a conflict|A mediator was hired to [settle the conflict].|-|settlement(n)|
+be credited with|She [is credited with] saving the company.|-|credit(n)|
+generate income|The property will [generate income] for years.|-|-|
+be strategically located|The warehouse [is strategically located] near the port.|-|-|
+be sold separately|Batteries [are sold separately].|-|-|
+head a committee|Mr. Ahn will [head the committee].|-|-|
+negotiable|The salary is [negotiable].|-|negotiate(v); negotiation(n)|
+claim a refund|You can [claim a refund] within 30 days.|-|-|
+in favor of|Most members voted [in favor of] the plan.|-|favorable(adj)|
+unforeseen circumstances|The trip was canceled due to [unforeseen circumstances].|-|-|
+broadly speaking|[Broadly speaking], the plan was a success.|-|-|
+prominently display|Stores [prominently display] new products.|-|prominent(adj)|
+along with|Please send your résumé [along with] a cover letter.|-|-|
+contrary to|[Contrary to] expectations, sales rose.|-|-|
+as opposed to|We chose rail [as opposed to] air travel.|-|-|
+apart from|[Apart from] a few complaints, the event went well.|-|-|
+in contrast to|[In contrast to] its rivals, the firm grew fast.|-|contrast(v)|
+in honor of|A dinner was held [in honor of] the retiring director.|-|-|
+gain popularity|The app quickly [gained popularity] among students.|-|popular(adj)|
+walk past|Many people [walk past] the shop every day.|-|-|
