@@ -37368,7 +37368,7 @@
   "word": "exceed the speed limit",
   "pos": "phr",
   "meaning": "제한 속도를 넘다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Drivers who [exceed the speed limit] will be fined.",
   "collocations": [],
   "derivatives": []
@@ -37378,7 +37378,7 @@
   "word": "in excess of",
   "pos": "phr",
   "meaning": "~을 초과하여",
-  "tier": "P1",
+  "tier": "D",
   "example": "Orders [in excess of] $100 ship for free.",
   "collocations": [],
   "derivatives": [
@@ -37390,7 +37390,7 @@
   "word": "ask to be reseated",
   "pos": "phr",
   "meaning": "자리를 바꿔 달라고 요청하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The passenger [asked to be reseated] near the exit.",
   "collocations": [],
   "derivatives": []
@@ -37400,7 +37400,7 @@
   "word": "contend with",
   "pos": "phr",
   "meaning": "~와 겨루다; (어려움과) 씨름하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Shop owners must [contend with] rising rents.",
   "collocations": [],
   "derivatives": [
@@ -37412,7 +37412,7 @@
   "word": "compete with",
   "pos": "phr",
   "meaning": "~와 경쟁하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Local stores struggle to [compete with] online retailers.",
   "collocations": [],
   "derivatives": [
@@ -37425,7 +37425,7 @@
   "word": "allow for",
   "pos": "phr",
   "meaning": "~을 감안하다, 고려하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The schedule [allows for] possible weather delays.",
   "collocations": [],
   "derivatives": []
@@ -37435,7 +37435,7 @@
   "word": "come to an end",
   "pos": "phr",
   "meaning": "끝나다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The promotion will [come to an end] on Friday.",
   "collocations": [],
   "derivatives": []
@@ -37445,7 +37445,7 @@
   "word": "come to a halt",
   "pos": "phr",
   "meaning": "멈추다, 중단되다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Production [came to a halt] when the power went out.",
   "collocations": [],
   "derivatives": []
@@ -37455,7 +37455,7 @@
   "word": "place A on standby",
   "pos": "phr",
   "meaning": "A를 대기 상태로 두다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The airline [placed the passengers on standby].",
   "collocations": [],
   "derivatives": []
@@ -37465,7 +37465,7 @@
   "word": "keep A satisfied",
   "pos": "phr",
   "meaning": "A를 계속 만족시키다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Fast delivery [keeps our customers satisfied].",
   "collocations": [],
   "derivatives": []
@@ -37475,7 +37475,7 @@
   "word": "keep A informed of B",
   "pos": "phr",
   "meaning": "A에게 B를 계속 알려 주다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Please [keep me informed of] any changes to the plan.",
   "collocations": [],
   "derivatives": []
@@ -37485,7 +37485,7 @@
   "word": "be invited to do",
   "pos": "phr",
   "meaning": "~하도록 요청받다",
-  "tier": "P1",
+  "tier": "D",
   "example": "All staff [are invited to attend] the year-end party.",
   "collocations": [],
   "derivatives": [
@@ -37497,7 +37497,7 @@
   "word": "upon receipt of",
   "pos": "phr",
   "meaning": "~을 받는 즉시",
-  "tier": "P1",
+  "tier": "D",
   "example": "Payment is due [upon receipt of] the invoice.",
   "collocations": [],
   "derivatives": []
@@ -37507,7 +37507,7 @@
   "word": "appeal to",
   "pos": "phr",
   "meaning": "~의 마음을 끌다; ~에 호소하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The new menu is designed to [appeal to] younger diners.",
   "collocations": [],
   "derivatives": [
@@ -37519,7 +37519,7 @@
   "word": "be fully booked",
   "pos": "phr",
   "meaning": "예약이 다 차다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The hotel [is fully booked] for the conference week.",
   "collocations": [],
   "derivatives": []
@@ -37529,7 +37529,7 @@
   "word": "confirm the appointment",
   "pos": "phr",
   "meaning": "예약을 확인하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Please call to [confirm the appointment] a day in advance.",
   "collocations": [],
   "derivatives": [
@@ -37541,7 +37541,7 @@
   "word": "be faced with",
   "pos": "phr",
   "meaning": "~에 직면하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The company [is faced with] a shortage of skilled workers.",
   "collocations": [],
   "derivatives": []
@@ -37551,7 +37551,7 @@
   "word": "inform A of B",
   "pos": "phr",
   "meaning": "A에게 B를 알리다",
-  "tier": "P1",
+  "tier": "D",
   "example": "We will [inform you of] the results by e-mail.",
   "collocations": [],
   "derivatives": [
@@ -37563,7 +37563,7 @@
   "word": "notify A of B",
   "pos": "phr",
   "meaning": "A에게 B를 통지하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The bank will [notify customers of] the new fees.",
   "collocations": [],
   "derivatives": [
@@ -37575,7 +37575,7 @@
   "word": "advise A of B",
   "pos": "phr",
   "meaning": "A에게 B를 알리다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Please [advise us of] any change in your address.",
   "collocations": [],
   "derivatives": []
@@ -37585,7 +37585,7 @@
   "word": "made to order",
   "pos": "phr",
   "meaning": "주문에 맞춰 만든",
-  "tier": "P1",
+  "tier": "D",
   "example": "All of our suits are [made to order].",
   "collocations": [],
   "derivatives": []
@@ -37595,7 +37595,7 @@
   "word": "take A into consideration",
   "pos": "phr",
   "meaning": "A를 고려하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "We will [take your experience into consideration].",
   "collocations": [],
   "derivatives": []
@@ -37605,7 +37605,7 @@
   "word": "take A into account",
   "pos": "phr",
   "meaning": "A를 고려하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The price [takes shipping costs into account].",
   "collocations": [],
   "derivatives": []
@@ -37615,7 +37615,7 @@
   "word": "take advantage of",
   "pos": "phr",
   "meaning": "~을 활용하다, 이용하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "[Take advantage of] our summer discount.",
   "collocations": [],
   "derivatives": [
@@ -37627,7 +37627,7 @@
   "word": "handle with care",
   "pos": "phr",
   "meaning": "조심해서 다루다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Fragile items should be [handled with care].",
   "collocations": [],
   "derivatives": []
@@ -37637,7 +37637,7 @@
   "word": "promote A to B",
   "pos": "phr",
   "meaning": "A를 B로 승진시키다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Ms. Lee was [promoted to] regional manager.",
   "collocations": [],
   "derivatives": [
@@ -37649,7 +37649,7 @@
   "word": "nominate A as B",
   "pos": "phr",
   "meaning": "A를 B로 지명하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The board [nominated Mr. Cho as] its new chair.",
   "collocations": [],
   "derivatives": [
@@ -37661,7 +37661,7 @@
   "word": "return a damaged item",
   "pos": "phr",
   "meaning": "손상된 물건을 반품하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "You may [return a damaged item] within 14 days.",
   "collocations": [],
   "derivatives": []
@@ -37671,7 +37671,7 @@
   "word": "secure a contract",
   "pos": "phr",
   "meaning": "계약을 따내다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The firm [secured a contract] with the city.",
   "collocations": [],
   "derivatives": []
@@ -37681,7 +37681,7 @@
   "word": "address a concern",
   "pos": "phr",
   "meaning": "우려를 해결하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The CEO [addressed concerns] about job cuts.",
   "collocations": [],
   "derivatives": []
@@ -37691,7 +37691,7 @@
   "word": "address an audience",
   "pos": "phr",
   "meaning": "청중에게 연설하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The mayor will [address an audience] of local business owners.",
   "collocations": [],
   "derivatives": []
@@ -37701,7 +37701,7 @@
   "word": "object to",
   "pos": "phr",
   "meaning": "~에 반대하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Several residents [objected to] the new parking fees.",
   "collocations": [],
   "derivatives": [
@@ -37713,7 +37713,7 @@
   "word": "recover from",
   "pos": "phr",
   "meaning": "~에서 회복하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The tourism industry has [recovered from] the downturn.",
   "collocations": [],
   "derivatives": [
@@ -37725,7 +37725,7 @@
   "word": "be intended to do",
   "pos": "phr",
   "meaning": "~하기 위한 것이다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The workshop [is intended to help] new managers.",
   "collocations": [],
   "derivatives": [
@@ -37737,7 +37737,7 @@
   "word": "be designed to do",
   "pos": "phr",
   "meaning": "~하도록 만들어지다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The app [is designed to simplify] expense reports.",
   "collocations": [],
   "derivatives": []
@@ -37747,7 +37747,7 @@
   "word": "be entitled to",
   "pos": "phr",
   "meaning": "~을 받을 자격이 있다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Full-time staff [are entitled to] paid holidays.",
   "collocations": [],
   "derivatives": [
@@ -37759,7 +37759,7 @@
   "word": "implement a recycling program",
   "pos": "phr",
   "meaning": "재활용 프로그램을 시행하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The office will [implement a recycling program] next month.",
   "collocations": [],
   "derivatives": []
@@ -37769,7 +37769,7 @@
   "word": "delegate A to B",
   "pos": "phr",
   "meaning": "A를 B에게 위임하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Managers should [delegate routine tasks to] their teams.",
   "collocations": [],
   "derivatives": [
@@ -37781,7 +37781,7 @@
   "word": "account for",
   "pos": "phr",
   "meaning": "(비율을) 차지하다; ~을 설명하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Online sales [account for] 40 percent of revenue.",
   "collocations": [],
   "derivatives": []
@@ -37791,7 +37791,7 @@
   "word": "contribute to",
   "pos": "phr",
   "meaning": "~에 기여하다; ~의 원인이 되다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Better lighting [contributed to] higher productivity.",
   "collocations": [],
   "derivatives": [
@@ -37803,7 +37803,7 @@
   "word": "look into",
   "pos": "phr",
   "meaning": "조사하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Our team will [look into] the billing error.",
   "collocations": [],
   "derivatives": []
@@ -37813,7 +37813,7 @@
   "word": "differ in",
   "pos": "phr",
   "meaning": "~이 서로 다르다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The two models [differ in] size and price.",
   "collocations": [],
   "derivatives": [
@@ -37825,7 +37825,7 @@
   "word": "quality control",
   "pos": "n",
   "meaning": "품질 관리",
-  "tier": "P1",
+  "tier": "D",
   "example": "All products go through strict [quality control].",
   "collocations": [],
   "derivatives": []
@@ -37835,7 +37835,7 @@
   "word": "quality assurance",
   "pos": "n",
   "meaning": "품질 보증",
-  "tier": "P1",
+  "tier": "D",
   "example": "She works in the [quality assurance] department.",
   "collocations": [],
   "derivatives": []
@@ -37845,7 +37845,7 @@
   "word": "take on",
   "pos": "phr",
   "meaning": "(일·책임을) 맡다",
-  "tier": "P1",
+  "tier": "D",
   "example": "He agreed to [take on] the extra project.",
   "collocations": [],
   "derivatives": []
@@ -37855,7 +37855,7 @@
   "word": "tend to do",
   "pos": "phr",
   "meaning": "~하는 경향이 있다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Prices [tend to rise] during the holidays.",
   "collocations": [],
   "derivatives": [
@@ -37867,7 +37867,7 @@
   "word": "be apt to do",
   "pos": "phr",
   "meaning": "~하기 쉽다",
-  "tier": "P1",
+  "tier": "D",
   "example": "New users [are apt to make] simple errors.",
   "collocations": [],
   "derivatives": []
@@ -37877,7 +37877,7 @@
   "word": "be likely to do",
   "pos": "phr",
   "meaning": "~할 것 같다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The meeting [is likely to run] late.",
   "collocations": [],
   "derivatives": [
@@ -37889,7 +37889,7 @@
   "word": "have a tendency to do",
   "pos": "phr",
   "meaning": "~하는 경향이 있다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The printer [has a tendency] to jam.",
   "collocations": [],
   "derivatives": []
@@ -37899,7 +37899,7 @@
   "word": "depending on",
   "pos": "phr",
   "meaning": "~에 따라",
-  "tier": "P1",
+  "tier": "D",
   "example": "Delivery takes two to five days [depending on] location.",
   "collocations": [],
   "derivatives": []
@@ -37909,7 +37909,7 @@
   "word": "compensate for",
   "pos": "phr",
   "meaning": "~을 보상하다; ~을 메우다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Higher volume will [compensate for] the lower price.",
   "collocations": [],
   "derivatives": [
@@ -37921,7 +37921,7 @@
   "word": "make up for",
   "pos": "phr",
   "meaning": "~을 만회하다, 보충하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "We worked Saturday to [make up for] lost time.",
   "collocations": [],
   "derivatives": []
@@ -37931,7 +37931,7 @@
   "word": "a detailed description of",
   "pos": "phr",
   "meaning": "~에 대한 상세한 설명",
-  "tier": "P1",
+  "tier": "D",
   "example": "The brochure gives [a detailed description of] each room.",
   "collocations": [],
   "derivatives": []
@@ -37941,7 +37941,7 @@
   "word": "be committed to",
   "pos": "phr",
   "meaning": "~에 전념하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "We [are committed to] reducing waste.",
   "collocations": [],
   "derivatives": [
@@ -37953,7 +37953,7 @@
   "word": "be dedicated to",
   "pos": "phr",
   "meaning": "~에 헌신하다, 전념하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The foundation [is dedicated to] supporting local artists.",
   "collocations": [],
   "derivatives": [
@@ -37965,7 +37965,7 @@
   "word": "be supposed to do",
   "pos": "phr",
   "meaning": "~하기로 되어 있다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The shipment [was supposed to arrive] yesterday.",
   "collocations": [],
   "derivatives": []
@@ -37975,7 +37975,7 @@
   "word": "be due to do",
   "pos": "phr",
   "meaning": "~할 예정이다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The new store [is due to open] in May.",
   "collocations": [],
   "derivatives": []
@@ -37985,7 +37985,7 @@
   "word": "return A to B",
   "pos": "phr",
   "meaning": "A를 B에 반납하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Please [return the keys to] the front desk.",
   "collocations": [],
   "derivatives": []
@@ -37995,7 +37995,7 @@
   "word": "submit A to B",
   "pos": "phr",
   "meaning": "A를 B에 제출하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "[Submit your expense report to] the accounting team.",
   "collocations": [],
   "derivatives": [
@@ -38007,7 +38007,7 @@
   "word": "obtain A from B",
   "pos": "phr",
   "meaning": "B에게서 A를 얻다",
-  "tier": "P1",
+  "tier": "D",
   "example": "You can [obtain a parking permit from] the security office.",
   "collocations": [],
   "derivatives": []
@@ -38017,7 +38017,7 @@
   "word": "transfer A to B",
   "pos": "phr",
   "meaning": "A를 B로 옮기다, 전근시키다",
-  "tier": "P1",
+  "tier": "D",
   "example": "She was [transferred to] the Tokyo office.",
   "collocations": [],
   "derivatives": [
@@ -38029,7 +38029,7 @@
   "word": "relocate A to B",
   "pos": "phr",
   "meaning": "A를 B로 이전하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The company will [relocate its headquarters to] Busan.",
   "collocations": [],
   "derivatives": [
@@ -38041,7 +38041,7 @@
   "word": "be present at",
   "pos": "phr",
   "meaning": "~에 참석하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "All board members must [be present at] the vote.",
   "collocations": [],
   "derivatives": [
@@ -38053,7 +38053,7 @@
   "word": "be in attendance",
   "pos": "phr",
   "meaning": "참석하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "More than 300 guests [were in attendance].",
   "collocations": [],
   "derivatives": [
@@ -38065,7 +38065,7 @@
   "word": "enroll in",
   "pos": "phr",
   "meaning": "~에 등록하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Employees may [enroll in] free language classes.",
   "collocations": [],
   "derivatives": [
@@ -38077,7 +38077,7 @@
   "word": "register for",
   "pos": "phr",
   "meaning": "~에 등록하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "[Register for] the seminar by June 1.",
   "collocations": [],
   "derivatives": [
@@ -38089,7 +38089,7 @@
   "word": "sign up for",
   "pos": "phr",
   "meaning": "~에 신청하다, 가입하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Over 50 people [signed up for] the tour.",
   "collocations": [],
   "derivatives": []
@@ -38099,7 +38099,7 @@
   "word": "conduct an inspection",
   "pos": "phr",
   "meaning": "점검을 실시하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Officials will [conduct an inspection] of the factory.",
   "collocations": [],
   "derivatives": [
@@ -38111,7 +38111,7 @@
   "word": "undertake an investigation",
   "pos": "phr",
   "meaning": "조사에 착수하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The agency [undertook an investigation] into the accident.",
   "collocations": [],
   "derivatives": []
@@ -38121,7 +38121,7 @@
   "word": "keep up with",
   "pos": "phr",
   "meaning": "~에 뒤처지지 않다",
-  "tier": "P1",
+  "tier": "D",
   "example": "It is hard to [keep up with] changes in technology.",
   "collocations": [],
   "derivatives": []
@@ -38131,7 +38131,7 @@
   "word": "keep pace with",
   "pos": "phr",
   "meaning": "~와 보조를 맞추다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Production cannot [keep pace with] demand.",
   "collocations": [],
   "derivatives": []
@@ -38141,7 +38141,7 @@
   "word": "keep abreast of",
   "pos": "phr",
   "meaning": "(최신 정보를) 계속 파악하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Managers must [keep abreast of] market trends.",
   "collocations": [],
   "derivatives": []
@@ -38151,7 +38151,7 @@
   "word": "keep the appointment",
   "pos": "phr",
   "meaning": "약속을 지키다",
-  "tier": "P1",
+  "tier": "D",
   "example": "If you cannot [keep the appointment], please call us.",
   "collocations": [],
   "derivatives": []
@@ -38161,7 +38161,7 @@
   "word": "be interested in",
   "pos": "phr",
   "meaning": "~에 관심이 있다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Anyone who [is interested in] the position should apply.",
   "collocations": [],
   "derivatives": [
@@ -38173,7 +38173,7 @@
   "word": "in light of",
   "pos": "phr",
   "meaning": "~에 비추어, ~을 고려하여",
-  "tier": "P1",
+  "tier": "D",
   "example": "[In light of] the storm, the event was postponed.",
   "collocations": [],
   "derivatives": []
@@ -38183,7 +38183,7 @@
   "word": "operating expense",
   "pos": "n",
   "meaning": "운영비",
-  "tier": "P1",
+  "tier": "D",
   "example": "The company cut its [operating expenses] by 10 percent.",
   "collocations": [],
   "derivatives": []
@@ -38193,7 +38193,7 @@
   "word": "consumer spending",
   "pos": "n",
   "meaning": "소비자 지출",
-  "tier": "P1",
+  "tier": "D",
   "example": "[Consumer spending] rose sharply in December.",
   "collocations": [],
   "derivatives": []
@@ -38203,7 +38203,7 @@
   "word": "publicly accessible facilities",
   "pos": "phr",
   "meaning": "일반인이 이용할 수 있는 시설",
-  "tier": "P1",
+  "tier": "D",
   "example": "The city plans more [publicly accessible facilities] downtown.",
   "collocations": [],
   "derivatives": []
@@ -38213,7 +38213,7 @@
   "word": "compared with",
   "pos": "phr",
   "meaning": "~와 비교하여",
-  "tier": "P1",
+  "tier": "D",
   "example": "Sales were up 5 percent [compared with] last year.",
   "collocations": [],
   "derivatives": [
@@ -38225,7 +38225,7 @@
   "word": "extended hours",
   "pos": "phr",
   "meaning": "연장 영업시간",
-  "tier": "P1",
+  "tier": "D",
   "example": "The library will have [extended hours] during exam week.",
   "collocations": [],
   "derivatives": []
@@ -38235,7 +38235,7 @@
   "word": "designated area",
   "pos": "phr",
   "meaning": "지정 구역",
-  "tier": "P1",
+  "tier": "D",
   "example": "Smoking is allowed only in the [designated area].",
   "collocations": [],
   "derivatives": [
@@ -38247,7 +38247,7 @@
   "word": "recall defective goods",
   "pos": "phr",
   "meaning": "결함 제품을 회수하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The manufacturer had to [recall defective goods] from stores.",
   "collocations": [],
   "derivatives": []
@@ -38257,7 +38257,7 @@
   "word": "attach A to B",
   "pos": "phr",
   "meaning": "A를 B에 붙이다, 첨부하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Please [attach a photo to] your application.",
   "collocations": [],
   "derivatives": [
@@ -38269,7 +38269,7 @@
   "word": "be allocated to",
   "pos": "phr",
   "meaning": "~에 할당되다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Extra funds [were allocated to] marketing.",
   "collocations": [],
   "derivatives": [
@@ -38281,7 +38281,7 @@
   "word": "be obstructed by",
   "pos": "phr",
   "meaning": "~에 가로막히다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The view [is obstructed by] a new building.",
   "collocations": [],
   "derivatives": [
@@ -38293,7 +38293,7 @@
   "word": "establish a committee",
   "pos": "phr",
   "meaning": "위원회를 설립하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The council voted to [establish a committee] on housing.",
   "collocations": [],
   "derivatives": []
@@ -38303,7 +38303,7 @@
   "word": "chair a committee",
   "pos": "phr",
   "meaning": "위원회 의장을 맡다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Ms. Park will [chair the committee] this year.",
   "collocations": [],
   "derivatives": [
@@ -38315,7 +38315,7 @@
   "word": "in an effort to",
   "pos": "phr",
   "meaning": "~하려는 노력의 일환으로",
-  "tier": "P1",
+  "tier": "D",
   "example": "[In an effort to] save paper, we print on both sides.",
   "collocations": [],
   "derivatives": []
@@ -38325,7 +38325,7 @@
   "word": "prolonged exposure",
   "pos": "phr",
   "meaning": "장기간 노출",
-  "tier": "P1",
+  "tier": "D",
   "example": "[Prolonged exposure] to sunlight may damage the fabric.",
   "collocations": [],
   "derivatives": [
@@ -38337,7 +38337,7 @@
   "word": "eagerly awaited",
   "pos": "phr",
   "meaning": "몹시 기다려 온",
-  "tier": "P1",
+  "tier": "D",
   "example": "The [eagerly awaited] sequel opens this weekend.",
   "collocations": [],
   "derivatives": []
@@ -38347,7 +38347,7 @@
   "word": "resolve the issue",
   "pos": "phr",
   "meaning": "문제를 해결하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The technician [resolved the issue] within an hour.",
   "collocations": [],
   "derivatives": [
@@ -38359,7 +38359,7 @@
   "word": "subject A to B",
   "pos": "phr",
   "meaning": "A가 B를 겪게 하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "All bags will be [subjected to] security checks.",
   "collocations": [],
   "derivatives": []
@@ -38369,7 +38369,7 @@
   "word": "fill A with B",
   "pos": "phr",
   "meaning": "A를 B로 채우다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Volunteers [filled the boxes with] donated food.",
   "collocations": [],
   "derivatives": []
@@ -38379,7 +38379,7 @@
   "word": "outstanding payment",
   "pos": "phr",
   "meaning": "미지급금",
-  "tier": "P1",
+  "tier": "D",
   "example": "Please settle any [outstanding payments] by Friday.",
   "collocations": [],
   "derivatives": []
@@ -38389,7 +38389,7 @@
   "word": "draw on",
   "pos": "phr",
   "meaning": "~에 의지하다, 활용하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The author [drew on] her years of experience.",
   "collocations": [],
   "derivatives": []
@@ -38399,7 +38399,7 @@
   "word": "rely on",
   "pos": "phr",
   "meaning": "~에 의지하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Many firms [rely on] outside suppliers.",
   "collocations": [],
   "derivatives": [
@@ -38412,7 +38412,7 @@
   "word": "depend on",
   "pos": "phr",
   "meaning": "~에 의지하다; ~에 달려 있다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Our success [depends on] customer feedback.",
   "collocations": [],
   "derivatives": [
@@ -38424,7 +38424,7 @@
   "word": "highly anticipated",
   "pos": "phr",
   "meaning": "큰 기대를 모으는",
-  "tier": "P1",
+  "tier": "D",
   "example": "The [highly anticipated] product sold out in hours.",
   "collocations": [],
   "derivatives": []
@@ -38434,7 +38434,7 @@
   "word": "assume responsibility for",
   "pos": "phr",
   "meaning": "~에 대한 책임을 지다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Mr. Han will [assume responsibility for] the project.",
   "collocations": [],
   "derivatives": []
@@ -38444,7 +38444,7 @@
   "word": "be scheduled to do",
   "pos": "phr",
   "meaning": "~할 예정이다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The train [is scheduled to depart] at 9:15.",
   "collocations": [],
   "derivatives": []
@@ -38454,7 +38454,7 @@
   "word": "continuing rise",
   "pos": "phr",
   "meaning": "지속적인 상승",
-  "tier": "P1",
+  "tier": "D",
   "example": "The [continuing rise] in fuel costs worries airlines.",
   "collocations": [],
   "derivatives": []
@@ -38464,7 +38464,7 @@
   "word": "provide A with B",
   "pos": "phr",
   "meaning": "A에게 B를 제공하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "We [provide guests with] free breakfast.",
   "collocations": [],
   "derivatives": [
@@ -38476,7 +38476,7 @@
   "word": "devote A to B",
   "pos": "phr",
   "meaning": "A를 B에 바치다",
-  "tier": "P1",
+  "tier": "D",
   "example": "He [devotes his weekends to] volunteer work.",
   "collocations": [],
   "derivatives": [
@@ -38488,7 +38488,7 @@
   "word": "chance of rain",
   "pos": "phr",
   "meaning": "비 올 확률",
-  "tier": "P1",
+  "tier": "D",
   "example": "There is a 70 percent [chance of rain] tomorrow.",
   "collocations": [],
   "derivatives": []
@@ -38498,7 +38498,7 @@
   "word": "bring A to a halt",
   "pos": "phr",
   "meaning": "A를 중단시키다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The strike [brought production to a halt].",
   "collocations": [],
   "derivatives": []
@@ -38508,7 +38508,7 @@
   "word": "the majority of",
   "pos": "phr",
   "meaning": "~의 대부분",
-  "tier": "P1",
+  "tier": "D",
   "example": "[The majority of] subscribers renewed their plans.",
   "collocations": [],
   "derivatives": []
@@ -38518,7 +38518,7 @@
   "word": "take pleasure in",
   "pos": "phr",
   "meaning": "~을 즐겨 하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "We [take pleasure in] welcoming you to the team.",
   "collocations": [],
   "derivatives": []
@@ -38528,7 +38528,7 @@
   "word": "until further notice",
   "pos": "phr",
   "meaning": "추후 공지가 있을 때까지",
-  "tier": "P1",
+  "tier": "D",
   "example": "The pool is closed [until further notice].",
   "collocations": [],
   "derivatives": []
@@ -38538,7 +38538,7 @@
   "word": "be postponed until",
   "pos": "phr",
   "meaning": "~까지 연기되다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The meeting [was postponed until] the following day.",
   "collocations": [],
   "derivatives": [
@@ -38550,7 +38550,7 @@
   "word": "in combination with",
   "pos": "phr",
   "meaning": "~와 결합하여",
-  "tier": "P1",
+  "tier": "D",
   "example": "The drug works best [in combination with] exercise.",
   "collocations": [],
   "derivatives": [
@@ -38562,7 +38562,7 @@
   "word": "the remainder of",
   "pos": "phr",
   "meaning": "~의 나머지",
-  "tier": "P1",
+  "tier": "D",
   "example": "She will work from home for [the remainder of] the week.",
   "collocations": [],
   "derivatives": []
@@ -38572,7 +38572,7 @@
   "word": "a variety of",
   "pos": "phr",
   "meaning": "다양한",
-  "tier": "P1",
+  "tier": "D",
   "example": "The store sells [a variety of] kitchen tools.",
   "collocations": [],
   "derivatives": [
@@ -38585,7 +38585,7 @@
   "word": "under warranty",
   "pos": "phr",
   "meaning": "보증 기간 중인",
-  "tier": "P1",
+  "tier": "D",
   "example": "The laptop is still [under warranty].",
   "collocations": [],
   "derivatives": []
@@ -38595,7 +38595,7 @@
   "word": "participate in",
   "pos": "phr",
   "meaning": "~에 참가하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Over 200 firms will [participate in] the trade fair.",
   "collocations": [],
   "derivatives": [
@@ -38607,7 +38607,7 @@
   "word": "take part in",
   "pos": "phr",
   "meaning": "~에 참가하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Everyone is welcome to [take part in] the survey.",
   "collocations": [],
   "derivatives": []
@@ -38617,7 +38617,7 @@
   "word": "institute a new policy",
   "pos": "phr",
   "meaning": "새 정책을 도입하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The firm will [institute a new policy] on remote work.",
   "collocations": [],
   "derivatives": [
@@ -38629,7 +38629,7 @@
   "word": "respond to inquiries",
   "pos": "phr",
   "meaning": "문의에 응답하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Our staff [respond to inquiries] within 24 hours.",
   "collocations": [],
   "derivatives": [
@@ -38641,7 +38641,7 @@
   "word": "at your earliest convenience",
   "pos": "phr",
   "meaning": "가급적 빨리, 편하실 때 바로",
-  "tier": "P1",
+  "tier": "D",
   "example": "Please reply [at your earliest convenience].",
   "collocations": [],
   "derivatives": []
@@ -38651,7 +38651,7 @@
   "word": "become operational",
   "pos": "phr",
   "meaning": "가동되기 시작하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The new plant will [become operational] next spring.",
   "collocations": [],
   "derivatives": [
@@ -38663,7 +38663,7 @@
   "word": "expertise in",
   "pos": "phr",
   "meaning": "~에 대한 전문 지식",
-  "tier": "P1",
+  "tier": "D",
   "example": "We need someone with [expertise in] tax law.",
   "collocations": [],
   "derivatives": [
@@ -38675,7 +38675,7 @@
   "word": "preference for",
   "pos": "phr",
   "meaning": "~에 대한 선호",
-  "tier": "P1",
+  "tier": "D",
   "example": "Customers show a strong [preference for] online booking.",
   "collocations": [],
   "derivatives": [
@@ -38688,7 +38688,7 @@
   "word": "benefit from",
   "pos": "phr",
   "meaning": "~로부터 이익을 얻다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Small businesses will [benefit from] the tax cut.",
   "collocations": [],
   "derivatives": [
@@ -38700,7 +38700,7 @@
   "word": "interest rate",
   "pos": "n",
   "meaning": "금리, 이율",
-  "tier": "P1",
+  "tier": "D",
   "example": "The bank raised its [interest rate] to 4 percent.",
   "collocations": [],
   "derivatives": []
@@ -38710,7 +38710,7 @@
   "word": "be reserved for",
   "pos": "phr",
   "meaning": "~을 위해 따로 마련되다",
-  "tier": "P1",
+  "tier": "D",
   "example": "These seats [are reserved for] guests of honor.",
   "collocations": [],
   "derivatives": [
@@ -38722,7 +38722,7 @@
   "word": "to one's satisfaction",
   "pos": "phr",
   "meaning": "~가 만족하도록",
-  "tier": "P1",
+  "tier": "D",
   "example": "The problem was solved [to the client's satisfaction].",
   "collocations": [],
   "derivatives": [
@@ -38734,7 +38734,7 @@
   "word": "remove A from B",
   "pos": "phr",
   "meaning": "B에서 A를 제거하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Please [remove your belongings from] the lockers.",
   "collocations": [],
   "derivatives": [
@@ -38746,7 +38746,7 @@
   "word": "solicit bids",
   "pos": "phr",
   "meaning": "입찰을 요청하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The city is [soliciting bids] for the bridge project.",
   "collocations": [],
   "derivatives": []
@@ -38756,7 +38756,7 @@
   "word": "win a bid",
   "pos": "phr",
   "meaning": "낙찰받다",
-  "tier": "P1",
+  "tier": "D",
   "example": "A local firm [won the bid] to build the stadium.",
   "collocations": [],
   "derivatives": []
@@ -38766,7 +38766,7 @@
   "word": "launch a campaign",
   "pos": "phr",
   "meaning": "캠페인을 시작하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The company will [launch a campaign] to promote recycling.",
   "collocations": [],
   "derivatives": []
@@ -38776,7 +38776,7 @@
   "word": "arrange an appointment",
   "pos": "phr",
   "meaning": "약속을 잡다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Call our office to [arrange an appointment].",
   "collocations": [],
   "derivatives": [
@@ -38788,7 +38788,7 @@
   "word": "alert A to B",
   "pos": "phr",
   "meaning": "A에게 B를 경고하다, 알리다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The system [alerts users to] suspicious log-ins.",
   "collocations": [],
   "derivatives": []
@@ -38798,7 +38798,7 @@
   "word": "come up with",
   "pos": "phr",
   "meaning": "(생각을) 내놓다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The team [came up with] a creative solution.",
   "collocations": [],
   "derivatives": []
@@ -38808,7 +38808,7 @@
   "word": "per person",
   "pos": "phr",
   "meaning": "1인당",
-  "tier": "P1",
+  "tier": "D",
   "example": "The tour costs $50 [per person].",
   "collocations": [],
   "derivatives": []
@@ -38818,7 +38818,7 @@
   "word": "be unwilling to do",
   "pos": "phr",
   "meaning": "~하기를 꺼리다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The landlord [was unwilling to lower] the rent.",
   "collocations": [],
   "derivatives": []
@@ -38828,7 +38828,7 @@
   "word": "be reluctant to do",
   "pos": "phr",
   "meaning": "~하기를 주저하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Many shoppers [are reluctant to pay] for delivery.",
   "collocations": [],
   "derivatives": [
@@ -38840,7 +38840,7 @@
   "word": "be willing to do",
   "pos": "phr",
   "meaning": "기꺼이 ~하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "We [are willing to offer] a 10 percent discount.",
   "collocations": [],
   "derivatives": [
@@ -38852,7 +38852,7 @@
   "word": "be reimbursed for",
   "pos": "phr",
   "meaning": "~을 환급받다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Staff will [be reimbursed for] travel expenses.",
   "collocations": [],
   "derivatives": [
@@ -38864,7 +38864,7 @@
   "word": "proceed with",
   "pos": "phr",
   "meaning": "~을 계속 진행하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The council voted to [proceed with] the plan.",
   "collocations": [],
   "derivatives": [
@@ -38876,7 +38876,7 @@
   "word": "renew the lease",
   "pos": "phr",
   "meaning": "임대 계약을 갱신하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The café decided to [renew the lease] for two years.",
   "collocations": [],
   "derivatives": [
@@ -38888,7 +38888,7 @@
   "word": "compete for",
   "pos": "phr",
   "meaning": "~을 두고 경쟁하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Hundreds of applicants [competed for] the job.",
   "collocations": [],
   "derivatives": []
@@ -38898,7 +38898,7 @@
   "word": "differ from",
   "pos": "phr",
   "meaning": "~와 다르다",
-  "tier": "P1",
+  "tier": "D",
   "example": "This year's results [differ from] last year's.",
   "collocations": [],
   "derivatives": [
@@ -38910,7 +38910,7 @@
   "word": "bill A for B",
   "pos": "phr",
   "meaning": "A에게 B의 비용을 청구하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The hotel [billed the guest for] room service.",
   "collocations": [],
   "derivatives": []
@@ -38920,7 +38920,7 @@
   "word": "customer service representative",
   "pos": "n",
   "meaning": "고객 서비스 담당자",
-  "tier": "P1",
+  "tier": "D",
   "example": "A [customer service representative] will call you back.",
   "collocations": [],
   "derivatives": []
@@ -38930,7 +38930,7 @@
   "word": "terminate the contract",
   "pos": "phr",
   "meaning": "계약을 해지하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Either party may [terminate the contract] with notice.",
   "collocations": [],
   "derivatives": [
@@ -38942,7 +38942,7 @@
   "word": "energy efficiency",
   "pos": "n",
   "meaning": "에너지 효율",
-  "tier": "P1",
+  "tier": "D",
   "example": "New windows will improve the building's [energy efficiency].",
   "collocations": [],
   "derivatives": [
@@ -38954,7 +38954,7 @@
   "word": "make revisions to",
   "pos": "phr",
   "meaning": "~을 수정하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The editor [made revisions to] the final chapter.",
   "collocations": [],
   "derivatives": [
@@ -38966,7 +38966,7 @@
   "word": "voice concern about",
   "pos": "phr",
   "meaning": "~에 대해 우려를 표하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Residents [voiced concern about] the noise.",
   "collocations": [],
   "derivatives": []
@@ -38976,7 +38976,7 @@
   "word": "power outage",
   "pos": "n",
   "meaning": "정전",
-  "tier": "P1",
+  "tier": "D",
   "example": "The [power outage] lasted three hours.",
   "collocations": [],
   "derivatives": []
@@ -38986,7 +38986,7 @@
   "word": "delays in",
   "pos": "phr",
   "meaning": "~의 지연",
-  "tier": "P1",
+  "tier": "D",
   "example": "We apologize for the [delays in] our response.",
   "collocations": [],
   "derivatives": []
@@ -38996,7 +38996,7 @@
   "word": "branch manager",
   "pos": "n",
   "meaning": "지점장",
-  "tier": "P1",
+  "tier": "D",
   "example": "The [branch manager] approved the loan.",
   "collocations": [],
   "derivatives": []
@@ -39006,7 +39006,7 @@
   "word": "make allowances for",
   "pos": "phr",
   "meaning": "~을 감안하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The budget [makes allowances for] rising costs.",
   "collocations": [],
   "derivatives": []
@@ -39016,7 +39016,7 @@
   "word": "enforce the regulations",
   "pos": "phr",
   "meaning": "규정을 시행하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Inspectors [enforce the regulations] strictly.",
   "collocations": [],
   "derivatives": [
@@ -39028,7 +39028,7 @@
   "word": "would rather A than B",
   "pos": "phr",
   "meaning": "B하느니 차라리 A하겠다",
-  "tier": "P1",
+  "tier": "D",
   "example": "I [would rather take] the train than drive.",
   "collocations": [],
   "derivatives": []
@@ -39038,7 +39038,7 @@
   "word": "be appreciative of",
   "pos": "phr",
   "meaning": "~에 감사하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "We [are appreciative of] your patience.",
   "collocations": [],
   "derivatives": [
@@ -39050,7 +39050,7 @@
   "word": "be grateful for",
   "pos": "phr",
   "meaning": "~에 감사하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "We [are grateful for] your support.",
   "collocations": [],
   "derivatives": [
@@ -39062,7 +39062,7 @@
   "word": "be advantageous to",
   "pos": "phr",
   "meaning": "~에 유리하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The location [is advantageous to] our business.",
   "collocations": [],
   "derivatives": [
@@ -39074,7 +39074,7 @@
   "word": "in spite of",
   "pos": "phr",
   "meaning": "~에도 불구하고",
-  "tier": "P1",
+  "tier": "D",
   "example": "[In spite of] the rain, the event was a success.",
   "collocations": [],
   "derivatives": []
@@ -39084,7 +39084,7 @@
   "word": "not A but B",
   "pos": "phr",
   "meaning": "A가 아니라 B",
-  "tier": "P1",
+  "tier": "D",
   "example": "The issue is [not price but quality].",
   "collocations": [],
   "derivatives": []
@@ -39094,7 +39094,7 @@
   "word": "be applicable to",
   "pos": "phr",
   "meaning": "~에 적용되다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The discount [is applicable to] online orders only.",
   "collocations": [],
   "derivatives": [
@@ -39106,7 +39106,7 @@
   "word": "be superior to",
   "pos": "phr",
   "meaning": "~보다 뛰어나다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The new model [is superior to] the old one.",
   "collocations": [],
   "derivatives": [
@@ -39118,7 +39118,7 @@
   "word": "be comparable to",
   "pos": "phr",
   "meaning": "~에 필적하다, ~와 비슷하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Our prices [are comparable to] those of other stores.",
   "collocations": [],
   "derivatives": [
@@ -39130,7 +39130,7 @@
   "word": "neither A nor B",
   "pos": "phr",
   "meaning": "A도 B도 아닌",
-  "tier": "P1",
+  "tier": "D",
   "example": "[Neither the manager nor] her assistant was available.",
   "collocations": [],
   "derivatives": []
@@ -39140,7 +39140,7 @@
   "word": "be recognized for",
   "pos": "phr",
   "meaning": "~로 인정받다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The chef [was recognized for] her creative menu.",
   "collocations": [],
   "derivatives": [
@@ -39152,7 +39152,7 @@
   "word": "be honored for",
   "pos": "phr",
   "meaning": "~로 표창받다",
-  "tier": "P1",
+  "tier": "D",
   "example": "He [was honored for] 30 years of service.",
   "collocations": [],
   "derivatives": [
@@ -39164,7 +39164,7 @@
   "word": "as long as",
   "pos": "phr",
   "meaning": "~하는 한",
-  "tier": "P1",
+  "tier": "D",
   "example": "You may use the room [as long as] you clean up.",
   "collocations": [],
   "derivatives": []
@@ -39174,7 +39174,7 @@
   "word": "both A and B",
   "pos": "phr",
   "meaning": "A와 B 둘 다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The job requires [both experience and] creativity.",
   "collocations": [],
   "derivatives": []
@@ -39184,7 +39184,7 @@
   "word": "take measures",
   "pos": "phr",
   "meaning": "조치를 취하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The city [took measures] to reduce traffic.",
   "collocations": [],
   "derivatives": []
@@ -39194,7 +39194,7 @@
   "word": "take steps",
   "pos": "phr",
   "meaning": "조치를 취하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "We are [taking steps] to improve service.",
   "collocations": [],
   "derivatives": []
@@ -39204,7 +39204,7 @@
   "word": "be equipped with",
   "pos": "phr",
   "meaning": "~을 갖추고 있다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Every room [is equipped with] a projector.",
   "collocations": [],
   "derivatives": [
@@ -39216,7 +39216,7 @@
   "word": "be furnished with",
   "pos": "phr",
   "meaning": "~이 비치되어 있다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The apartment [is furnished with] modern appliances.",
   "collocations": [],
   "derivatives": [
@@ -39228,7 +39228,7 @@
   "word": "be outfitted with",
   "pos": "phr",
   "meaning": "~을 갖추고 있다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The vans [are outfitted with] GPS trackers.",
   "collocations": [],
   "derivatives": []
@@ -39238,7 +39238,7 @@
   "word": "charge A to B",
   "pos": "phr",
   "meaning": "A를 B 앞으로 청구하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Please [charge the meal to] my room.",
   "collocations": [],
   "derivatives": []
@@ -39248,7 +39248,7 @@
   "word": "compensate A for B",
   "pos": "phr",
   "meaning": "A에게 B를 보상하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The airline [compensated passengers for] the delay.",
   "collocations": [],
   "derivatives": [
@@ -39260,7 +39260,7 @@
   "word": "run the risk of",
   "pos": "phr",
   "meaning": "~할 위험을 무릅쓰다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Late applicants [run the risk of] missing out.",
   "collocations": [],
   "derivatives": []
@@ -39270,7 +39270,7 @@
   "word": "have no intention of",
   "pos": "phr",
   "meaning": "~할 의향이 없다",
-  "tier": "P1",
+  "tier": "D",
   "example": "We [have no intention of] raising prices.",
   "collocations": [],
   "derivatives": []
@@ -39280,7 +39280,7 @@
   "word": "keep records of",
   "pos": "phr",
   "meaning": "~을 기록해 두다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Please [keep records of] all expenses.",
   "collocations": [],
   "derivatives": []
@@ -39290,7 +39290,7 @@
   "word": "keep track of",
   "pos": "phr",
   "meaning": "~을 계속 파악하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "This app helps you [keep track of] your spending.",
   "collocations": [],
   "derivatives": []
@@ -39300,7 +39300,7 @@
   "word": "track down",
   "pos": "phr",
   "meaning": "찾아내다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The clerk [tracked down] the missing order.",
   "collocations": [],
   "derivatives": []
@@ -39310,7 +39310,7 @@
   "word": "convert A into B",
   "pos": "phr",
   "meaning": "A를 B로 바꾸다",
-  "tier": "P1",
+  "tier": "D",
   "example": "They [converted the warehouse into] offices.",
   "collocations": [],
   "derivatives": [
@@ -39322,7 +39322,7 @@
   "word": "succeed in",
   "pos": "phr",
   "meaning": "~에 성공하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "She [succeeded in] cutting costs by 20 percent.",
   "collocations": [],
   "derivatives": [
@@ -39334,7 +39334,7 @@
   "word": "incorporate A into B",
   "pos": "phr",
   "meaning": "A를 B에 포함시키다",
-  "tier": "P1",
+  "tier": "D",
   "example": "We [incorporated your suggestions into] the design.",
   "collocations": [],
   "derivatives": [
@@ -39346,7 +39346,7 @@
   "word": "regard A as B",
   "pos": "phr",
   "meaning": "A를 B로 여기다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Many [regard him as] the best designer in the firm.",
   "collocations": [],
   "derivatives": []
@@ -39356,7 +39356,7 @@
   "word": "look upon A as B",
   "pos": "phr",
   "meaning": "A를 B로 여기다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Staff [look upon the policy as] a step forward.",
   "collocations": [],
   "derivatives": []
@@ -39366,7 +39366,7 @@
   "word": "work shift",
   "pos": "n",
   "meaning": "근무 교대 (시간)",
-  "tier": "P1",
+  "tier": "D",
   "example": "The night [work shift] starts at 10 p.m.",
   "collocations": [],
   "derivatives": []
@@ -39376,7 +39376,7 @@
   "word": "be responsive to",
   "pos": "phr",
   "meaning": "~에 잘 반응하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The company [is responsive to] customer needs.",
   "collocations": [],
   "derivatives": [
@@ -39388,7 +39388,7 @@
   "word": "be responsible for",
   "pos": "phr",
   "meaning": "~을 책임지다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Ms. Kim [is responsible for] hiring.",
   "collocations": [],
   "derivatives": [
@@ -39400,7 +39400,7 @@
   "word": "media coverage",
   "pos": "n",
   "meaning": "언론 보도",
-  "tier": "P1",
+  "tier": "D",
   "example": "The launch received wide [media coverage].",
   "collocations": [],
   "derivatives": []
@@ -39410,7 +39410,7 @@
   "word": "sales figures",
   "pos": "n",
   "meaning": "판매 수치",
-  "tier": "P1",
+  "tier": "D",
   "example": "Monthly [sales figures] will be released tomorrow.",
   "collocations": [],
   "derivatives": []
@@ -39420,7 +39420,7 @@
   "word": "out of the office",
   "pos": "phr",
   "meaning": "부재중인, 사무실에 없는",
-  "tier": "P1",
+  "tier": "D",
   "example": "I will be [out of the office] until Monday.",
   "collocations": [],
   "derivatives": []
@@ -39430,7 +39430,7 @@
   "word": "beyond expectations",
   "pos": "phr",
   "meaning": "기대 이상으로",
-  "tier": "P1",
+  "tier": "D",
   "example": "The event succeeded [beyond expectations].",
   "collocations": [],
   "derivatives": []
@@ -39440,7 +39440,7 @@
   "word": "circulation department",
   "pos": "n",
   "meaning": "(신문·잡지) 판매부",
-  "tier": "P1",
+  "tier": "D",
   "example": "Call the [circulation department] to cancel your subscription.",
   "collocations": [],
   "derivatives": [
@@ -39452,7 +39452,7 @@
   "word": "lapse in",
   "pos": "phr",
   "meaning": "~에서의 실수, 소홀",
-  "tier": "P1",
+  "tier": "D",
   "example": "The accident was due to a [lapse in] maintenance.",
   "collocations": [],
   "derivatives": []
@@ -39462,7 +39462,7 @@
   "word": "signs of wear",
   "pos": "phr",
   "meaning": "마모 흔적",
-  "tier": "P1",
+  "tier": "D",
   "example": "The carpet shows [signs of wear].",
   "collocations": [],
   "derivatives": []
@@ -39472,7 +39472,7 @@
   "word": "performance appraisal",
   "pos": "n",
   "meaning": "인사 고과, 업무 평가",
-  "tier": "P1",
+  "tier": "D",
   "example": "Annual [performance appraisals] are held in December.",
   "collocations": [],
   "derivatives": [
@@ -39484,7 +39484,7 @@
   "word": "thanks to",
   "pos": "phr",
   "meaning": "~ 덕분에",
-  "tier": "P1",
+  "tier": "D",
   "example": "[Thanks to] your help, we finished early.",
   "collocations": [],
   "derivatives": []
@@ -39494,7 +39494,7 @@
   "word": "on account of",
   "pos": "phr",
   "meaning": "~ 때문에",
-  "tier": "P1",
+  "tier": "D",
   "example": "The game was delayed [on account of] bad weather.",
   "collocations": [],
   "derivatives": []
@@ -39504,7 +39504,7 @@
   "word": "because of",
   "pos": "phr",
   "meaning": "~ 때문에",
-  "tier": "P1",
+  "tier": "D",
   "example": "The road is closed [because of] repairs.",
   "collocations": [],
   "derivatives": []
@@ -39514,7 +39514,7 @@
   "word": "make a complaint",
   "pos": "phr",
   "meaning": "항의하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "To [make a complaint], please call our hotline.",
   "collocations": [],
   "derivatives": [
@@ -39526,7 +39526,7 @@
   "word": "opportunities for advancement",
   "pos": "phr",
   "meaning": "승진 기회",
-  "tier": "P1",
+  "tier": "D",
   "example": "The job offers many [opportunities for advancement].",
   "collocations": [],
   "derivatives": [
@@ -39538,7 +39538,7 @@
   "word": "experiment with",
   "pos": "phr",
   "meaning": "~을 시험해 보다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The chef likes to [experiment with] new flavors.",
   "collocations": [],
   "derivatives": [
@@ -39550,7 +39550,7 @@
   "word": "conclusive proof",
   "pos": "phr",
   "meaning": "결정적 증거",
-  "tier": "P1",
+  "tier": "D",
   "example": "There is no [conclusive proof] that the plan will work.",
   "collocations": [],
   "derivatives": [
@@ -39562,7 +39562,7 @@
   "word": "attend to",
   "pos": "phr",
   "meaning": "~을 처리하다, 돌보다",
-  "tier": "P1",
+  "tier": "D",
   "example": "I have an urgent matter to [attend to].",
   "collocations": [],
   "derivatives": [
@@ -39574,7 +39574,7 @@
   "word": "authorized dealership",
   "pos": "phr",
   "meaning": "공인 대리점",
-  "tier": "P1",
+  "tier": "D",
   "example": "Buy parts only from an [authorized dealership].",
   "collocations": [],
   "derivatives": [
@@ -39586,7 +39586,7 @@
   "word": "regardless of",
   "pos": "phr",
   "meaning": "~에 상관없이",
-  "tier": "P1",
+  "tier": "D",
   "example": "The fee is the same [regardless of] age.",
   "collocations": [],
   "derivatives": []
@@ -39596,7 +39596,7 @@
   "word": "irrespective of",
   "pos": "phr",
   "meaning": "~에 관계없이",
-  "tier": "P1",
+  "tier": "D",
   "example": "Everyone is paid equally, [irrespective of] gender.",
   "collocations": [],
   "derivatives": []
@@ -39606,7 +39606,7 @@
   "word": "in place",
   "pos": "phr",
   "meaning": "제자리에; 시행 중인",
-  "tier": "P1",
+  "tier": "D",
   "example": "Safety measures are now [in place].",
   "collocations": [],
   "derivatives": []
@@ -39616,7 +39616,7 @@
   "word": "instead of",
   "pos": "phr",
   "meaning": "~ 대신에",
-  "tier": "P1",
+  "tier": "D",
   "example": "Use the stairs [instead of] the elevator.",
   "collocations": [],
   "derivatives": []
@@ -39626,7 +39626,7 @@
   "word": "in place of",
   "pos": "phr",
   "meaning": "~ 대신에",
-  "tier": "P1",
+  "tier": "D",
   "example": "Ms. Yoon will speak [in place of] the director.",
   "collocations": [],
   "derivatives": []
@@ -39636,7 +39636,7 @@
   "word": "be accompanied by",
   "pos": "phr",
   "meaning": "~이 딸려 있다, 동봉되다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The application must [be accompanied by] a résumé.",
   "collocations": [],
   "derivatives": []
@@ -39646,7 +39646,7 @@
   "word": "in addition to",
   "pos": "phr",
   "meaning": "~ 외에도",
-  "tier": "P1",
+  "tier": "D",
   "example": "[In addition to] a salary, we offer bonuses.",
   "collocations": [],
   "derivatives": [
@@ -39658,7 +39658,7 @@
   "word": "as well as",
   "pos": "phr",
   "meaning": "~뿐만 아니라",
-  "tier": "P1",
+  "tier": "D",
   "example": "The hotel has a gym [as well as] a pool.",
   "collocations": [],
   "derivatives": []
@@ -39668,7 +39668,7 @@
   "word": "concern over",
   "pos": "phr",
   "meaning": "~에 대한 우려",
-  "tier": "P1",
+  "tier": "D",
   "example": "There is growing [concern over] rising prices.",
   "collocations": [],
   "derivatives": []
@@ -39678,7 +39678,7 @@
   "word": "anxiety about",
   "pos": "phr",
   "meaning": "~에 대한 걱정",
-  "tier": "P1",
+  "tier": "D",
   "example": "Many workers feel [anxiety about] the merger.",
   "collocations": [],
   "derivatives": [
@@ -39690,7 +39690,7 @@
   "word": "on one's way to",
   "pos": "phr",
   "meaning": "~로 가는 길에",
-  "tier": "P1",
+  "tier": "D",
   "example": "I'll pick up coffee [on my way to] work.",
   "collocations": [],
   "derivatives": []
@@ -39700,7 +39700,7 @@
   "word": "without consent",
   "pos": "phr",
   "meaning": "동의 없이",
-  "tier": "P1",
+  "tier": "D",
   "example": "No data may be shared [without consent].",
   "collocations": [],
   "derivatives": [
@@ -39712,7 +39712,7 @@
   "word": "in a timely manner",
   "pos": "phr",
   "meaning": "제때에, 시기적절하게",
-  "tier": "P1",
+  "tier": "D",
   "example": "Please respond [in a timely manner].",
   "collocations": [],
   "derivatives": [
@@ -39724,7 +39724,7 @@
   "word": "congratulate A on B",
   "pos": "phr",
   "meaning": "B에 대해 A를 축하하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "We [congratulate you on] your promotion.",
   "collocations": [],
   "derivatives": [
@@ -39736,7 +39736,7 @@
   "word": "available for lease",
   "pos": "phr",
   "meaning": "임대 가능한",
-  "tier": "P1",
+  "tier": "D",
   "example": "Two floors are [available for lease].",
   "collocations": [],
   "derivatives": []
@@ -39746,7 +39746,7 @@
   "word": "throughout the year",
   "pos": "phr",
   "meaning": "일 년 내내",
-  "tier": "P1",
+  "tier": "D",
   "example": "The museum is open [throughout the year].",
   "collocations": [],
   "derivatives": []
@@ -39756,7 +39756,7 @@
   "word": "be hardly worth the cost",
   "pos": "phr",
   "meaning": "비용을 들일 가치가 거의 없다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The upgrade [is hardly worth the cost].",
   "collocations": [],
   "derivatives": []
@@ -39766,7 +39766,7 @@
   "word": "despite the fact that",
   "pos": "phr",
   "meaning": "~라는 사실에도 불구하고",
-  "tier": "P1",
+  "tier": "D",
   "example": "[Despite the fact that] it rained, many people came.",
   "collocations": [],
   "derivatives": []
@@ -39776,7 +39776,7 @@
   "word": "qualify for",
   "pos": "phr",
   "meaning": "~의 자격을 얻다",
-  "tier": "P1",
+  "tier": "D",
   "example": "You may [qualify for] a discount.",
   "collocations": [],
   "derivatives": [
@@ -39788,7 +39788,7 @@
   "word": "be exchanged for",
   "pos": "phr",
   "meaning": "~로 교환되다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Gift cards cannot [be exchanged for] cash.",
   "collocations": [],
   "derivatives": [
@@ -39800,7 +39800,7 @@
   "word": "in writing",
   "pos": "phr",
   "meaning": "서면으로",
-  "tier": "P1",
+  "tier": "D",
   "example": "All complaints must be submitted [in writing].",
   "collocations": [],
   "derivatives": []
@@ -39810,7 +39810,7 @@
   "word": "in the midst of",
   "pos": "phr",
   "meaning": "~의 한가운데에",
-  "tier": "P1",
+  "tier": "D",
   "example": "We are [in the midst of] a busy season.",
   "collocations": [],
   "derivatives": []
@@ -39820,7 +39820,7 @@
   "word": "in the middle of",
   "pos": "phr",
   "meaning": "~의 도중에, 한가운데에",
-  "tier": "P1",
+  "tier": "D",
   "example": "The call came [in the middle of] the meeting.",
   "collocations": [],
   "derivatives": []
@@ -39830,7 +39830,7 @@
   "word": "get through",
   "pos": "phr",
   "meaning": "~을 끝내다, 통과하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "We need to [get through] this list by noon.",
   "collocations": [],
   "derivatives": []
@@ -39840,7 +39840,7 @@
   "word": "serve as",
   "pos": "phr",
   "meaning": "~의 역할을 하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The lobby will [serve as] a waiting area.",
   "collocations": [],
   "derivatives": []
@@ -39850,7 +39850,7 @@
   "word": "claim the right to",
   "pos": "phr",
   "meaning": "~에 대한 권리를 주장하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The company [claimed the right to] the property.",
   "collocations": [],
   "derivatives": []
@@ -39860,7 +39860,7 @@
   "word": "conclude with",
   "pos": "phr",
   "meaning": "~로 끝맺다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The festival will [conclude with] a parade.",
   "collocations": [],
   "derivatives": [
@@ -39872,7 +39872,7 @@
   "word": "compare A with B",
   "pos": "phr",
   "meaning": "A를 B와 비교하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "[Compare this price with] other offers.",
   "collocations": [],
   "derivatives": [
@@ -39884,7 +39884,7 @@
   "word": "reflect the opinions of",
   "pos": "phr",
   "meaning": "~의 의견을 반영하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The new menu [reflects the opinions of] our customers.",
   "collocations": [],
   "derivatives": [
@@ -39896,7 +39896,7 @@
   "word": "terms and conditions",
   "pos": "n",
   "meaning": "약관, 거래 조건",
-  "tier": "P1",
+  "tier": "D",
   "example": "Please read the [terms and conditions] carefully.",
   "collocations": [],
   "derivatives": []
@@ -39906,7 +39906,7 @@
   "word": "outstanding balance",
   "pos": "phr",
   "meaning": "미결제 잔액",
-  "tier": "P1",
+  "tier": "D",
   "example": "Your [outstanding balance] is $120.",
   "collocations": [],
   "derivatives": []
@@ -39916,7 +39916,7 @@
   "word": "be specifically designed for",
   "pos": "phr",
   "meaning": "특별히 ~을 위해 만들어지다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The chair [is specifically designed for] office use.",
   "collocations": [],
   "derivatives": []
@@ -39926,7 +39926,7 @@
   "word": "be widely recognized as",
   "pos": "phr",
   "meaning": "~로 널리 인정받다",
-  "tier": "P1",
+  "tier": "D",
   "example": "She [is widely recognized as] a leader in design.",
   "collocations": [],
   "derivatives": []
@@ -39936,7 +39936,7 @@
   "word": "draw a conclusion",
   "pos": "phr",
   "meaning": "결론을 내리다",
-  "tier": "P1",
+  "tier": "D",
   "example": "It is too early to [draw a conclusion] from the study.",
   "collocations": [],
   "derivatives": []
@@ -39946,7 +39946,7 @@
   "word": "enhance one's reputation",
   "pos": "phr",
   "meaning": "명성을 높이다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The award will [enhance the company's reputation].",
   "collocations": [],
   "derivatives": [
@@ -39958,7 +39958,7 @@
   "word": "in exchange for",
   "pos": "phr",
   "meaning": "~의 대가로, ~와 교환하여",
-  "tier": "P1",
+  "tier": "D",
   "example": "Members get free parking [in exchange for] a yearly fee.",
   "collocations": [],
   "derivatives": []
@@ -39968,7 +39968,7 @@
   "word": "ascribe A to B",
   "pos": "phr",
   "meaning": "A를 B의 탓(덕)으로 돌리다",
-  "tier": "P1",
+  "tier": "D",
   "example": "He [ascribed his success to] hard work.",
   "collocations": [],
   "derivatives": []
@@ -39978,7 +39978,7 @@
   "word": "in line with",
   "pos": "phr",
   "meaning": "~에 따라, ~와 일치하여",
-  "tier": "P1",
+  "tier": "D",
   "example": "Prices rose [in line with] inflation.",
   "collocations": [],
   "derivatives": []
@@ -39988,7 +39988,7 @@
   "word": "in keeping with",
   "pos": "phr",
   "meaning": "~와 어울리게, ~에 따라",
-  "tier": "P1",
+  "tier": "D",
   "example": "[In keeping with] tradition, the CEO gave a speech.",
   "collocations": [],
   "derivatives": []
@@ -39998,7 +39998,7 @@
   "word": "in compliance with",
   "pos": "phr",
   "meaning": "~을 준수하여",
-  "tier": "P1",
+  "tier": "D",
   "example": "All work is done [in compliance with] safety rules.",
   "collocations": [],
   "derivatives": [
@@ -40010,7 +40010,7 @@
   "word": "be ideally suited to",
   "pos": "phr",
   "meaning": "~에 이상적으로 적합하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The space [is ideally suited to] small events.",
   "collocations": [],
   "derivatives": []
@@ -40020,7 +40020,7 @@
   "word": "resolve conflicts",
   "pos": "phr",
   "meaning": "갈등을 해결하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The manager helped [resolve conflicts] among the staff.",
   "collocations": [],
   "derivatives": [
@@ -40032,7 +40032,7 @@
   "word": "prove to be",
   "pos": "phr",
   "meaning": "~임이 드러나다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The new system [proved to be] reliable.",
   "collocations": [],
   "derivatives": [
@@ -40044,7 +40044,7 @@
   "word": "be involved in",
   "pos": "phr",
   "meaning": "~에 관여하다, 참여하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "He [is involved in] several charity projects.",
   "collocations": [],
   "derivatives": [
@@ -40056,7 +40056,7 @@
   "word": "allocate resources",
   "pos": "phr",
   "meaning": "자원을 배분하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "We must [allocate resources] carefully.",
   "collocations": [],
   "derivatives": [
@@ -40068,7 +40068,7 @@
   "word": "subscription to",
   "pos": "phr",
   "meaning": "~의 구독",
-  "tier": "P1",
+  "tier": "D",
   "example": "She bought a [subscription to] a weekly magazine.",
   "collocations": [],
   "derivatives": [
@@ -40081,7 +40081,7 @@
   "word": "reach an agreement",
   "pos": "phr",
   "meaning": "합의에 이르다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The two sides finally [reached an agreement].",
   "collocations": [],
   "derivatives": []
@@ -40091,7 +40091,7 @@
   "word": "at competitive prices",
   "pos": "phr",
   "meaning": "경쟁력 있는 가격에",
-  "tier": "P1",
+  "tier": "D",
   "example": "We sell quality goods [at competitive prices].",
   "collocations": [],
   "derivatives": [
@@ -40103,7 +40103,7 @@
   "word": "adversely affect",
   "pos": "phr",
   "meaning": "~에 악영향을 주다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The strike may [adversely affect] sales.",
   "collocations": [],
   "derivatives": [
@@ -40115,7 +40115,7 @@
   "word": "adhere to",
   "pos": "phr",
   "meaning": "~을 준수하다, 고수하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "All staff must [adhere to] the dress code.",
   "collocations": [
    "adhere strictly to"
@@ -40129,7 +40129,7 @@
   "word": "react favorably to",
   "pos": "phr",
   "meaning": "~에 호의적으로 반응하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Investors [reacted favorably to] the news.",
   "collocations": [],
   "derivatives": [
@@ -40141,7 +40141,7 @@
   "word": "address a problem",
   "pos": "phr",
   "meaning": "문제를 해결하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "We must [address the problem] quickly.",
   "collocations": [],
   "derivatives": []
@@ -40151,7 +40151,7 @@
   "word": "seating capacity",
   "pos": "n",
   "meaning": "좌석 수, 수용 인원",
-  "tier": "P1",
+  "tier": "D",
   "example": "The hall has a [seating capacity] of 500.",
   "collocations": [],
   "derivatives": []
@@ -40161,7 +40161,7 @@
   "word": "be compatible with",
   "pos": "phr",
   "meaning": "~와 호환되다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The software [is compatible with] most devices.",
   "collocations": [],
   "derivatives": [
@@ -40173,7 +40173,7 @@
   "word": "professional ethics",
   "pos": "n",
   "meaning": "직업윤리",
-  "tier": "P1",
+  "tier": "D",
   "example": "The course covers [professional ethics] for accountants.",
   "collocations": [],
   "derivatives": []
@@ -40183,7 +40183,7 @@
   "word": "be eligible for",
   "pos": "phr",
   "meaning": "~의 자격이 있다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Full-time staff [are eligible for] bonuses.",
   "collocations": [],
   "derivatives": [
@@ -40195,7 +40195,7 @@
   "word": "highly qualified",
   "pos": "phr",
   "meaning": "자격이 충분한, 유능한",
-  "tier": "P1",
+  "tier": "D",
   "example": "We hire only [highly qualified] engineers.",
   "collocations": [],
   "derivatives": [
@@ -40207,7 +40207,7 @@
   "word": "request for",
   "pos": "phr",
   "meaning": "~에 대한 요청",
-  "tier": "P1",
+  "tier": "D",
   "example": "We received a [request for] more information.",
   "collocations": [],
   "derivatives": []
@@ -40217,7 +40217,7 @@
   "word": "demand for",
   "pos": "phr",
   "meaning": "~에 대한 수요",
-  "tier": "P1",
+  "tier": "D",
   "example": "[Demand for] electric cars is growing.",
   "collocations": [],
   "derivatives": []
@@ -40227,7 +40227,7 @@
   "word": "in the foreseeable future",
   "pos": "phr",
   "meaning": "가까운 장래에",
-  "tier": "P1",
+  "tier": "D",
   "example": "Prices are unlikely to fall [in the foreseeable future].",
   "collocations": [],
   "derivatives": []
@@ -40237,7 +40237,7 @@
   "word": "be attentive to",
   "pos": "phr",
   "meaning": "~에 주의를 기울이다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Our staff [are attentive to] every detail.",
   "collocations": [],
   "derivatives": [
@@ -40249,7 +40249,7 @@
   "word": "secure a venue",
   "pos": "phr",
   "meaning": "장소를 확보하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "We need to [secure a venue] for the conference.",
   "collocations": [],
   "derivatives": []
@@ -40259,7 +40259,7 @@
   "word": "thoroughly examine",
   "pos": "phr",
   "meaning": "철저히 검토하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Auditors will [thoroughly examine] the records.",
   "collocations": [],
   "derivatives": [
@@ -40271,7 +40271,7 @@
   "word": "be worth -ing",
   "pos": "phr",
   "meaning": "~할 가치가 있다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The museum [is worth visiting].",
   "collocations": [],
   "derivatives": [
@@ -40283,7 +40283,7 @@
   "word": "be consistent with",
   "pos": "phr",
   "meaning": "~와 일치하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The results [are consistent with] earlier studies.",
   "collocations": [],
   "derivatives": [
@@ -40295,7 +40295,7 @@
   "word": "be uncertain about",
   "pos": "phr",
   "meaning": "~에 대해 확신하지 못하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Many [are uncertain about] the new rules.",
   "collocations": [],
   "derivatives": [
@@ -40307,7 +40307,7 @@
   "word": "have access to",
   "pos": "phr",
   "meaning": "~에 접근할 수 있다, ~을 이용할 수 있다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Only researchers [have access to] the lab.",
   "collocations": [],
   "derivatives": [
@@ -40319,7 +40319,7 @@
   "word": "be based on",
   "pos": "phr",
   "meaning": "~에 근거하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The film [is based on] a true story.",
   "collocations": [],
   "derivatives": [
@@ -40331,7 +40331,7 @@
   "word": "engage in",
   "pos": "phr",
   "meaning": "~에 참여하다, 종사하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The two firms will [engage in] talks next week.",
   "collocations": [],
   "derivatives": [
@@ -40343,7 +40343,7 @@
   "word": "be related to",
   "pos": "phr",
   "meaning": "~와 관련되다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Bonuses [are related to] performance.",
   "collocations": [],
   "derivatives": [
@@ -40355,7 +40355,7 @@
   "word": "prohibit A from -ing",
   "pos": "phr",
   "meaning": "A가 ~하는 것을 금지하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The rules [prohibit customers from smoking] inside.",
   "collocations": [],
   "derivatives": [
@@ -40367,7 +40367,7 @@
   "word": "prevent A from -ing",
   "pos": "phr",
   "meaning": "A가 ~하지 못하게 하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The fence [prevents animals from entering].",
   "collocations": [],
   "derivatives": [
@@ -40379,7 +40379,7 @@
   "word": "refrain from",
   "pos": "phr",
   "meaning": "~을 삼가다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Please [refrain from] using phones during the show.",
   "collocations": [],
   "derivatives": []
@@ -40389,7 +40389,7 @@
   "word": "abstain from",
   "pos": "phr",
   "meaning": "~을 삼가다, 자제하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Two members [abstained from] voting.",
   "collocations": [],
   "derivatives": []
@@ -40399,7 +40399,7 @@
   "word": "set forth",
   "pos": "phr",
   "meaning": "제시하다; 출발하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The guidelines [set forth] the steps clearly.",
   "collocations": [],
   "derivatives": []
@@ -40409,7 +40409,7 @@
   "word": "be capable of",
   "pos": "phr",
   "meaning": "~할 수 있다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The machine [is capable of] printing 50 pages a minute.",
   "collocations": [],
   "derivatives": [
@@ -40421,7 +40421,7 @@
   "word": "go into effect",
   "pos": "phr",
   "meaning": "시행되다, 발효되다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The new law will [go into effect] in July.",
   "collocations": [],
   "derivatives": []
@@ -40431,7 +40431,7 @@
   "word": "take effect",
   "pos": "phr",
   "meaning": "효력이 발생하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The price change will [take effect] next month.",
   "collocations": [],
   "derivatives": []
@@ -40441,7 +40441,7 @@
   "word": "out of date",
   "pos": "phr",
   "meaning": "구식의, 기한이 지난",
-  "tier": "P1",
+  "tier": "D",
   "example": "This map is [out of date].",
   "collocations": [],
   "derivatives": []
@@ -40451,7 +40451,7 @@
   "word": "be reflective of",
   "pos": "phr",
   "meaning": "~을 반영하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The prices [are reflective of] the high quality.",
   "collocations": [],
   "derivatives": [
@@ -40463,7 +40463,7 @@
   "word": "form a committee",
   "pos": "phr",
   "meaning": "위원회를 구성하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The staff [formed a committee] to plan the party.",
   "collocations": [],
   "derivatives": []
@@ -40473,7 +40473,7 @@
   "word": "under control",
   "pos": "phr",
   "meaning": "통제되는",
-  "tier": "P1",
+  "tier": "D",
   "example": "The fire is now [under control].",
   "collocations": [],
   "derivatives": []
@@ -40483,7 +40483,7 @@
   "word": "upon request",
   "pos": "phr",
   "meaning": "요청 시",
-  "tier": "P1",
+  "tier": "D",
   "example": "A copy is available [upon request].",
   "collocations": [],
   "derivatives": []
@@ -40493,7 +40493,7 @@
   "word": "with ease",
   "pos": "phr",
   "meaning": "쉽게",
-  "tier": "P1",
+  "tier": "D",
   "example": "She handled the situation [with ease].",
   "collocations": [],
   "derivatives": []
@@ -40503,7 +40503,7 @@
   "word": "relating to",
   "pos": "phr",
   "meaning": "~에 관한",
-  "tier": "P1",
+  "tier": "D",
   "example": "Please send all documents [relating to] the case.",
   "collocations": [],
   "derivatives": []
@@ -40513,7 +40513,7 @@
   "word": "be conveniently located",
   "pos": "phr",
   "meaning": "편리한 곳에 있다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The hotel [is conveniently located] near the station.",
   "collocations": [],
   "derivatives": []
@@ -40523,7 +40523,7 @@
   "word": "generally speaking",
   "pos": "phr",
   "meaning": "일반적으로 말해서",
-  "tier": "P1",
+  "tier": "D",
   "example": "[Generally speaking], prices rise in summer.",
   "collocations": [],
   "derivatives": []
@@ -40533,7 +40533,7 @@
   "word": "stay open late",
   "pos": "phr",
   "meaning": "늦게까지 영업하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The mall will [stay open late] on Fridays.",
   "collocations": [],
   "derivatives": []
@@ -40543,7 +40543,7 @@
   "word": "in terms of",
   "pos": "phr",
   "meaning": "~의 면에서",
-  "tier": "P1",
+  "tier": "D",
   "example": "[In terms of] price, this option is the best.",
   "collocations": [],
   "derivatives": []
@@ -40553,7 +40553,7 @@
   "word": "in particular",
   "pos": "phr",
   "meaning": "특히",
-  "tier": "P1",
+  "tier": "D",
   "example": "We need staff with sales experience [in particular].",
   "collocations": [],
   "derivatives": [
@@ -40565,7 +40565,7 @@
   "word": "by way of",
   "pos": "phr",
   "meaning": "~을 경유하여; ~으로서",
-  "tier": "P1",
+  "tier": "D",
   "example": "We traveled to Seoul [by way of] Tokyo.",
   "collocations": [],
   "derivatives": []
@@ -40575,7 +40575,7 @@
   "word": "at once",
   "pos": "phr",
   "meaning": "즉시; 동시에",
-  "tier": "P1",
+  "tier": "D",
   "example": "Please report any damage [at once].",
   "collocations": [],
   "derivatives": []
@@ -40585,7 +40585,7 @@
   "word": "readily available",
   "pos": "phr",
   "meaning": "쉽게 구할 수 있는",
-  "tier": "P1",
+  "tier": "D",
   "example": "Parts are [readily available] online.",
   "collocations": [],
   "derivatives": []
@@ -40595,7 +40595,7 @@
   "word": "receive approval",
   "pos": "phr",
   "meaning": "승인을 받다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The plan [received approval] from the board.",
   "collocations": [],
   "derivatives": [
@@ -40607,7 +40607,7 @@
   "word": "effective immediately",
   "pos": "phr",
   "meaning": "즉시 발효되는",
-  "tier": "P1",
+  "tier": "D",
   "example": "[Effective immediately], all visitors must sign in.",
   "collocations": [],
   "derivatives": []
@@ -40617,7 +40617,7 @@
   "word": "rely heavily on",
   "pos": "phr",
   "meaning": "~에 크게 의존하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The region [relies heavily on] tourism.",
   "collocations": [],
   "derivatives": []
@@ -40627,7 +40627,7 @@
   "word": "lead to",
   "pos": "phr",
   "meaning": "~으로 이어지다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The new process [led to] higher productivity.",
   "collocations": [],
   "derivatives": []
@@ -40637,7 +40637,7 @@
   "word": "settle a conflict",
   "pos": "phr",
   "meaning": "분쟁을 해결하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "A mediator was hired to [settle the conflict].",
   "collocations": [],
   "derivatives": [
@@ -40649,7 +40649,7 @@
   "word": "be credited with",
   "pos": "phr",
   "meaning": "~의 공로를 인정받다",
-  "tier": "P1",
+  "tier": "D",
   "example": "She [is credited with] saving the company.",
   "collocations": [],
   "derivatives": [
@@ -40661,7 +40661,7 @@
   "word": "generate income",
   "pos": "phr",
   "meaning": "수입을 창출하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The property will [generate income] for years.",
   "collocations": [],
   "derivatives": []
@@ -40671,7 +40671,7 @@
   "word": "be strategically located",
   "pos": "phr",
   "meaning": "전략적 요지에 있다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The warehouse [is strategically located] near the port.",
   "collocations": [],
   "derivatives": []
@@ -40681,7 +40681,7 @@
   "word": "be sold separately",
   "pos": "phr",
   "meaning": "별도로 판매되다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Batteries [are sold separately].",
   "collocations": [],
   "derivatives": []
@@ -40691,7 +40691,7 @@
   "word": "head a committee",
   "pos": "phr",
   "meaning": "위원회를 이끌다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Mr. Ahn will [head the committee].",
   "collocations": [],
   "derivatives": []
@@ -40701,7 +40701,7 @@
   "word": "claim a refund",
   "pos": "phr",
   "meaning": "환불을 요구하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "You can [claim a refund] within 30 days.",
   "collocations": [],
   "derivatives": []
@@ -40711,7 +40711,7 @@
   "word": "in favor of",
   "pos": "phr",
   "meaning": "~에 찬성하여; ~을 위해",
-  "tier": "P1",
+  "tier": "D",
   "example": "Most members voted [in favor of] the plan.",
   "collocations": [],
   "derivatives": [
@@ -40723,7 +40723,7 @@
   "word": "unforeseen circumstances",
   "pos": "phr",
   "meaning": "예기치 못한 상황",
-  "tier": "P1",
+  "tier": "D",
   "example": "The trip was canceled due to [unforeseen circumstances].",
   "collocations": [],
   "derivatives": []
@@ -40733,7 +40733,7 @@
   "word": "broadly speaking",
   "pos": "phr",
   "meaning": "대체로 말해서",
-  "tier": "P1",
+  "tier": "D",
   "example": "[Broadly speaking], the plan was a success.",
   "collocations": [],
   "derivatives": []
@@ -40743,7 +40743,7 @@
   "word": "prominently display",
   "pos": "phr",
   "meaning": "눈에 띄게 진열하다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Stores [prominently display] new products.",
   "collocations": [],
   "derivatives": [
@@ -40755,7 +40755,7 @@
   "word": "along with",
   "pos": "phr",
   "meaning": "~와 함께",
-  "tier": "P1",
+  "tier": "D",
   "example": "Please send your résumé [along with] a cover letter.",
   "collocations": [],
   "derivatives": []
@@ -40765,7 +40765,7 @@
   "word": "contrary to",
   "pos": "phr",
   "meaning": "~와 반대로",
-  "tier": "P1",
+  "tier": "D",
   "example": "[Contrary to] expectations, sales rose.",
   "collocations": [],
   "derivatives": []
@@ -40775,7 +40775,7 @@
   "word": "as opposed to",
   "pos": "phr",
   "meaning": "~와 대조적으로, ~이 아니라",
-  "tier": "P1",
+  "tier": "D",
   "example": "We chose rail [as opposed to] air travel.",
   "collocations": [],
   "derivatives": []
@@ -40785,7 +40785,7 @@
   "word": "apart from",
   "pos": "phr",
   "meaning": "~을 제외하고; ~ 외에도",
-  "tier": "P1",
+  "tier": "D",
   "example": "[Apart from] a few complaints, the event went well.",
   "collocations": [],
   "derivatives": []
@@ -40795,7 +40795,7 @@
   "word": "in contrast to",
   "pos": "phr",
   "meaning": "~와 대조적으로",
-  "tier": "P1",
+  "tier": "D",
   "example": "[In contrast to] its rivals, the firm grew fast.",
   "collocations": [],
   "derivatives": [
@@ -40807,7 +40807,7 @@
   "word": "in honor of",
   "pos": "phr",
   "meaning": "~을 기념하여, ~에게 경의를 표하여",
-  "tier": "P1",
+  "tier": "D",
   "example": "A dinner was held [in honor of] the retiring director.",
   "collocations": [],
   "derivatives": []
@@ -40817,7 +40817,7 @@
   "word": "gain popularity",
   "pos": "phr",
   "meaning": "인기를 얻다",
-  "tier": "P1",
+  "tier": "D",
   "example": "The app quickly [gained popularity] among students.",
   "collocations": [],
   "derivatives": [
@@ -40829,7 +40829,7 @@
   "word": "walk past",
   "pos": "phr",
   "meaning": "~을 지나쳐 걸어가다",
-  "tier": "P1",
+  "tier": "D",
   "example": "Many people [walk past] the shop every day.",
   "collocations": [],
   "derivatives": []

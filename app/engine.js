@@ -3,8 +3,9 @@
 
 export const LESSON_SIZE = 10;
 export const NEW_PER_DAY = 20;
-export const TIERS = ["S", "A", "B", "C", "P1"];
-export const TIER_LABEL = { S: "S 최빈출", A: "A 고빈출", B: "B 중빈출", C: "C 고난도", P1: "P1 사진 묘사" };
+export const PHRASE_SLOTS = 4;
+export const TIERS = ["S", "A", "B", "C", "P1", "D"];
+export const TIER_LABEL = { S: "S 최빈출", A: "A 고빈출", B: "B 중빈출", C: "C 고난도", P1: "P1 사진 묘사", D: "D 덩어리 표현" };
 const DAY = 864e5;
 
 // ── FSRS-5 (default weights) ──
@@ -145,7 +146,7 @@ export function tierProgress(words, st, tier) {
 }
 
 export function openTiers(words, st) {
-  const open = new Set(["S", "P1", ...st.unlocked]);
+  const open = new Set(["S", "P1", "D", ...st.unlocked]);
   const half = (t) => tierProgress(words, st, t).ratio >= 0.5;
   if (half("S")) open.add("A");
   if (open.has("A") && half("A")) open.add("B");
@@ -183,9 +184,19 @@ function pickNew(words, st, n, now) {
   const usedPrefixes = new Set(st.daily.newIds.map((id) => prefix(words[id - 1])));
   const picks = [];
   const take = (w) => { picks.push(w.id); usedPrefixes.add(prefix(w)); };
-  const p1 = words.find((w) => w.tier === "P1" && !st.cards[w.id] && !st.daily.newIds.includes(w.id));
-  const reserve = p1 && n >= 5 ? 1 : 0; // one Part 1 phrase per lesson, placed last
-  const done = () => { if (reserve) take(p1); return picks; };
+  // the last PHRASE_SLOTS of a lesson are phrases: one Part 1 photo phrase while any are left, the rest chunk expressions
+  const unseen = (w) => !st.cards[w.id] && !st.daily.newIds.includes(w.id);
+  const want = Math.min(PHRASE_SLOTS, Math.floor(n * 0.4));
+  const phrases = [];
+  const p1 = words.find((w) => w.tier === "P1" && unseen(w));
+  if (p1 && want) phrases.push(p1);
+  for (const w of mixed(words)) {
+    if (phrases.length >= want) break;
+    if (w.tier === "D" && unseen(w) && !usedPrefixes.has(prefix(w)) && !phrases.some((x) => prefix(x) === prefix(w))) phrases.push(w);
+  }
+  for (const w of phrases) usedPrefixes.add(prefix(w));
+  const reserve = phrases.length;
+  const done = () => { phrases.forEach(take); return picks; };
   for (const tier of ["S", "A", "B", "C"]) {
     if (!open.has(tier)) continue;
     for (const w of mixed(words)) {

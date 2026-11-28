@@ -1,10 +1,10 @@
-"""Merge tier files (S/A/B/C/P1 .txt, `word|pos|meaning`) and example files
+"""Merge tier files (S/A/B/C/P1/D .txt, `word|pos|meaning`) and example files
 (ex_*.txt, `word|example with [target]|collocations|derivatives|meaning_fix`)
 into words.json. Duplicates keep the higher-priority tier. Run: python3 build.py"""
 import json, pathlib, re
 
 HERE = pathlib.Path(__file__).parent
-TIERS = ["S", "A", "B", "C", "P1"]  # priority order
+TIERS = ["S", "A", "B", "C", "P1", "D"]  # priority order
 
 
 def rows(path, nfields):

@@ -1,0 +1,320 @@
+word|pos|meaning
+exceed the speed limit|phr|제한 속도를 넘다
+in excess of|phr|~을 초과하여
+ask to be reseated|phr|자리를 바꿔 달라고 요청하다
+contend with|phr|~와 겨루다; (어려움과) 씨름하다
+compete with|phr|~와 경쟁하다
+allow for|phr|~을 감안하다, 고려하다
+come to an end|phr|끝나다
+come to a halt|phr|멈추다, 중단되다
+place A on standby|phr|A를 대기 상태로 두다
+keep A satisfied|phr|A를 계속 만족시키다
+keep A informed of B|phr|A에게 B를 계속 알려 주다
+be invited to do|phr|~하도록 요청받다
+upon receipt of|phr|~을 받는 즉시
+appeal to|phr|~의 마음을 끌다; ~에 호소하다
+be fully booked|phr|예약이 다 차다
+confirm the appointment|phr|예약을 확인하다
+be faced with|phr|~에 직면하다
+inform A of B|phr|A에게 B를 알리다
+notify A of B|phr|A에게 B를 통지하다
+advise A of B|phr|A에게 B를 알리다
+made to order|phr|주문에 맞춰 만든
+take A into consideration|phr|A를 고려하다
+take A into account|phr|A를 고려하다
+take advantage of|phr|~을 활용하다, 이용하다
+handle with care|phr|조심해서 다루다
+promote A to B|phr|A를 B로 승진시키다
+nominate A as B|phr|A를 B로 지명하다
+return a damaged item|phr|손상된 물건을 반품하다
+secure a contract|phr|계약을 따내다
+address a concern|phr|우려를 해결하다
+address an audience|phr|청중에게 연설하다
+object to|phr|~에 반대하다
+recover from|phr|~에서 회복하다
+be intended to do|phr|~하기 위한 것이다
+be designed to do|phr|~하도록 만들어지다
+be entitled to|phr|~을 받을 자격이 있다
+implement a recycling program|phr|재활용 프로그램을 시행하다
+delegate A to B|phr|A를 B에게 위임하다
+account for|phr|(비율을) 차지하다; ~을 설명하다
+contribute to|phr|~에 기여하다; ~의 원인이 되다
+look into|phr|조사하다
+differ in|phr|~이 서로 다르다
+quality control|n|품질 관리
+quality assurance|n|품질 보증
+take on|phr|(일·책임을) 맡다
+tend to do|phr|~하는 경향이 있다
+be apt to do|phr|~하기 쉽다
+be likely to do|phr|~할 것 같다
+have a tendency to do|phr|~하는 경향이 있다
+depending on|phr|~에 따라
+compensate for|phr|~을 보상하다; ~을 메우다
+make up for|phr|~을 만회하다, 보충하다
+a detailed description of|phr|~에 대한 상세한 설명
+be committed to|phr|~에 전념하다
+be dedicated to|phr|~에 헌신하다, 전념하다
+be supposed to do|phr|~하기로 되어 있다
+be due to do|phr|~할 예정이다
+return A to B|phr|A를 B에 반납하다
+submit A to B|phr|A를 B에 제출하다
+obtain A from B|phr|B에게서 A를 얻다
+transfer A to B|phr|A를 B로 옮기다, 전근시키다
+relocate A to B|phr|A를 B로 이전하다
+be present at|phr|~에 참석하다
+be in attendance|phr|참석하다
+enroll in|phr|~에 등록하다
+register for|phr|~에 등록하다
+sign up for|phr|~에 신청하다, 가입하다
+conduct an inspection|phr|점검을 실시하다
+undertake an investigation|phr|조사에 착수하다
+keep up with|phr|~에 뒤처지지 않다
+keep pace with|phr|~와 보조를 맞추다
+keep abreast of|phr|(최신 정보를) 계속 파악하다
+keep the appointment|phr|약속을 지키다
+be interested in|phr|~에 관심이 있다
+in light of|phr|~에 비추어, ~을 고려하여
+operating expense|n|운영비
+consumer spending|n|소비자 지출
+publicly accessible facilities|phr|일반인이 이용할 수 있는 시설
+compared with|phr|~와 비교하여
+extended hours|phr|연장 영업시간
+designated area|phr|지정 구역
+recall defective goods|phr|결함 제품을 회수하다
+attach A to B|phr|A를 B에 붙이다, 첨부하다
+be allocated to|phr|~에 할당되다
+be obstructed by|phr|~에 가로막히다
+establish a committee|phr|위원회를 설립하다
+chair a committee|phr|위원회 의장을 맡다
+in an effort to|phr|~하려는 노력의 일환으로
+prolonged exposure|phr|장기간 노출
+eagerly awaited|phr|몹시 기다려 온
+resolve the issue|phr|문제를 해결하다
+subject A to B|phr|A가 B를 겪게 하다
+fill A with B|phr|A를 B로 채우다
+outstanding payment|phr|미지급금
+draw on|phr|~에 의지하다, 활용하다
+rely on|phr|~에 의지하다
+depend on|phr|~에 의지하다; ~에 달려 있다
+highly anticipated|phr|큰 기대를 모으는
+assume responsibility for|phr|~에 대한 책임을 지다
+be scheduled to do|phr|~할 예정이다
+continuing rise|phr|지속적인 상승
+provide A with B|phr|A에게 B를 제공하다
+devote A to B|phr|A를 B에 바치다
+chance of rain|phr|비 올 확률
+bring A to a halt|phr|A를 중단시키다
+the majority of|phr|~의 대부분
+take pleasure in|phr|~을 즐겨 하다
+until further notice|phr|추후 공지가 있을 때까지
+be postponed until|phr|~까지 연기되다
+in combination with|phr|~와 결합하여
+the remainder of|phr|~의 나머지
+a variety of|phr|다양한
+under warranty|phr|보증 기간 중인
+participate in|phr|~에 참가하다
+take part in|phr|~에 참가하다
+institute a new policy|phr|새 정책을 도입하다
+respond to inquiries|phr|문의에 응답하다
+at your earliest convenience|phr|가급적 빨리, 편하실 때 바로
+become operational|phr|가동되기 시작하다
+expertise in|phr|~에 대한 전문 지식
+preference for|phr|~에 대한 선호
+benefit from|phr|~로부터 이익을 얻다
+interest rate|n|금리, 이율
+be reserved for|phr|~을 위해 따로 마련되다
+to one's satisfaction|phr|~가 만족하도록
+remove A from B|phr|B에서 A를 제거하다
+solicit bids|phr|입찰을 요청하다
+win a bid|phr|낙찰받다
+launch a campaign|phr|캠페인을 시작하다
+arrange an appointment|phr|약속을 잡다
+alert A to B|phr|A에게 B를 경고하다, 알리다
+come up with|phr|(생각을) 내놓다
+per person|phr|1인당
+be unwilling to do|phr|~하기를 꺼리다
+be reluctant to do|phr|~하기를 주저하다
+be willing to do|phr|기꺼이 ~하다
+be reimbursed for|phr|~을 환급받다
+proceed with|phr|~을 계속 진행하다
+renew the lease|phr|임대 계약을 갱신하다
+compete for|phr|~을 두고 경쟁하다
+differ from|phr|~와 다르다
+bill A for B|phr|A에게 B의 비용을 청구하다
+customer service representative|n|고객 서비스 담당자
+terminate the contract|phr|계약을 해지하다
+energy efficiency|n|에너지 효율
+make revisions to|phr|~을 수정하다
+voice concern about|phr|~에 대해 우려를 표하다
+power outage|n|정전
+delays in|phr|~의 지연
+branch manager|n|지점장
+make allowances for|phr|~을 감안하다
+enforce the regulations|phr|규정을 시행하다
+would rather A than B|phr|B하느니 차라리 A하겠다
+be appreciative of|phr|~에 감사하다
+be grateful for|phr|~에 감사하다
+be advantageous to|phr|~에 유리하다
+in spite of|phr|~에도 불구하고
+not A but B|phr|A가 아니라 B
+be applicable to|phr|~에 적용되다
+be superior to|phr|~보다 뛰어나다
+be comparable to|phr|~에 필적하다, ~와 비슷하다
+neither A nor B|phr|A도 B도 아닌
+be recognized for|phr|~로 인정받다
+be honored for|phr|~로 표창받다
+as long as|phr|~하는 한
+both A and B|phr|A와 B 둘 다
+take measures|phr|조치를 취하다
+take steps|phr|조치를 취하다
+be equipped with|phr|~을 갖추고 있다
+be furnished with|phr|~이 비치되어 있다
+be outfitted with|phr|~을 갖추고 있다
+charge A to B|phr|A를 B 앞으로 청구하다
+compensate A for B|phr|A에게 B를 보상하다
+run the risk of|phr|~할 위험을 무릅쓰다
+have no intention of|phr|~할 의향이 없다
+keep records of|phr|~을 기록해 두다
+keep track of|phr|~을 계속 파악하다
+track down|phr|찾아내다
+convert A into B|phr|A를 B로 바꾸다
+succeed in|phr|~에 성공하다
+incorporate A into B|phr|A를 B에 포함시키다
+regard A as B|phr|A를 B로 여기다
+look upon A as B|phr|A를 B로 여기다
+work shift|n|근무 교대 (시간)
+be responsive to|phr|~에 잘 반응하다
+be responsible for|phr|~을 책임지다
+media coverage|n|언론 보도
+sales figures|n|판매 수치
+out of the office|phr|부재중인, 사무실에 없는
+beyond expectations|phr|기대 이상으로
+circulation department|n|(신문·잡지) 판매부
+lapse in|phr|~에서의 실수, 소홀
+signs of wear|phr|마모 흔적
+performance appraisal|n|인사 고과, 업무 평가
+thanks to|phr|~ 덕분에
+on account of|phr|~ 때문에
+because of|phr|~ 때문에
+make a complaint|phr|항의하다
+opportunities for advancement|phr|승진 기회
+experiment with|phr|~을 시험해 보다
+conclusive proof|phr|결정적 증거
+attend to|phr|~을 처리하다, 돌보다
+authorized dealership|phr|공인 대리점
+regardless of|phr|~에 상관없이
+irrespective of|phr|~에 관계없이
+in place|phr|제자리에; 시행 중인
+instead of|phr|~ 대신에
+in place of|phr|~ 대신에
+be accompanied by|phr|~이 딸려 있다, 동봉되다
+in addition to|phr|~ 외에도
+as well as|phr|~뿐만 아니라
+concern over|phr|~에 대한 우려
+anxiety about|phr|~에 대한 걱정
+on one's way to|phr|~로 가는 길에
+without consent|phr|동의 없이
+in a timely manner|phr|제때에, 시기적절하게
+congratulate A on B|phr|B에 대해 A를 축하하다
+available for lease|phr|임대 가능한
+throughout the year|phr|일 년 내내
+be hardly worth the cost|phr|비용을 들일 가치가 거의 없다
+despite the fact that|phr|~라는 사실에도 불구하고
+qualify for|phr|~의 자격을 얻다
+be exchanged for|phr|~로 교환되다
+in writing|phr|서면으로
+in the midst of|phr|~의 한가운데에
+in the middle of|phr|~의 도중에, 한가운데에
+get through|phr|~을 끝내다, 통과하다
+serve as|phr|~의 역할을 하다
+claim the right to|phr|~에 대한 권리를 주장하다
+conclude with|phr|~로 끝맺다
+compare A with B|phr|A를 B와 비교하다
+reflect the opinions of|phr|~의 의견을 반영하다
+terms and conditions|n|약관, 거래 조건
+outstanding balance|phr|미결제 잔액
+be specifically designed for|phr|특별히 ~을 위해 만들어지다
+be widely recognized as|phr|~로 널리 인정받다
+draw a conclusion|phr|결론을 내리다
+enhance one's reputation|phr|명성을 높이다
+in exchange for|phr|~의 대가로, ~와 교환하여
+ascribe A to B|phr|A를 B의 탓(덕)으로 돌리다
+in line with|phr|~에 따라, ~와 일치하여
+in keeping with|phr|~와 어울리게, ~에 따라
+in compliance with|phr|~을 준수하여
+be ideally suited to|phr|~에 이상적으로 적합하다
+resolve conflicts|phr|갈등을 해결하다
+prove to be|phr|~임이 드러나다
+be involved in|phr|~에 관여하다, 참여하다
+allocate resources|phr|자원을 배분하다
+subscription to|phr|~의 구독
+reach an agreement|phr|합의에 이르다
+at competitive prices|phr|경쟁력 있는 가격에
+adversely affect|phr|~에 악영향을 주다
+adhere to|phr|~을 준수하다, 고수하다
+react favorably to|phr|~에 호의적으로 반응하다
+address a problem|phr|문제를 해결하다
+seating capacity|n|좌석 수, 수용 인원
+be compatible with|phr|~와 호환되다
+professional ethics|n|직업윤리
+be eligible for|phr|~의 자격이 있다
+highly qualified|phr|자격이 충분한, 유능한
+request for|phr|~에 대한 요청
+demand for|phr|~에 대한 수요
+in the foreseeable future|phr|가까운 장래에
+be attentive to|phr|~에 주의를 기울이다
+secure a venue|phr|장소를 확보하다
+thoroughly examine|phr|철저히 검토하다
+be worth -ing|phr|~할 가치가 있다
+be consistent with|phr|~와 일치하다
+be uncertain about|phr|~에 대해 확신하지 못하다
+have access to|phr|~에 접근할 수 있다, ~을 이용할 수 있다
+be based on|phr|~에 근거하다
+engage in|phr|~에 참여하다, 종사하다
+be related to|phr|~와 관련되다
+prohibit A from -ing|phr|A가 ~하는 것을 금지하다
+prevent A from -ing|phr|A가 ~하지 못하게 하다
+refrain from|phr|~을 삼가다
+abstain from|phr|~을 삼가다, 자제하다
+set forth|phr|제시하다; 출발하다
+be capable of|phr|~할 수 있다
+go into effect|phr|시행되다, 발효되다
+take effect|phr|효력이 발생하다
+out of date|phr|구식의, 기한이 지난
+be reflective of|phr|~을 반영하다
+form a committee|phr|위원회를 구성하다
+under control|phr|통제되는
+upon request|phr|요청 시
+with ease|phr|쉽게
+relating to|phr|~에 관한
+be conveniently located|phr|편리한 곳에 있다
+generally speaking|phr|일반적으로 말해서
+stay open late|phr|늦게까지 영업하다
+in terms of|phr|~의 면에서
+in particular|phr|특히
+by way of|phr|~을 경유하여; ~으로서
+at once|phr|즉시; 동시에
+readily available|phr|쉽게 구할 수 있는
+receive approval|phr|승인을 받다
+effective immediately|phr|즉시 발효되는
+rely heavily on|phr|~에 크게 의존하다
+lead to|phr|~으로 이어지다
+settle a conflict|phr|분쟁을 해결하다
+be credited with|phr|~의 공로를 인정받다
+generate income|phr|수입을 창출하다
+be strategically located|phr|전략적 요지에 있다
+be sold separately|phr|별도로 판매되다
+head a committee|phr|위원회를 이끌다
+claim a refund|phr|환불을 요구하다
+in favor of|phr|~에 찬성하여; ~을 위해
+unforeseen circumstances|phr|예기치 못한 상황
+broadly speaking|phr|대체로 말해서
+prominently display|phr|눈에 띄게 진열하다
+along with|phr|~와 함께
+contrary to|phr|~와 반대로
+as opposed to|phr|~와 대조적으로, ~이 아니라
+apart from|phr|~을 제외하고; ~ 외에도
+in contrast to|phr|~와 대조적으로
+in honor of|phr|~을 기념하여, ~에게 경의를 표하여
+gain popularity|phr|인기를 얻다
+walk past|phr|~을 지나쳐 걸어가다

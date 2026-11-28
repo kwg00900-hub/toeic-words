@@ -6,7 +6,7 @@ const DAY = 864e5;
 const $app = document.getElementById("app");
 const $island = document.getElementById("island");
 const $toast = document.getElementById("toast");
-const TIER_SUB = { S: "600~700점", A: "750~850점", B: "850~900점", C: "900점 이상", P1: "LC Part 1" };
+const TIER_SUB = { S: "600~700점", A: "750~850점", B: "850~900점", C: "900점 이상", P1: "LC Part 1", D: "Part 5·6 빈출 표현" };
 
 const icon = (id) => `<svg aria-hidden="true"><use href="#i-${id}"/></svg>`;
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
