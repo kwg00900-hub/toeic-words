@@ -199,10 +199,14 @@ function startLesson(items) {
     steps.push({ kind: "q", id: it.id, type: it.type });
   }
   lesson = { steps, i: 0, total: items.length, solved: new Set(), first: new Map(), claim: new Set(),
-    isNew: new Set(items.filter((x) => x.isNew).map((x) => x.id)), streak: 0, cur: null, started: Date.now() };
+    isNew: new Set(items.filter((x) => x.isNew).map((x) => x.id)), cur: null, started: Date.now() };
   prepStep();
   render();
 }
+
+// correct-answer combo carries across lessons and app launches; only a wrong answer resets it
+let combo = +localStorage.getItem("toeic-combo") || 0;
+const setCombo = (n) => { combo = n; localStorage.setItem("toeic-combo", n); };
 
 // An unfinished lesson is kept (same day only) so quitting or closing the app resumes it instead of building a new one.
 const PAUSE_KEY = "toeic-lesson";
@@ -222,7 +226,7 @@ function loadPause() {
 }
 function resumeLesson(p) {
   lesson = { steps: p.steps, i: 0, total: p.total, solved: new Set(p.solved), first: new Map(p.first), claim: new Set(p.claim),
-    isNew: new Set(p.isNew), streak: 0, cur: null, started: Date.now() - p.ms };
+    isNew: new Set(p.isNew), cur: null, started: Date.now() - p.ms };
   prepStep();
   render();
 }
@@ -305,13 +309,13 @@ function lessonAnswer(i) {
   }
   if (ok) {
     lesson.solved.add(id);
-    lesson.streak++;
+    setCombo(combo + 1);
     render();
     const w = words[id - 1];
-    const extra = lesson.streak >= 2 ? `<span class="streak">${lesson.streak}연속</span>` : "";
+    const extra = combo >= 2 ? `<span class="streak">${combo}연속</span>` : "";
     island(islandHtml(true, "정답이에요", `${w.word} · ${E.shortMeaning(w)}`, extra), 900).then(() => { if (lesson && lesson.cur === q) act.next(); });
   } else {
-    lesson.streak = 0;
+    setCombo(0);
     lesson.steps.splice(Math.min(lesson.i + 4, lesson.steps.length), 0, { kind: "q", id, type: "meaning" });
     render();
   }

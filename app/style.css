@@ -151,6 +151,7 @@ button{font-family:var(--font);color:inherit;cursor:pointer}
 #island{position:fixed;z-index:50;top:8px;left:50%;transform:translateX(-50%);width:126px;height:37px;border-radius:19px;background:#000;color:#fff;
   display:flex;align-items:center;gap:10px;padding:0 12px;overflow:hidden;opacity:0;pointer-events:none;
   transition:width .35s cubic-bezier(.2,.9,.3,1.1),height .35s cubic-bezier(.2,.9,.3,1.1),border-radius .35s,opacity .15s}
+@media (display-mode:standalone){#island{top:11px}} /* home-screen app: grow out of the real Dynamic Island */
 #island.open{opacity:1;width:min(361px,calc(100vw - 32px));height:48px;border-radius:24px}
 #island > *{opacity:0;transition:opacity .15s .12s;white-space:nowrap}
 #island.open > *{opacity:1}

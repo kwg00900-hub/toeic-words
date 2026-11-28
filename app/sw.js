@@ -1,6 +1,6 @@
 // Offline support: serve from cache first, refresh the cache in the background (stale-while-revalidate).
 // Bump VERSION when the file list changes; content updates arrive on the next launch either way.
-const VERSION = "toeic-v7";
+const VERSION = "toeic-v8";
 const CORE = ["./", "index.html", "style.css", "app.js", "engine.js", "manifest.webmanifest", "icon-180.png", "../data/words.json"];
 
 self.addEventListener("install", (e) => {
