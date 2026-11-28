@@ -1,4 +1,5 @@
 import * as E from "./engine.js";
+import { BUILD } from "./version.js";
 
 const KEY = "toeic-words-v1";
 const DAY = 864e5;
@@ -465,6 +466,7 @@ function renderStats() {
     <button class="row" data-act="exportData"><div class="main"><p>기록 내보내기</p><p>파일로 저장해 두면 앱을 지우거나 폰을 바꿔도 되살릴 수 있어요</p></div></button>
     <button class="row" data-act="importData"><div class="main"><p>기록 불러오기</p><p>내보낸 파일로 지금 기록을 바꿔요</p></div></button>
     <input type="file" id="importFile" accept="application/json,.json" hidden>
+    <p class="pos center" style="margin:32px 0 16px">버전 ${BUILD} 배포</p>
     </div>${tabbar("stats")}</div>`;
 }
 
