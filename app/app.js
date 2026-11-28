@@ -258,7 +258,8 @@ function renderLesson() {
   const hints = (q.hints || []).slice(0, q.hintsShown).map((h, k) => `<div class="hint"><em>힌트 ${k + 1}</em>${esc(h)}</div>`).join("");
   const hintBtn = q.hints && !q.answered && q.hintsShown < q.hints.length
     ? `<button class="text-btn center" style="margin-top:8px" data-act="hint">${icon("bulb")}${q.hintsShown ? "힌트 더 보기" : "힌트 보기"}</button>` : "";
-  $app.innerHTML = `<div class="screen">${bar}<div class="body">${main}${hints}${optionsHtml(q)}${hintBtn}</div></div>${q.answered && !q.answered.ok ? sheetHtml(w, q) : ""}`;
+  const muteBtn = q.type === "listen" && !q.answered ? `<button class="text-btn center" data-act="noAudio">지금 들을 수 없어요</button>` : "";
+  $app.innerHTML = `<div class="screen">${bar}<div class="body">${main}${hints}${optionsHtml(q)}${hintBtn}${muteBtn}</div></div>${q.answered && !q.answered.ok ? sheetHtml(w, q) : ""}`;
   if (q.type === "listen" && !q.played) { q.played = true; speak(q.audio); }
 }
 
@@ -530,6 +531,12 @@ const act = {
   sayWord: () => speak(words[lesson.steps[lesson.i].id - 1].word),
   hint: () => { lesson.cur.hintsShown++; lesson.cur.hinted = true; render(); },
   play: () => speak(lesson.cur.audio),
+  noAudio: () => { // this lesson only: remaining listen questions become text questions, no penalty
+    speechSynthesis.cancel();
+    for (const s of lesson.steps.slice(lesson.i)) if (s.type === "listen") s.type = words[s.id - 1].word.includes(" ") ? "meaning" : "blank";
+    prepStep();
+    render();
+  },
   slow: () => { lesson.cur.hinted = true; speak(lesson.cur.audio, 0.7); },
   exportData,
   theme: ({ v }) => { localStorage.setItem(THEME_KEY, v); applyTheme(); render(); },
