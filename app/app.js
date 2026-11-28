@@ -171,7 +171,7 @@ function renderHome() {
         <div style="padding-bottom:18px"><span>예상 시간</span><span>약 ${plan.minutes}분 · 레슨 ${plan.lessons}개</span></div></div>
         <button class="btn primary" data-act="intro">${loadPause() ? "레슨 이어서 하기" : st.daily.lessons ? "이어서 학습하기" : "오늘 학습 시작"}</button></div>`
     : `<div class="card"><p style="font:500 var(--t5);color:var(--grey700);margin-bottom:16px">복습할 단어가 생기면 여기에 알려드릴게요.</p>
-        <button class="btn primary" data-act="intro" data-extra="1">새 단어 10개 더 배우기</button></div>`;
+        <button class="btn primary" data-act="intro" data-extra="1">새 단어 ${E.LESSON_SIZE}개 더 배우기</button></div>`;
   $app.innerHTML = `<div class="screen"><div class="body">
     <div class="top" style="padding-top:20px"><p class="sub" style="margin:0 0 4px;font-size:15px">${streak ? `${streak}일째 공부하고 있어요` : "오늘부터 시작해요"}</p>
     <p class="title t3">${plan.total ? `오늘 공부할 단어 ${plan.total}개` : "오늘 할 일을 다 했어요"}</p></div>${card}

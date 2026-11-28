@@ -1,9 +1,9 @@
 // Pure learning engine (no DOM): scheduling, lesson building, question generation.
 // Runs in the browser and in node (engine.test.mjs).
 
-export const LESSON_SIZE = 10;
-export const NEW_PER_DAY = 20;
-export const PHRASE_SLOTS = 4;
+export const LESSON_SIZE = 15;
+export const NEW_PER_DAY = 30; // 20 words + 10 phrases
+export const PHRASE_SLOTS = 5; // a third of each lesson
 export const TIERS = ["S", "A", "B", "C", "P1", "D"];
 export const TIER_LABEL = { S: "S 최빈출", A: "A 고빈출", B: "B 중빈출", C: "C 고난도", P1: "P1 사진 묘사", D: "D 덩어리 표현" };
 const DAY = 864e5;
@@ -186,7 +186,7 @@ function pickNew(words, st, n, now) {
   const take = (w) => { picks.push(w.id); usedPrefixes.add(prefix(w)); };
   // the last PHRASE_SLOTS of a lesson are phrases: one Part 1 photo phrase while any are left, the rest chunk expressions
   const unseen = (w) => !st.cards[w.id] && !st.daily.newIds.includes(w.id);
-  const want = Math.min(PHRASE_SLOTS, Math.floor(n * 0.4));
+  const want = Math.min(PHRASE_SLOTS, Math.round(n / 3));
   const phrases = [];
   const p1 = words.find((w) => w.tier === "P1" && unseen(w));
   if (p1 && want) phrases.push(p1);

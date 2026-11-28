@@ -34,7 +34,7 @@ const st = E.freshState();
 let lesson = E.buildLesson(words, st, now);
 assert.equal(lesson.length, E.LESSON_SIZE);
 assert.ok(lesson.every((x) => x.isNew && ["S", "P1", "D"].includes(words[x.id - 1].tier)), "only open tiers");
-assert.equal(lesson.filter((x) => ["P1", "D"].includes(words[x.id - 1].tier)).length, E.PHRASE_SLOTS, "4 phrases per lesson");
+assert.equal(lesson.filter((x) => ["P1", "D"].includes(words[x.id - 1].tier)).length, E.PHRASE_SLOTS, "phrase slots per lesson");
 assert.ok(lesson.slice(-E.PHRASE_SLOTS).every((x) => ["P1", "D"].includes(words[x.id - 1].tier)), "phrases come last");
 const prefixes = lesson.map((x) => words[x.id - 1].word.slice(0, 4).toLowerCase());
 assert.equal(new Set(prefixes).size, prefixes.length, "no look-alike words in one lesson");
