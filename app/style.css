@@ -12,11 +12,10 @@
   --t5:17px/25.5px var(--font);--t6:15px/22.5px var(--font);--t7:13px/19.5px var(--font);--st12:12px/18px var(--font);
   --safe-b:env(safe-area-inset-bottom,0px);
   --bg:#ffffff;--surface:#ffffff;--toast-bg:#333d4b;
-  color-scheme:light dark;
+  color-scheme:light;--seg-on:#ffffff;
 }
-/* 다크 모드: 시스템 설정을 따름. 회색 단계를 뒤집고, 옅은 색 배경은 반투명으로 바꿈 */
-@media (prefers-color-scheme:dark){
-  :root{
+/* 다크 모드: <html data-theme="dark"> (시스템 설정 또는 기록 탭의 화면 모드). 회색 단계를 뒤집고, 옅은 색 배경은 반투명으로 바꿈 */
+:root[data-theme=dark]{
     --bg:#17171c;--surface:#202027;--toast-bg:#3c3c47;
     --grey50:#202027;--grey100:#2c2c35;--grey200:#3c3c47;--grey300:#4d4d59;--grey400:#62626d;
     --grey500:#7e7e87;--grey600:#9e9ea4;--grey700:#c3c3c6;--grey800:#e4e4e5;--grey900:#ffffff;
@@ -25,10 +24,10 @@
     --green50:rgba(3,178,108,.16);--green600:#15c47e;
     --orange50:rgba(254,152,0,.14);
     --greyOpacity100:rgba(255,255,255,.08);
-  }
-  .sheet{box-shadow:0 -8px 24px rgba(0,0,0,.4)}
-  #island{box-shadow:0 0 0 1px rgba(255,255,255,.08)}
+  color-scheme:dark;--seg-on:#4d4d59;
 }
+[data-theme=dark] .sheet{box-shadow:0 -8px 24px rgba(0,0,0,.4)}
+[data-theme=dark] #island{box-shadow:0 0 0 1px rgba(255,255,255,.08)}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 html,body{height:100%}
 body{font-family:var(--font);background:var(--bg);color:var(--grey900);-webkit-font-smoothing:antialiased;overscroll-behavior:none}
@@ -116,6 +115,9 @@ button{font-family:var(--font);color:inherit;cursor:pointer}
 .cal-cell.l3{background:var(--blue500);color:#fff}
 .cal-cell.lf{background:none;border:1px dashed var(--grey200)}
 .cal-cell.today{box-shadow:inset 0 0 0 2px var(--grey900)}
+.seg{display:flex;background:var(--grey100);border-radius:12px;padding:3px;margin-top:12px}
+.seg button{flex:1;height:38px;border:0;background:none;border-radius:10px;font:600 var(--t6);color:var(--grey600)}
+.seg button.on{background:var(--seg-on);color:var(--grey900);box-shadow:0 1px 3px rgba(0,0,0,.12)}
 .ok{color:var(--green600)}.doing{color:var(--blue600)}.locked{color:var(--grey500)}
 .mini-bar{height:4px;background:var(--grey100);border-radius:2px;margin-top:8px;overflow:hidden}
 .mini-bar i{display:block;height:100%;background:var(--blue500)}

@@ -22,6 +22,17 @@ let ui = { view: "home" };
 let lesson = null;
 let diag = null;
 
+// ── theme (index.html sets it once before first paint; this keeps it in sync) ──
+const THEME_KEY = "toeic-theme";
+const darkQuery = matchMedia("(prefers-color-scheme: dark)");
+const themePref = () => localStorage.getItem(THEME_KEY) || "system";
+function applyTheme() {
+  const dark = themePref() === "dark" || (themePref() === "system" && darkQuery.matches);
+  document.documentElement.dataset.theme = dark ? "dark" : "light";
+  document.querySelector('meta[name="theme-color"]').content = dark ? "#17171c" : "#ffffff";
+}
+darkQuery.addEventListener("change", applyTheme);
+
 // ── storage ──
 function load() {
   const raw = localStorage.getItem(KEY);
@@ -331,10 +342,6 @@ function renderBook() {
       `<span class="state doing">${icon("dot")}${pct}%</span>`);
   }).join("");
   $app.innerHTML = `<div class="screen"><div class="body"><div class="top" style="padding-top:20px"><p class="title t3">단어장</p></div>${rows}
-    <p class="section-label" style="margin-top:32px">학습 기록 백업</p>
-    <button class="row" data-act="exportData"><div class="main"><p>기록 내보내기</p><p>파일로 저장해 두면 앱을 지우거나 폰을 바꿔도 되살릴 수 있어요</p></div></button>
-    <button class="row" data-act="importData"><div class="main"><p>기록 불러오기</p><p>내보낸 파일로 지금 기록을 바꿔요</p></div></button>
-    <input type="file" id="importFile" accept="application/json,.json" hidden>
     </div>${tabbar("book")}</div>`;
 }
 
@@ -420,6 +427,13 @@ function renderStats() {
     <div class="cal">${cal}</div>
     <p class="pos" style="margin-top:8px">공부한 날 ${S.studyDays}일 · 공부한 단어 ${S.studied.toLocaleString()}개</p>`}
     ${hard ? `<p class="section-label" style="margin-top:32px">자주 틀리는 단어</p>${hard}` : ""}
+    <p class="section-label" style="margin-top:32px">화면 모드</p>
+    <div class="seg" role="radiogroup" aria-label="화면 모드">${[["system", "시스템 설정"], ["light", "라이트"], ["dark", "다크"]].map(([v, label]) =>
+      `<button role="radio" aria-checked="${themePref() === v}" class="${themePref() === v ? "on" : ""}" data-act="theme" data-v="${v}">${label}</button>`).join("")}</div>
+    <p class="section-label" style="margin-top:32px">학습 기록 백업</p>
+    <button class="row" data-act="exportData"><div class="main"><p>기록 내보내기</p><p>파일로 저장해 두면 앱을 지우거나 폰을 바꿔도 되살릴 수 있어요</p></div></button>
+    <button class="row" data-act="importData"><div class="main"><p>기록 불러오기</p><p>내보낸 파일로 지금 기록을 바꿔요</p></div></button>
+    <input type="file" id="importFile" accept="application/json,.json" hidden>
     </div>${tabbar("stats")}</div>`;
 }
 
@@ -518,6 +532,7 @@ const act = {
   play: () => speak(lesson.cur.audio),
   slow: () => { lesson.cur.hinted = true; speak(lesson.cur.audio, 0.7); },
   exportData,
+  theme: ({ v }) => { localStorage.setItem(THEME_KEY, v); applyTheme(); render(); },
   importData: () => document.getElementById("importFile").click(),
 };
 
