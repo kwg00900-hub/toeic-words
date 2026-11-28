@@ -51,6 +51,7 @@ export function review(c, g, now) {
   return {
     s, d, last: now, due: startOfDay(now) + ivl * DAY,
     reps: (c?.reps || 0) + 1, lapses: (c?.lapses || 0) + (c && g === 1 ? 1 : 0),
+    miss: (c?.miss || 0) + (g === 1 ? 1 : 0), // every first-attempt miss, new words included (for '자주 틀리는 단어')
   };
 }
 
@@ -69,7 +70,7 @@ export const dayKey = (ms) => {
 };
 
 export function freshState() {
-  return { v: 1, cards: {}, unlocked: [], onboarded: false, daily: { date: "", newIds: [], lessons: 0 }, streak: { last: "", count: 0 } };
+  return { v: 1, cards: {}, unlocked: [], onboarded: false, daily: { date: "", newIds: [], lessons: 0 }, streak: { last: "", count: 0 }, history: {} };
 }
 
 export function rollDay(st, now) {
@@ -86,6 +87,53 @@ export function finishLesson(st, now) {
     st.streak.count = st.streak.last === yesterday ? st.streak.count + 1 : 1;
     st.streak.last = today;
   }
+}
+
+export function currentStreak(st, now) {
+  return [dayKey(now), dayKey(now - DAY)].includes(st.streak.last) ? st.streak.count : 0;
+}
+
+// ── history (per day) ──
+const HISTORY_DAYS = 400;
+function dayLog(st, now) {
+  st.history ??= {};
+  return (st.history[dayKey(now)] ??= { answers: 0, correct: 0, lessons: 0, ms: 0 });
+}
+export function logAnswer(st, now, ok) {
+  const d = dayLog(st, now);
+  d.answers++;
+  if (ok) d.correct++;
+}
+export function logLesson(st, now, ms) {
+  const d = dayLog(st, now);
+  d.lessons++;
+  d.ms += Math.min(Math.max(0, ms), 30 * 60e3); // cap: a lesson left open overnight shouldn't count as hours
+  const cutoff = dayKey(now - HISTORY_DAYS * DAY);
+  for (const k of Object.keys(st.history)) if (k < cutoff) delete st.history[k];
+}
+
+export function stats(words, st, now) {
+  const h = st.history || {};
+  const day = (offset) => { const d = new Date(now); d.setDate(d.getDate() + offset); return d; };
+  const last7 = Array.from({ length: 7 }, (_, i) => {
+    const d = day(i - 6), log = h[dayKey(d.getTime())] || { answers: 0, correct: 0, ms: 0 };
+    return { key: dayKey(d.getTime()), label: "일월화수목금토"[d.getDay()], ...log };
+  });
+  const week = last7.reduce((a, x) => ({ answers: a.answers + x.answers, correct: a.correct + x.correct, ms: a.ms + x.ms }), { answers: 0, correct: 0, ms: 0 });
+  const today = new Date(now);
+  const end = 6 - today.getDay(); // calendar ends on this week's Saturday
+  const calendar = Array.from({ length: 35 }, (_, i) => {
+    const d = day(end - 34 + i), key = dayKey(d.getTime());
+    return { key, date: d.getDate(), month: d.getMonth() + 1, answers: h[key]?.answers || 0, today: key === dayKey(now), future: i > 34 - end };
+  });
+  const cards = Object.entries(st.cards);
+  const hard = cards.map(([id, c]) => ({ id: +id, miss: c.miss ?? c.lapses })).filter((x) => x.miss > 0)
+    .sort((a, b) => b.miss - a.miss).slice(0, 10);
+  return {
+    streak: currentStreak(st, now), studyDays: Object.values(h).filter((x) => x.answers > 0).length,
+    studied: cards.length, learned: cards.filter(([, c]) => learned(c)).length,
+    week, last7, calendar, hard,
+  };
 }
 
 const learned = (c) => !!c && c.s >= 3;

@@ -77,3 +77,19 @@ E.finishLesson(st4, now);
 assert.equal(st4.streak.count, 2);
 
 console.log("engine ok");
+
+// history + stats
+const st5 = E.freshState();
+E.logAnswer(st5, now, true); E.logAnswer(st5, now, false); E.logLesson(st5, now, 5 * 60e3);
+E.logLesson(st5, now - 2 * DAY, 99 * 60e3);
+st5.cards[1] = E.review(E.review(undefined, 1, now - DAY), 1, now);
+const S = E.stats(words, st5, now);
+assert.equal(S.week.answers, 2); assert.equal(S.week.correct, 1);
+assert.equal(S.week.ms, 35 * 60e3, "lesson time is capped at 30 min");
+assert.equal(S.last7.length, 7); assert.equal(S.last7[6].key, E.dayKey(now));
+assert.equal(S.calendar.length, 35); assert.ok(S.calendar.some((c) => c.today && c.answers === 2));
+assert.equal(new Date(2026, 10, 28).getDay(), 6); assert.ok(S.calendar[34].today, "Saturday is the last cell");
+assert.deepEqual(S.hard, [{ id: 1, miss: 2 }]);
+E.logLesson(st5, now + 500 * DAY, 0);
+assert.ok(!st5.history[E.dayKey(now)], "old history pruned");
+console.log("stats ok");

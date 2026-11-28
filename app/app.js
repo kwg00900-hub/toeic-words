@@ -80,7 +80,8 @@ const progressBar = (done, total) => `<div class="navbar"><button class="icon-bt
   <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${done}"><div class="bar"><i style="width:${(done / total) * 100}%"></i></div><span>${done}/${total}</span></div></div>`;
 const tabbar = (on) => `<nav class="tabbar">
   <button class="${on === "home" ? "on" : ""}" data-act="home">${icon("home")}학습</button>
-  <button class="${on === "book" ? "on" : ""}" data-act="book">${icon("book")}단어장</button></nav>`;
+  <button class="${on === "book" ? "on" : ""}" data-act="book">${icon("book")}단어장</button>
+  <button class="${on === "stats" ? "on" : ""}" data-act="stats">${icon("chart")}기록</button></nav>`;
 
 function optionsHtml(q) {
   const a = q.answered;
@@ -149,7 +150,7 @@ function renderHome() {
   const plan = E.todayPlan(words, st, now);
   const open = E.openTiers(words, st);
   const stage = ["S", "A", "B", "C"].find((t) => open.has(t) && words.some((w) => w.tier === t && !st.cards[w.id])) || "C";
-  const streak = [E.dayKey(now), E.dayKey(now - DAY)].includes(st.streak.last) ? st.streak.count : 0;
+  const streak = E.currentStreak(st, now);
   const card = plan.total
     ? `<div class="card"><div class="kv">
         <div style="padding-top:0"><span>복습</span><span>${plan.due}개</span></div>
@@ -187,7 +188,7 @@ function startLesson(items) {
     steps.push({ kind: "q", id: it.id, type: it.type });
   }
   lesson = { steps, i: 0, total: items.length, solved: new Set(), first: new Map(), claim: new Set(),
-    isNew: new Set(items.filter((x) => x.isNew).map((x) => x.id)), streak: 0, cur: null };
+    isNew: new Set(items.filter((x) => x.isNew).map((x) => x.id)), streak: 0, cur: null, started: Date.now() };
   prepStep();
   render();
 }
@@ -259,6 +260,7 @@ function lessonAnswer(i) {
   if (!lesson.first.has(id)) { // only the first attempt in a lesson is scheduled
     const now = Date.now();
     lesson.first.set(id, ok);
+    E.logAnswer(st, now, ok);
     let grade = E.gradeFor({ correct: ok, ms: performance.now() - q.t0, hinted: q.hinted, type: q.type });
     if (ok && lesson.claim.has(id)) grade = 4;
     st.cards[id] = E.review(st.cards[id], grade, now);
@@ -281,6 +283,7 @@ function lessonAnswer(i) {
 
 function finishLessonUI() {
   E.finishLesson(st, Date.now());
+  E.logLesson(st, Date.now(), Date.now() - lesson.started);
   save();
   const wrong = [...lesson.first].filter(([, ok]) => !ok).map(([id]) => id);
   ui = { view: "result", total: lesson.total, ok: lesson.total - wrong.length, wrong, no: st.daily.lessons };
@@ -391,6 +394,35 @@ function renderMemory() {
       : `<p class="sub">아직 공부한 단어가 없어요. 첫 레슨을 끝내면 여기에 쌓여요.</p>`}</div></div>`;
 }
 
+// ── 기록 tab ──
+function renderStats() {
+  const now = Date.now();
+  const S = E.stats(words, st, now);
+  const pct = (a, b) => (b ? Math.round((a / b) * 100) : 0);
+  const max = Math.max(1, ...S.last7.map((d) => d.answers));
+  const level = (n) => (n === 0 ? 0 : n < 10 ? 1 : n < 30 ? 2 : 3);
+  const cal = S.calendar.map((c) => `<span class="cal-cell l${c.future ? "f" : level(c.answers)}${c.today ? " today" : ""}"
+      aria-label="${c.month}월 ${c.date}일 ${c.future ? "" : `${c.answers}문제`}">${c.date === 1 ? `${c.month}/1` : ""}</span>`).join("");
+  const bars = S.last7.map((d) => `<div class="bar-col"><span class="bar-num">${d.answers || ""}</span>
+      <div class="bar-track"><i style="height:${(d.answers / max) * 100}%"></i></div>
+      <span class="bar-label${d.key === E.dayKey(now) ? " today" : ""}">${d.label}</span></div>`).join("");
+  const hard = S.hard.map(({ id, miss }) => wordRow(words[id - 1], `${E.shortMeaning(words[id - 1])}`, `<span class="state" style="color:var(--red600)">${miss}번 틀림</span>`)).join("");
+  const empty = !S.studyDays;
+  $app.innerHTML = `<div class="screen"><div class="body">
+    <div class="top" style="padding-top:20px"><p class="title t3">기록</p></div>
+    <div class="stat" style="margin-top:0"><div><p>연속 학습</p><p>${S.streak}일</p></div><div><p>최근 7일 공부 시간</p><p>${Math.round(S.week.ms / 60e3)}분</p></div></div>
+    <div class="stat"><div><p>최근 7일 정답률</p><p>${S.week.answers ? `${pct(S.week.correct, S.week.answers)}%` : "–"}</p></div><div><p>익힌 단어</p><p>${S.learned.toLocaleString()}개</p></div></div>
+    ${empty ? `<p class="sub" style="margin-top:28px">아직 기록이 없어요. 레슨을 끝내면 여기에 쌓여요.</p>` : `
+    <p class="section-label" style="margin-top:32px">최근 7일 푼 문제</p>
+    <div class="bars">${bars}</div>
+    <p class="section-label" style="margin-top:32px">학습 달력 · 진할수록 많이 푼 날</p>
+    <div class="cal-head">${"일월화수목금토".split("").map((d) => `<span>${d}</span>`).join("")}</div>
+    <div class="cal">${cal}</div>
+    <p class="pos" style="margin-top:8px">공부한 날 ${S.studyDays}일 · 공부한 단어 ${S.studied.toLocaleString()}개</p>`}
+    ${hard ? `<p class="section-label" style="margin-top:32px">자주 틀리는 단어</p>${hard}` : ""}
+    </div>${tabbar("stats")}</div>`;
+}
+
 // ── backup ──
 async function exportData() {
   const name = `toeic-words-${E.dayKey(Date.now())}.json`;
@@ -428,6 +460,8 @@ function parseBackup(text) {
     unlocked: Array.isArray(x.unlocked) ? x.unlocked.filter((t) => ["A", "B", "C"].includes(t)) : [],
     daily: Array.isArray(x.daily?.newIds) && x.daily.newIds.every(Number.isInteger) && typeof x.daily.date === "string" ? x.daily : fresh.daily,
     streak: typeof x.streak?.last === "string" && Number.isInteger(x.streak?.count) ? x.streak : fresh.streak,
+    history: Object.fromEntries(Object.entries(x.history && typeof x.history === "object" ? x.history : {})
+      .filter(([k, d]) => /^\d{4}-\d{2}-\d{2}$/.test(k) && ["answers", "correct", "lessons", "ms"].every((f) => Number.isFinite(d?.[f])))),
   };
 }
 
@@ -459,6 +493,7 @@ const act = {
   },
   home: () => { lesson = null; ui = { view: "home" }; render(); },
   book: () => { ui = { view: "book" }; render(); },
+  stats: () => { ui = { view: "stats", open: null }; render(); },
   tier: ({ t }) => { ui = { view: "words", tier: t, open: null }; render(); },
   memory: () => { ui = { view: "memory", open: null }; render(); },
   toggle: ({ id }) => { ui.open = ui.open === +id ? null : +id; render(); },
@@ -503,12 +538,12 @@ document.addEventListener("keydown", (e) => {
 
 // a new day may have started while the app sat in the background
 document.addEventListener("visibilitychange", () => {
-  if (!document.hidden && !lesson && !diag && ["home", "book"].includes(ui.view)) render();
+  if (!document.hidden && !lesson && !diag && ["home", "book", "stats"].includes(ui.view)) render();
 });
 
 function render() {
   // toasts sit above the tab bar; elsewhere they would cover the bottom CTA
-  if (diag || lesson || !["home", "book"].includes(ui.view) || !st.onboarded) $toast.classList.remove("show");
+  if (diag || lesson || !["home", "book", "stats"].includes(ui.view) || !st.onboarded) $toast.classList.remove("show");
   // keep the list where it was when re-rendering the same screen (e.g. opening a word)
   const key = diag || lesson ? null : `${ui.view}:${ui.tier || ""}`;
   const keep = key && key === lastKey ? $app.querySelector(".body")?.scrollTop : 0;
@@ -516,7 +551,7 @@ function render() {
   if (diag) renderDiag();
   else if (!st.onboarded) renderOnboard();
   else if (lesson) renderLesson();
-  else ({ intro: renderIntro, result: renderResult, book: renderBook, words: renderWords, memory: renderMemory }[ui.view] || renderHome)();
+  else ({ intro: renderIntro, result: renderResult, book: renderBook, words: renderWords, memory: renderMemory, stats: renderStats }[ui.view] || renderHome)();
   if (keep) $app.querySelector(".body").scrollTop = keep;
 }
 let lastKey = null;
