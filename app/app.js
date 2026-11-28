@@ -88,8 +88,9 @@ function toast(text, withLock = false) {
 }
 
 // ── shared pieces ──
+let lastBar = 0; // the bar is rebuilt on every render; start it at the old width so it animates to the new one
 const progressBar = (done, total) => `<div class="navbar"><button class="icon-btn" aria-label="그만하기" data-act="quit">${icon("close")}</button>
-  <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${done}"><div class="bar"><i style="width:${(done / total) * 100}%"></i></div><span>${done}/${total}</span></div></div>`;
+  <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${done}"><div class="bar"><i style="width:${lastBar}%" data-w="${(lastBar = (done / total) * 100)}"></i></div><span>${done}/${total}</span></div></div>`;
 const tabbar = (on) => `<nav class="tabbar">
   <button class="${on === "home" ? "on" : ""}" data-act="home">${icon("home")}학습</button>
   <button class="${on === "book" ? "on" : ""}" data-act="book">${icon("book")}단어장</button>
@@ -199,6 +200,7 @@ function startLesson(items) {
     if (it.isNew) steps.push({ kind: "intro", id: it.id });
     steps.push({ kind: "q", id: it.id, type: it.type });
   }
+  lastBar = 0;
   lesson = { steps, i: 0, total: items.length, solved: new Set(), first: new Map(), claim: new Set(),
     isNew: new Set(items.filter((x) => x.isNew).map((x) => x.id)), cur: null, started: Date.now() };
   prepStep();
@@ -226,6 +228,7 @@ function loadPause() {
   return null;
 }
 function resumeLesson(p) {
+  lastBar = 0;
   lesson = { steps: p.steps, i: 0, total: p.total, solved: new Set(p.solved), first: new Map(p.first), claim: new Set(p.claim),
     isNew: new Set(p.isNew), cur: null, started: Date.now() - p.ms };
   prepStep();
@@ -616,7 +619,11 @@ function render() {
   else if (lesson) renderLesson();
   else ({ intro: renderIntro, result: renderResult, book: renderBook, words: renderWords, memory: renderMemory, stats: renderStats }[ui.view] || renderHome)();
   if (keep) $app.querySelector(".body").scrollTop = keep;
+  $app.querySelectorAll("[data-w]").forEach((el) => { el.offsetWidth; el.style.width = `${el.dataset.w}%`; });
 }
+
+// iOS Safari only shows :active press states when a touch listener exists
+document.addEventListener("touchstart", () => {}, { passive: true });
 let lastKey = null;
 
 async function init() {

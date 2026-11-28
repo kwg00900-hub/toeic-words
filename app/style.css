@@ -165,3 +165,23 @@ button{font-family:var(--font);color:inherit;cursor:pointer}
 #toast{position:fixed;z-index:40;left:50%;bottom:calc(76px + var(--safe-b));transform:translate(-50%,8px);width:calc(100% - 32px);max-width:398px;background:var(--toast-bg);color:#fff;border-radius:14px;padding:14px 16px;font:500 var(--t6);display:flex;gap:10px;align-items:center;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
 #toast.show{opacity:1;transform:translate(-50%,0)}
 #toast svg{width:20px;height:20px;flex:none;color:#b0b8c1}
+
+/* 누름 피드백: TDS 버튼·ListRow처럼 눌린 순간 어두운 층 + 살짝 눌림 */
+.btn,.opt,.stat > button,.seg button,.tabbar button,.big-speaker,.text-btn,.icon-btn{transition:transform .2s cubic-bezier(.2,.9,.3,1.2),background .15s,filter .15s}
+.btn:active,.stat > button:active{transform:scale(.96);transition-duration:.08s}
+.btn.primary:active{filter:brightness(.92)}
+.opt:active:not([disabled]){transform:scale(.98);transition-duration:.08s}
+.tabbar button:active,.text-btn:active{transform:scale(.92);opacity:.7;transition-duration:.08s}
+.big-speaker:active{transform:scale(.92);transition-duration:.08s}
+.icon-btn:active{transform:scale(.9);transition-duration:.08s}
+.seg button:active{transform:scale(.95);transition-duration:.08s}
+.row,.word-item{transition:background .15s,box-shadow .15s;border-radius:6px}
+button.row:active{background:var(--greyOpacity100);box-shadow:0 0 0 8px var(--greyOpacity100)}
+
+/* 채점 순간: 정답은 톡 튀고, 오답은 좌우로 흔들림 (TDS 체크박스 흔들림) */
+.opt.right{animation:pop .35s cubic-bezier(.2,.9,.3,1.4)}
+.opt.wrong{animation:shake .4s}
+.opt svg{animation:pop .3s .05s both cubic-bezier(.2,.9,.3,1.6)}
+@keyframes pop{0%{transform:scale(.96)}60%{transform:scale(1.03)}100%{transform:scale(1)}}
+@keyframes shake{0%,100%{transform:none}20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:0s!important}}
