@@ -1,0 +1,40 @@
+word|example|collocation|derivatives|meaning_fix
+lean against|A bicycle is [leaning against] the fence.|-|-|
+be stacked|Chairs [are stacked] in the corner.|-|stack(v)|
+be lined up|Cars [are lined up] along the street.|-|line up(v)|
+be propped against|A ladder [is propped against] the wall.|-|prop(v)|
+be suspended from|A lamp [is suspended from] the ceiling.|-|suspend(v)|
+be mounted on|A clock [is mounted on] the wall.|-|mount(v)|
+be arranged in a row|The chairs [are arranged in a row].|-|arrange(v)|
+be displayed|Fruit [is displayed] in baskets.|-|display(v)|
+be hung on|Pictures [are hung on] the wall.|-|hang(v)|
+be being repaired|The road [is being repaired].|-|repair(v)|
+be piled up|Books [are piled up] on the desk.|-|pile(v)|
+be scattered|Papers [are scattered] on the floor.|-|scatter(v)|
+be unoccupied|Some of the tables [are unoccupied].|-|occupy(v)|
+be shaded|The patio [is shaded] by an umbrella.|-|shade(n)|
+be overlooking|The balcony [is overlooking] the sea.|-|overlook(v)|
+be facing|The houses [are facing] the river.|-|face(v)|
+be reaching for|A woman [is reaching for] a box on the shelf.|-|reach(v)|
+be examining|A man [is examining] a document.|-|examine(v)|
+be leaning over|A worker [is leaning over] a table.|-|lean(v)|
+be strolling|People [are strolling] along the beach.|-|stroll(v)|
+be boarding|Passengers [are boarding] the bus.|-|board(v)|
+be loading|Workers [are loading] boxes onto a truck.|-|load(v)|
+be unloading|A man [is unloading] a van.|-|unload(v)|
+be wiping|A woman [is wiping] a counter.|-|wipe(v)|
+be sweeping|A man [is sweeping] the sidewalk.|-|sweep(v)|
+be mopping|A worker [is mopping] the floor.|-|mop(v)|
+be pushing a cart|A woman [is pushing a cart] down the aisle.|-|-|
+be trying on|A man [is trying on] a jacket.|-|try on(v)|
+be handing out|A woman [is handing out] flyers.|-|hand out(v)|
+be filling out|A man [is filling out] a form.|-|fill out(v)|
+be adjusting|A woman [is adjusting] a microscope.|-|adjust(v)|
+be pouring|A waiter [is pouring] water into a glass.|-|pour(v)|
+be watering|A man [is watering] the plants.|-|water(v)|
+be planting|Some people [are planting] trees.|-|plant(v)|
+be setting up|Workers [are setting up] a tent.|-|set up(v)|
+be taking down|A man [is taking down] a sign.|-|take down(v)|
+be rolling up|A woman [is rolling up] her sleeves.|-|roll up(v)|
+be leaning on|A man [is leaning on] a railing.|-|lean(v)|
+be resting|Some people [are resting] on a bench.|-|rest(v)|

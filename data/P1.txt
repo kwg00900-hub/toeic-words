@@ -1,0 +1,40 @@
+word|pos|meaning
+lean against|phr|~에 기대다
+be stacked|phr|쌓여 있다
+be lined up|phr|일렬로 늘어서 있다
+be propped against|phr|~에 기대어 세워져 있다
+be suspended from|phr|~에 매달려 있다
+be mounted on|phr|~에 설치되어 있다
+be arranged in a row|phr|한 줄로 정렬되어 있다
+be displayed|phr|진열되어 있다
+be hung on|phr|~에 걸려 있다
+be being repaired|phr|수리되고 있다
+be piled up|phr|쌓여 있다
+be scattered|phr|흩어져 있다
+be unoccupied|phr|비어 있다
+be shaded|phr|그늘져 있다
+be overlooking|phr|~을 내려다보고 있다
+be facing|phr|~을 향하고 있다
+be reaching for|phr|~을 향해 손을 뻗고 있다
+be examining|phr|~을 살펴보고 있다
+be leaning over|phr|~ 위로 몸을 숙이고 있다
+be strolling|phr|거닐고 있다
+be boarding|phr|탑승하고 있다
+be loading|phr|싣고 있다
+be unloading|phr|내리고 있다
+be wiping|phr|닦고 있다
+be sweeping|phr|쓸고 있다
+be mopping|phr|대걸레질하고 있다
+be pushing a cart|phr|카트를 밀고 있다
+be trying on|phr|입어 보고 있다
+be handing out|phr|나눠 주고 있다
+be filling out|phr|작성하고 있다
+be adjusting|phr|조정하고 있다
+be pouring|phr|붓고 있다
+be watering|phr|물을 주고 있다
+be planting|phr|심고 있다
+be setting up|phr|설치하고 있다
+be taking down|phr|철거하고 있다, 받아 적고 있다
+be rolling up|phr|걷어 올리고 있다
+be leaning on|phr|~에 기대고 있다
+be resting|phr|쉬고 있다

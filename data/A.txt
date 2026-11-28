@@ -1,0 +1,857 @@
+word|pos|meaning
+absence|n|부재, 결석
+absolutely|adv|절대적으로, 전적으로
+abundant|adj|풍부한
+academic|adj|학업의, 학술의
+accept|v|받아들이다, 수락하다
+acceptable|adj|받아들일 수 있는
+access|n;v|접근, 이용; 접속하다, 이용하다
+accident|n|사고
+accompany|v|동반하다, 수반하다
+accordingly|adv|그에 따라
+accountant|n|회계사
+accumulate|v|축적하다, 모으다
+acknowledge|v|인정하다, (수령을) 알리다
+activate|v|활성화하다
+actively|adv|적극적으로
+adapt|v|적응하다, 각색하다
+addition|n|추가 (in addition to: ~외에도)
+adequate|adj|적절한, 충분한
+adhere|v|고수하다, 준수하다(to)
+adjacent|adj|인접한(to)
+administer|v|관리하다, 집행하다, 투여하다
+administration|n|행정, 관리, 경영진
+admire|v|감탄하다, 존경하다
+adopt|v|채택하다, 입양하다
+advanced|adj|고급의, 진보한
+advantage|n|이점, 장점
+affect|v|영향을 미치다
+affiliate|n;v|계열사; 제휴하다
+afford|v|~할 여유가 있다
+aim|n;v|목표; 목표로 하다(to)
+aisle|n|통로
+allocate|v|할당하다, 배분하다
+allowance|n|수당, 허용량
+alter|v|변경하다, 수선하다
+alteration|n|변경, 수선
+amend|v|수정하다, 개정하다
+amount|n;v|양, 금액; 총계가 ~에 이르다(to)
+analyst|n|분석가
+anniversary|n|기념일
+announce|v|발표하다, 알리다
+announcement|n|발표, 공지
+anonymous|adj|익명의
+apparel|n|의류
+apparent|adj|분명한, 외견상의
+appeal|n;v|호소, 매력; 호소하다, 마음을 끌다(to)
+appear|v|나타나다, ~인 것 같다
+applaud|v|박수를 치다, 칭찬하다
+appoint|v|임명하다, 지정하다
+appraisal|n|평가, 감정
+architect|n|건축가
+architecture|n|건축(학)
+argue|v|주장하다, 논쟁하다
+article|n|기사, 물품, 조항
+aspect|n|측면
+aspiring|adj|장차 ~가 되려는, 포부가 있는
+assemble|v|조립하다, 모으다
+associate|n;v|동료, 준-; 연관 짓다(with)
+association|n|협회, 연관
+assume|v|가정하다, (책임을) 맡다
+assurance|n|보증, 확신
+atmosphere|n|분위기, 대기
+attempt|n;v|시도; 시도하다
+attentive|adj|주의 깊은, 세심한
+attire|n|복장
+attitude|n|태도
+audience|n|청중, 관객
+audit|n;v|회계 감사; 감사하다
+authentic|adj|진짜의, 진품의
+author|n|작가, 저자
+automate|v|자동화하다
+automotive|adj|자동차의
+availability|n|이용 가능성, 시간 여유
+average|n;adj|평균; 평균의
+background|n|배경, 경력
+baggage|n|수하물
+banquet|n|연회
+bargain|n;v|싼 물건, 거래; 흥정하다
+basis|n|기준, 근거 (on a regular basis: 정기적으로)
+behalf|n|대신, 대표 (on behalf of: ~을 대표하여)
+belongings|n|소지품
+beneficial|adj|유익한
+blueprint|n|청사진, 설계도
+bonus|n|상여금, 보너스
+boost|v;n|증진시키다, 끌어올리다; 증가
+brand|n|상표, 브랜드
+breakthrough|n|돌파구, 획기적 발전
+brief|adj;v|간단한, 짧은; 간단히 알려주다
+briefly|adv|간단히, 잠시
+browse|v|둘러보다, 검색하다
+bulk|n|대량, 대부분 (in bulk: 대량으로)
+bulletin|n|게시, 공고
+bulletin board|phr|게시판
+calculate|v|계산하다
+calendar|n|달력, 일정표
+capable|adj|~할 수 있는(of), 유능한
+capital|n|자본, 수도
+cargo|n|화물
+carry out|phr|수행하다
+carrier|n|운송 회사, 통신사
+cash|n;v|현금; 현금으로 바꾸다
+cashier|n|계산원
+categorize|v|분류하다
+category|n|범주
+cause|n;v|원인, 대의; 초래하다
+caution|n;v|주의; 주의를 주다
+celebrate|v|축하하다, 기념하다
+ceremony|n|의식, 식
+certain|adj|확실한, 특정한
+chair|n;v|의장, 의자; 의장을 맡다
+challenge|n;v|도전, 난제; 이의를 제기하다
+challenging|adj|어려운, 도전적인
+characteristic|n;adj|특징; 특유의
+charity|n|자선 단체, 자선
+checkout|n|계산대, 체크아웃
+chemical|n;adj|화학 물질; 화학의
+circulation|n|발행 부수, 순환
+cite|v|인용하다, 언급하다
+clarify|v|명확히 하다
+classified|adj|분류된, 기밀의 (classified ad: 안내 광고)
+clearance|n|정리, 승인, 재고 정리 (clearance sale)
+clerk|n|점원, 사무원
+closure|n|폐쇄
+coincide|v|동시에 일어나다
+combine|v|결합하다
+comfortable|adj|편안한
+command|n;v|명령, (언어) 구사력; 명령하다
+commence|v|시작하다
+comment|n;v|의견, 논평; 의견을 말하다
+commission|n;v|수수료, 위원회; 의뢰하다
+commit|v|전념하다(to), 저지르다
+commitment|n|약속, 헌신
+communicate|v|소통하다, 전달하다
+community|n|지역 사회, 공동체
+compact|adj|소형의, 간편한
+comparable|adj|비슷한, 비교할 만한
+compatible|adj|호환되는
+compensate|v|보상하다
+competent|adj|유능한
+competition|n|경쟁, 대회
+compile|v|편집하다, 모으다
+complex|adj;n|복잡한; 단지, 복합 건물
+complicated|adj|복잡한
+compliment|n;v|칭찬; 칭찬하다
+comprise|v|구성하다, 이루어지다
+concentrate|v|집중하다
+conclude|v|결론짓다, 끝내다
+conclusion|n|결론
+condition|n|상태, 조건
+confidential|adj|기밀의
+conflict|n;v|갈등, 충돌; 충돌하다
+connect|v|연결하다
+consecutive|adj|연속적인
+consent|n;v|동의; 동의하다
+consequence|n|결과
+conservation|n|보존, 절약
+considerate|adj|사려 깊은
+consideration|n|고려, 배려
+constant|adj|끊임없는, 일정한
+constantly|adv|끊임없이
+construct|v|건설하다
+consume|v|소비하다
+consumption|n|소비
+contemporary|adj|현대의, 동시대의
+content|n;adj|내용(물), 목차; 만족하는
+continuous|adj|계속적인
+contrary|adj;n|반대의; 반대 (on the contrary)
+contrast|n;v|대조; 대조하다
+convenience|n|편의, 편리
+convert|v|전환하다, 개조하다
+convince|v|확신시키다, 설득하다
+cooperate|v|협력하다
+cooperation|n|협력
+copy|n;v|사본, (책) 한 부; 복사하다
+corporate|adj|기업의
+corporation|n|기업, 법인
+correct|adj;v|정확한; 바로잡다
+correspond|v|일치하다, 서신을 주고받다
+cosmetics|n|화장품
+council|n|의회, 위원회
+counter|n|계산대, 판매대
+courier|n|택배, 배달원
+courteous|adj|정중한
+craft|n;v|공예, 기술; 공들여 만들다
+create|v|창조하다, 만들다
+credit|n;v|신용, 공로, 학점; 입금하다, 공을 돌리다
+crew|n|승무원, 작업반
+criteria|n|기준(criterion의 복수)
+crucial|adj|중대한
+cuisine|n|요리(법)
+culinary|adj|요리의
+currency|n|통화
+current|adj|현재의
+customize|v|맞춤 제작하다
+cut back|phr|줄이다, 삭감하다
+damage|n;v|손상; 손상시키다
+dealer|n|판매상, 중개인
+debate|n;v|토론; 토론하다
+debt|n|부채, 빚
+decision|n|결정
+decorate|v|장식하다
+dedicate|v|헌신하다, 바치다
+defect|n|결함
+defective|adj|결함 있는
+definitely|adv|분명히
+degree|n|학위, 정도
+delegation|n|대표단, 위임
+delete|v|삭제하다
+deliberately|adv|고의로, 신중히
+delighted|adj|기쁜
+demanding|adj|힘든, 요구가 많은
+dentist|n|치과 의사
+depart|v|출발하다
+depend|v|의존하다, ~에 달려 있다(on)
+dependable|adj|믿을 만한
+deserve|v|~받을 만하다
+designate|v|지정하다
+desire|n;v|욕구; 원하다
+desk|n|책상, 접수처
+destroy|v|파괴하다
+detect|v|감지하다
+dietary|adj|식이의, 음식의
+differ|v|다르다
+digital|adj|디지털의
+diligent|adj|근면한
+dimension|n|치수, 차원
+diploma|n|졸업장, 수료증
+disappointed|adj|실망한
+discontinue|v|중단하다, 단종하다
+discrepancy|n|불일치, 차이
+dispose|v|처리하다, 버리다(of)
+disruption|n|지장, 중단
+distinguished|adj|저명한, 뛰어난
+district|n|지역, 구역
+diverse|adj|다양한
+diversify|v|다각화하다
+division|n|부서, 분할
+downtown|n;adv|시내; 시내에
+drawing|n|그림, 추첨
+drop off|phr|갖다 놓다, 내려 주다
+duplicate|n;v|사본; 복사하다
+duration|n|기간, 지속 시간
+eager|adj|열망하는
+earnings|n|소득, 수익
+ease|n;v|쉬움, 편안함; 완화하다
+economy|n|경제
+edit|v|편집하다
+edition|n|판, 호
+editor|n|편집자
+educate|v|교육하다
+effectively|adv|효과적으로
+effort|n|노력
+elaborate|adj;v|정교한; 자세히 말하다
+electronic|adj|전자의
+element|n|요소
+eliminate|v|제거하다
+emergency|n|비상(사태)
+emission|n|배출(물)
+employ|v|고용하다, 사용하다
+encouraging|adj|고무적인
+endorse|v|지지하다, 보증하다, 배서하다
+energy|n|에너지
+engage|v|참여시키다, 종사하다(in)
+engineer|n|기술자, 엔지니어
+enjoyable|adj|즐거운
+enlarge|v|확대하다
+enormous|adj|막대한
+enrollment|n|등록(자 수)
+enter|v|들어가다, 입력하다, 참가하다
+entertain|v|즐겁게 하다, 접대하다
+entertainment|n|오락, 연예
+enthusiastic|adj|열정적인
+entitle|v|자격을 주다, 제목을 붙이다
+environment|n|환경
+environmental|adj|환경의
+equally|adv|똑같이
+equip|v|갖추다, 장비를 갖추다
+especially|adv|특히
+estate|n|토지, 재산 (real estate: 부동산)
+eventually|adv|결국
+evident|adj|명백한
+exact|adj|정확한
+examine|v|조사하다, 검사하다
+excellent|adj|훌륭한
+exceptional|adj|뛰어난, 예외적인
+excess|n;adj|초과, 과잉; 초과한
+excessive|adj|지나친
+exclusive|adj|독점적인, 배타적인
+exclusively|adv|독점적으로, 오로지
+excursion|n|짧은 여행, 소풍
+exempt|adj;v|면제된; 면제하다
+exhausted|adj|기진맥진한, 다 써버린
+existing|adj|기존의
+expedite|v|신속히 처리하다
+expenditure|n|지출, 비용
+expensive|adj|비싼
+experiment|n;v|실험; 실험하다
+expiration|n|만료, 만기
+explain|v|설명하다
+explore|v|탐험하다, 탐구하다
+export|n;v|수출; 수출하다
+express|v;adj|표현하다; 급행의, 속달의
+external|adj|외부의
+extra|adj;n|추가의; 추가 요금
+extremely|adv|극도로
+fabric|n|직물, 천
+factor|n|요인
+factory|n|공장
+fail|v|실패하다, ~하지 못하다
+failure|n|실패, 고장
+fairly|adv|꽤, 공정하게
+fasten|v|매다, 고정하다
+favorable|adj|호의적인, 유리한
+feasible|adj|실현 가능한
+federal|adj|연방의
+feedback|n|의견, 피드백
+field|n|분야, 들판
+fill out|phr|(서식을) 작성하다
+financing|n|자금 조달, 융자
+findings|n|조사 결과
+fit|v;adj|맞다, 적합하다; 건강한, 적합한
+fix|v|수리하다, 고정하다
+fixture|n|설비, 고정물
+flaw|n|결함
+fleet|n|(차량·선박의) 무리, 선단
+flight|n|항공편, 비행
+floor plan|phr|평면도
+fluctuate|v|변동하다
+fluent|adj|유창한
+following|adj;prep|다음의; ~후에
+footwear|n|신발
+forecast|n;v|예측, 예보; 예측하다
+formal|adj|공식적인, 격식을 차린
+formerly|adv|이전에
+foundation|n|재단, 기초
+fragrance|n|향기, 향수
+freight|n|화물
+fuel|n;v|연료; 연료를 공급하다
+fulfill|v|이행하다, 충족시키다
+function|n;v|기능, 행사; 기능하다
+furnish|v|가구를 비치하다, 제공하다
+furniture|n|가구
+further|adj;adv;v|추가의; 더 나아가; 촉진하다
+furthermore|adv|게다가
+gallery|n|미술관, 화랑
+garment|n|의복
+general|adj|일반적인, 전반적인
+generate|v|창출하다, 발생시키다
+gift certificate|phr|상품권
+globally|adv|세계적으로
+grand opening|phr|개장, 개업
+gratitude|n|감사
+greet|v|맞이하다, 인사하다
+grocery|n|식료품(점)
+gross|adj|총-, 전체의
+guided tour|phr|가이드 동반 관광
+hand out|phr|나눠 주다
+handout|n|유인물
+hardware|n|철물, 하드웨어
+hazardous|adj|위험한
+heavily|adv|크게, 심하게
+helpful|adj|도움이 되는
+hesitant|adj|주저하는
+historic|adj|역사적인, 역사적으로 중요한
+honor|n;v|영광; 기리다, 이행하다
+hospitality|n|환대, 접객업
+household|n;adj|가구, 가정; 가정의
+human resources|phr|인사부
+ideal|adj|이상적인
+identification|n|신분증, 확인
+illustrate|v|설명하다, 삽화를 넣다
+impact|n;v|영향; 영향을 주다
+import|n;v|수입; 수입하다
+impose|v|부과하다
+impress|v|감명을 주다
+impression|n|인상
+impressive|adj|인상적인
+incentive|n|장려책, 보상금
+incident|n|사건
+income|n|소득
+incorporate|v|포함하다, 법인화하다
+incorrect|adj|부정확한
+indicator|n|지표
+individual|n;adj|개인; 개별의
+industrial|adj|산업의
+inexpensive|adj|비싸지 않은
+influence|n;v|영향; 영향을 주다
+informative|adj|유익한
+infrastructure|n|기반 시설
+initially|adv|처음에
+innovation|n|혁신
+insight|n|통찰력
+insist|v|주장하다, 고집하다
+inspector|n|조사관, 검사관
+instruct|v|지시하다, 가르치다
+instructor|n|강사
+instrument|n|기구, 악기
+intensive|adj|집중적인
+interact|v|상호 작용하다
+interest|n;v|관심, 이자; 관심을 끌다
+internal|adj|내부의
+international|adj|국제적인
+interrupt|v|방해하다, 중단시키다
+introduce|v|소개하다, 도입하다
+introduction|n|소개, 도입
+invitation|n|초대(장)
+invite|v|초대하다
+involved|adj|관련된, 참여하는
+itemize|v|항목별로 나누다
+join|v|합류하다, 가입하다
+journey|n|여행, 여정
+judge|n;v|심사위원; 판단하다
+justify|v|정당화하다
+keynote|n|기조 (keynote speaker: 기조 연설자)
+knowledgeable|adj|박식한, 잘 아는
+label|n;v|상표, 라벨; 라벨을 붙이다
+labor|n|노동, 노동력
+laboratory|n|실험실
+landlord|n|집주인, 임대인
+landscape|n;v|풍경, 조경; 조경하다
+largely|adv|주로, 대체로
+layout|n|배치, 레이아웃
+leadership|n|지도력
+leak|n;v|누출; 새다
+leave|n;v|휴가; 떠나다, 남기다
+legal|adj|법률의, 합법적인
+liability|n|책임, 부채
+liable|adj|책임이 있는
+lighting|n|조명
+literature|n|문헌, 인쇄물, 문학
+load|n;v|짐, 작업량; 싣다
+lobby|n|로비
+logistics|n|물류
+long-term|adj|장기적인
+lower|v;adj|낮추다; 더 낮은
+lucrative|adj|수익성이 좋은
+machinery|n|기계(류)
+mainly|adv|주로
+major|adj;n|주요한; 전공
+majority|n|대다수
+manual|n;adj|설명서; 수동의
+market|n;v|시장; 시장에 내놓다
+marketing|n|마케팅
+massive|adj|거대한
+match|v;n|일치하다, 어울리다; 경기, 어울리는 것
+maximize|v|극대화하다
+maximum|n;adj|최대; 최대의
+meal|n|식사
+means|n|수단
+measurement|n|측정, 치수
+mechanic|n|정비공
+medical|adj|의학의, 의료의
+medication|n|약물
+meet|v|만나다, (요구·기준을) 충족시키다, (기한을) 맞추다
+memo|n|메모, 사내 회람
+memorandum|n|메모, 회람
+mentor|n;v|멘토; 지도하다
+menu|n|메뉴
+mere|adj|단순한
+merge|v|합병하다
+microphone|n|마이크
+mileage|n|주행 거리, 마일리지
+milestone|n|중대 시점, 이정표
+minor|adj|사소한, 작은
+mistake|n|실수
+mobile|adj|이동식의, 휴대의
+moderate|adj|적당한, 보통의
+modern|adj|현대의
+modest|adj|적당한, 겸손한
+motivate|v|동기를 부여하다
+multiple|adj|다수의, 다양한
+municipal|adj|시의, 지방 자치의
+museum|n|박물관
+mutual|adj|상호의
+narrow|v;adj|좁히다; 좁은
+nationwide|adj;adv|전국적인; 전국적으로
+nearby|adj;adv|근처의; 근처에
+necessary|adj|필요한
+necessity|n|필수품, 필요(성)
+negative|adj|부정적인
+neighborhood|n|동네, 인근
+net|adj;n|순-, 순이익의; 그물
+network|n;v|네트워크; 인맥을 쌓다
+nevertheless|adv|그럼에도 불구하고
+nonprofit|adj;n|비영리의; 비영리 단체
+notable|adj|주목할 만한
+note|n;v|메모, 지폐; 주목하다, 언급하다
+notification|n|통지
+novel|n;adj|소설; 새로운
+nutrition|n|영양
+object|n;v|물체, 목적; 반대하다(to)
+observe|v|관찰하다, 준수하다
+obstacle|n|장애물
+occasionally|adv|가끔
+occupancy|n|점유(율), 입주
+occur|v|발생하다
+official|n;adj|공무원, 임원; 공식적인
+officially|adv|공식적으로
+operational|adj|운영상의, 가동 중인
+opinion|n|의견
+oppose|v|반대하다
+optimistic|adj|낙관적인
+organizer|n|주최자, 조직자
+orientation|n|오리엔테이션, 예비 교육
+original|adj;n|원래의, 독창적인; 원본
+originally|adv|원래
+otherwise|adv|그렇지 않으면, 달리
+outcome|n|결과
+output|n|생산량, 출력
+overall|adj;adv|전반적인; 전반적으로
+overdue|adj|기한이 지난, 연체된
+overlook|v|간과하다, 내려다보다
+overnight|adv;adj|하룻밤 사이에; 야간의, 익일의
+owe|v|빚지다
+own|v;adj|소유하다; 자신의
+owner|n|소유주
+pack|v;n|포장하다, 짐을 싸다; 꾸러미
+package|n;v|소포, 패키지; 포장하다
+packaging|n|포장(재)
+pamphlet|n|팸플릿
+panel|n|패널, 토론단, 판
+parking|n|주차
+partial|adj|부분적인
+particular|adj|특정한, 까다로운
+particularly|adv|특히
+partner|n;v|협력자; 제휴하다
+partnership|n|제휴, 동업
+pass|v;n|통과하다, 건네다, (법안을) 가결하다; 출입증, 탑승권
+passenger|n|승객
+patronage|n|애용, 후원
+pay raise|phr|임금 인상
+payroll|n|급여 대상자 명단, 급여 총액
+peak|n;adj|절정; 최고조의
+pending|adj;prep|미결의; ~까지
+pension|n|연금
+percentage|n|비율
+periodical|n;adj|정기 간행물; 정기의
+periodically|adv|주기적으로
+perishable|adj|상하기 쉬운
+personal|adj|개인적인
+personalize|v|개인 맞춤으로 하다
+perspective|n|관점
+persuade|v|설득하다
+phase|n|단계
+pick up|phr|찾아오다, 태우러 가다, 회복되다
+pilot|n;adj|조종사; 시험적인
+place|n;v|장소; 놓다, (주문을) 하다
+plenty|n|풍부함
+plumber|n|배관공
+point out|phr|지적하다
+popularity|n|인기
+portion|n|부분, 1인분
+portfolio|n|포트폴리오, 작품집
+positive|adj|긍정적인
+possess|v|소유하다
+possibility|n|가능성
+post|v;n|게시하다, 발송하다; 직책, 게시물
+poster|n|포스터
+practical|adj|실용적인
+precise|adj|정확한
+precisely|adv|정확히
+predecessor|n|전임자
+preferred|adj|선호되는, 우대되는
+preliminary|adj|예비의
+premium|n;adj|보험료, 할증금; 고급의
+prescription|n|처방(전)
+presence|n|존재, 출석
+preside|v|사회를 보다, 주재하다(over)
+president|n|회장, 사장, 대통령
+prestigious|adj|명망 있는, 일류의
+prevent|v|막다, 예방하다
+primarily|adv|주로
+primary|adj|주된, 주요한
+principal|adj;n|주요한; 교장, 원금
+print|v;n|인쇄하다; 인쇄(물)
+probably|adv|아마
+probationary|adj|수습의
+productive|adj|생산적인
+profession|n|직업, 전문직
+professor|n|교수
+proficiency|n|능숙, 숙달
+proficient|adj|능숙한
+profile|n|개요, 프로필
+progressive|adj|진보적인, 점진적인
+prohibit|v|금지하다
+project|n;v|프로젝트; 예상하다, 투영하다
+prominent|adj|저명한, 두드러진
+promising|adj|유망한
+prompt|adj;v|즉각적인; 촉발하다
+proper|adj|적절한
+properly|adv|적절하게
+proportion|n|비율
+protect|v|보호하다
+protective|adj|보호하는
+prototype|n|시제품, 원형
+proud|adj|자랑스러운
+prove|v|입증하다, ~로 드러나다
+provided|conj|~라면(provided that)
+provision|n|조항, 제공, 대비
+public|adj;n|공공의; 대중
+purpose|n|목적
+qualify|v|자격을 얻다
+quantity|n|수량
+questionnaire|n|설문지
+range|n;v|범위, 다양성; (범위가) 이르다
+rapid|adj|빠른
+rapidly|adv|빠르게
+rarely|adv|드물게
+rather|adv|다소, 오히려 (rather than: ~보다는)
+real estate|phr|부동산
+realistic|adj|현실적인
+reasonably|adv|합리적으로, 적당히
+reassign|v|재배치하다
+recall|v;n|기억해 내다, 회수하다; 리콜
+recipe|n|조리법
+recover|v|회복하다
+recycle|v|재활용하다
+redeem|v|(상품권 등을) 상품으로 바꾸다
+regard|v;n|간주하다; 관심, 안부 (regards)
+regardless|adv|~에 상관없이(of)
+reinforce|v|강화하다
+relation|n|관계
+relationship|n|관계
+relatively|adv|비교적
+reliability|n|신뢰성
+reluctant|adj|꺼리는
+rely|v|의존하다(on)
+remainder|n|나머지
+remarkable|adj|주목할 만한, 놀라운
+remarkably|adv|현저하게
+remote|adj|원격의, 외딴
+rental|n;adj|임대(료); 임대의
+reorganize|v|재조직하다
+repeat|v|반복하다
+replenish|v|다시 채우다, 보충하다
+reply|v;n|답하다; 답장
+reportedly|adv|보도에 따르면
+reproduce|v|복제하다, 재생하다
+reputable|adj|평판이 좋은
+requested|adj|요청된
+research|n;v|연구, 조사; 연구하다
+reside|v|거주하다
+residence|n|거주(지)
+residential|adj|주거의
+resignation|n|사임, 사직서
+resolution|n|해결, 결의, 해상도
+respectively|adv|각각
+responsive|adj|반응하는, 즉각 대응하는
+rest|n;v|휴식, 나머지; 쉬다
+restaurant|n|식당
+restrict|v|제한하다
+resume|n;v|이력서; 재개하다
+reveal|v|드러내다, 밝히다
+reverse|v;adj|뒤집다; 반대의
+revitalize|v|활성화하다
+rigorous|adj|엄격한, 철저한
+rise|v;n|오르다; 상승
+risk|n;v|위험; 위태롭게 하다
+role|n|역할
+rotate|v|교대하다, 회전하다
+round-trip|adj|왕복의
+row|n|줄, 열
+rural|adj|시골의
+safely|adv|안전하게
+salary|n|급여
+satisfactory|adj|만족스러운
+savings|n|저축, 절약
+scale|n|규모, 저울
+scenery|n|경치
+scholarship|n|장학금
+scientific|adj|과학적인
+screen|v;n|심사하다, 가려내다; 화면
+search|n;v|검색, 수색; 찾다
+seasonal|adj|계절적인
+seating|n|좌석 (배치)
+sector|n|부문, 분야
+segment|n|부분, 구획
+senior|adj;n|상급의, 선임의; 연장자
+sensitive|adj|민감한
+separate|adj;v|별개의; 분리하다
+separately|adv|따로
+serious|adj|심각한, 진지한
+setting|n|환경, 설정
+settle|v|해결하다, 정착하다, 정산하다
+severe|adj|심각한
+shareholder|n|주주
+sharply|adv|급격히
+shelf|n|선반
+short-term|adj|단기적인
+shortage|n|부족
+shortly|adv|곧
+sign up|phr|등록하다, 신청하다
+signature|n|서명
+similar|adj|비슷한
+simplify|v|단순화하다
+situated|adj|위치한
+slightly|adv|약간
+software|n|소프트웨어
+sold out|phr|매진된
+solely|adv|오로지, 단독으로
+solid|adj|단단한, 확실한
+source|n|원천, 출처
+spare|adj;v|여분의; 할애하다
+specialist|n|전문가
+specialty|n|전문, 특산품
+specification|n|사양, 명세(서)
+specify|v|명시하다
+spokesperson|n|대변인
+stable|adj|안정적인
+stadium|n|경기장
+stage|n;v|단계, 무대; 무대에 올리다
+standard|n;adj|기준, 표준; 표준의
+state|v;n|명시하다, 진술하다; 상태, 주
+state-of-the-art|adj|최신식의
+stationery|n|문구류
+steady|adj|꾸준한
+steadily|adv|꾸준히
+store|n;v|가게; 저장하다
+streamline|v|간소화하다, 능률화하다
+strengthen|v|강화하다
+strict|adj|엄격한
+strictly|adv|엄격하게
+structure|n|구조, 건축물
+subject|n;adj|주제, 과목; ~의 대상이 되는(to)
+subsequent|adj|그 다음의
+subsidiary|n|자회사
+substitute|n;v|대체물, 대리인; 대체하다
+succeed|v|성공하다, 계승하다
+successful|adj|성공적인
+successor|n|후임자
+suffer|v|겪다, 고통받다
+summarize|v|요약하다
+superb|adj|최고의
+superior|adj|우수한, 상급의
+supplement|n;v|보충; 보충하다
+support|n;v|지원; 지원하다
+surpass|v|능가하다
+surround|v|둘러싸다
+surrounding|adj|주변의
+suspend|v|중단하다, 연기하다
+sustainable|adj|지속 가능한
+switch|v;n|바꾸다; 전환, 스위치
+symposium|n|학술 토론회
+take over|phr|인수하다, 넘겨받다
+target|n;v|목표, 대상; 목표로 삼다
+tentative|adj|잠정적인
+tentatively|adv|잠정적으로
+testimonial|n|추천의 글, 사용 후기
+textile|n|직물
+thorough|adj|철저한
+thoroughly|adv|철저하게
+ticket|n|표, 티켓
+timely|adj|시기적절한
+token|n|표시, 토큰
+tool|n|도구
+total|n;adj;v|총계; 전체의; 합계 ~이 되다
+tourism|n|관광업
+trademark|n|상표
+traffic|n|교통(량)
+transit|n|운송, 대중교통
+transition|n|전환, 이행
+translate|v|번역하다
+transport|v;n|운송하다; 운송
+travel|v;n|여행하다; 여행
+treatment|n|치료, 대우
+trend|n|경향, 추세
+tuition|n|수업료
+turn down|phr|거절하다, (소리를) 줄이다
+turnout|n|참가자 수, 투표율
+typical|adj|전형적인
+typically|adv|일반적으로
+unanimous|adj|만장일치의
+unavailable|adj|이용할 수 없는
+undergo|v|겪다, 받다
+undertake|v|착수하다, 맡다
+unique|adj|독특한
+unit|n|단위, 한 개, 부서
+unless|conj|~하지 않는 한
+unlike|prep|~와 달리
+unprecedented|adj|전례 없는
+urban|adj|도시의
+urge|v|촉구하다
+urgent|adj|긴급한
+usage|n|사용(량)
+utilize|v|활용하다
+vacant|adj|비어 있는
+variety|n|다양성
+various|adj|다양한
+vary|v|다르다, 다양하다
+verification|n|확인, 검증
+version|n|버전, 판
+via|prep|~을 통해, ~을 경유하여
+vice president|phr|부사장
+view|n;v|전망, 견해; 보다
+virtually|adv|사실상
+visible|adj|눈에 보이는
+vision|n|비전, 시력
+vital|adj|필수적인
+voucher|n|상품권, 쿠폰
+wage|n|임금
+waive|v|(권리 등을) 포기하다, 면제하다
+wealth|n|부, 재산
+welcome|v;adj|환영하다; 반가운
+whereas|conj|반면에
+widely|adv|널리
+willing|adj|기꺼이 하는
+wireless|adj|무선의
+withdraw|v|인출하다, 철회하다
+workload|n|업무량
+workspace|n|작업 공간
+worth|adj;n|~의 가치가 있는; 가치
+yearly|adj|연간의
+yield|v;n|산출하다, 양보하다; 수확량, 수익률
+annually|adv|매년
+cancellation|n|취소
+cautious|adj|조심스러운
+cease|v|중단하다
+clarification|n|설명, 해명
+clause|n|조항
+complement|v;n|보완하다; 보완물
+consecutively|adv|연속하여
+credible|adj|믿을 수 있는
+customs|n|세관
+decisive|adj|결정적인, 단호한
+dedication|n|헌신
+diminish|v|줄어들다
+discontinued|adj|단종된
+disposable|adj|일회용의
+disposal|n|처리, 폐기
+distinctive|adj|독특한
+distinguish|v|구별하다
+enclosed|adj|동봉된
+envelope|n|봉투
+fine print|phr|세부 조항
+fiscal year|phr|회계 연도
+fixed|adj|고정된
+hazard|n|위험 (요소)
+kickoff|n|시작, 개시
+malfunction|n;v|오작동; 오작동하다
+moderately|adv|적당히
+nomination|n|지명, 추천
+notably|adv|특히, 현저히
+onboarding|n|신입 사원 적응 교육
+payable|adj|지불해야 할
+perk|n|특전, 혜택
+placement|n|배치, 취업 알선
+prioritize|v|우선순위를 매기다
+slash|v|대폭 삭감하다
+solicit|v|요청하다, 간청하다
+subscriber|n|구독자
+sustain|v|지속하다, (피해를) 입다
+turnaround|n|호전, 처리 시간
+unanimously|adv|만장일치로
+unforeseen|adj|예측하지 못한
+unveil|v|공개하다, 발표하다
+vacate|v|비우다
+validity|n|유효성

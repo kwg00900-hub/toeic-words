@@ -1,0 +1,390 @@
+word|example|collocation|derivatives|meaning_fix
+accommodate|The banquet hall can [accommodate] up to 300 guests.|accommodate a request; accommodate guests|accommodation(n); accommodating(adj)|
+accomplish|The team [accomplished] its sales goal two months early.|accomplish a goal; accomplish a task|accomplishment(n); accomplished(adj)|
+according to|[According to] the report, sales rose by 15 percent.|according to the schedule; according to the survey|accordingly(adv)|
+account|Please deposit the payment into our company [account].|bank account; take into account; account for|accountant(n); accounting(n); accountable(adj)|
+accounting|Ms. Park works in the [accounting] department.|accounting department; accounting firm|accountant(n); account(n)|
+accurate|Please make sure all figures in the report are [accurate].|accurate information; accurate estimate|accuracy(n); accurately(adv)|
+achieve|The company [achieved] record profits last year.|achieve a goal; achieve success|achievement(n); achievable(adj)|
+acquire|Brenton Corp. plans to [acquire] a smaller rival this year.|acquire a company; acquire skills|acquisition(n)|
+acquisition|The [acquisition] of Delta Foods was completed in March.|merger and acquisition; recent acquisition|acquire(v)|
+additional|[Additional] charges may apply for express delivery.|additional cost; additional information|addition(n); additionally(adv)|
+additionally|[Additionally], all staff must complete the safety training.|-|addition(n); additional(adj)|
+address|The CEO will [address] the shareholders at noon.|address a problem; address a concern; keynote address|-|
+adjust|You can [adjust] the height of the chair with this lever.|adjust a schedule; adjust to|adjustment(n); adjustable(adj)|
+administrative|She has five years of [administrative] experience.|administrative assistant; administrative duties|administration(n); administer(v); administrator(n)|
+advance|Tickets must be purchased at least two days in [advance].|in advance; advance notice; advance in technology|advanced(adj); advancement(n)|
+advertise|The position was [advertised] in the local newspaper.|advertise a position; advertise a product|advertisement(n); advertising(n); advertiser(n)|
+advertisement|We placed an [advertisement] in Business Weekly.|place an advertisement; job advertisement|advertise(v); advertising(n)|
+advise|Passengers are [advised] to arrive two hours early.|be advised to; advise A of B|advice(n); advisor(n); advisory(adj); advisable(adj)|
+affordable|The new apartments are offered at [affordable] prices.|affordable price; affordable housing|afford(v); affordability(n)|
+agency|We hired a travel [agency] to plan the trip.|travel agency; employment agency; advertising agency|agent(n)|
+agenda|The budget is the first item on the [agenda].|on the agenda; meeting agenda|-|
+agreement|Both parties signed the [agreement] yesterday.|sign an agreement; reach an agreement; rental agreement|agree(v); agreeable(adj)|
+allow|The new software [allows] users to share files instantly.|allow A to do; be allowed to|allowance(n); allowable(adj)|
+alternative|We need to find an [alternative] venue for the event.|alternative to; alternative route|alternatively(adv)|
+annual|The [annual] conference will be held in Seoul.|annual report; annual meeting; annual fee|annually(adv)|
+anticipate|We [anticipate] a sharp increase in demand this summer.|anticipate demand; than anticipated|anticipation(n); anticipated(adj)|
+apologize|We [apologize] for any inconvenience this may cause.|apologize for; apologize to|apology(n); apologetic(adj)|
+applicant|All [applicants] must submit two letters of reference.|qualified applicant; job applicant|apply(v); application(n)|
+application|Please complete the [application] form and return it by Friday.|application form; submit an application; mobile application|apply(v); applicant(n); applicable(adj)|
+apply|Mr. Kim [applied] for the manager position last week.|apply for a job; apply to|application(n); applicant(n); applicable(adj)|
+appointment|I'd like to make an [appointment] with Dr. Lee.|make an appointment; reschedule an appointment|appoint(v)|
+appreciate|We [appreciate] your prompt reply.|appreciate your help; greatly appreciate|appreciation(n); appreciative(adj)|
+approach|As the deadline [approaches], the team is working overtime.|new approach; approach to|approachable(adj)|
+appropriate|Please wear [appropriate] clothing to the job interview.|appropriate for; appropriate action|appropriately(adv)|
+approval|The project requires the [approval] of the board.|obtain approval; final approval|approve(v)|
+approve|The manager [approved] the budget proposal.|approve a request; approve a budget|approval(n)|
+approximately|The tour lasts [approximately] three hours.|-|approximate(adj)|
+arrange|Ms. Ito [arranged] a meeting with the clients.|arrange a meeting; arrange for|arrangement(n)|
+arrangement|We have made [arrangements] for your stay at the Grand Hotel.|make arrangements; travel arrangements; floral arrangement|arrange(v)|
+arrival|Please check in at the front desk upon [arrival].|upon arrival; arrival time|arrive(v)|
+assign|Each new employee will be [assigned] a mentor.|assign a task; be assigned to|assignment(n)|
+assignment|The reporter received a new [assignment] in Tokyo.|complete an assignment; on assignment|assign(v)|
+assist|The staff will [assist] you with your luggage.|assist with; assist customers|assistance(n); assistant(n)|
+assistance|If you need [assistance], please call the help desk.|technical assistance; financial assistance|assist(v); assistant(n)|
+attach|Please find the revised schedule [attached] to this e-mail.|attached file; be attached to|attachment(n)|
+attend|All managers are required to [attend] the meeting.|attend a meeting; attend a conference|attendance(n); attendee(n); attendant(n)|
+attendance|[Attendance] at the workshop is mandatory.|attendance record; high attendance|attend(v); attendee(n)|
+attendee|Each [attendee] will receive a free tote bag.|conference attendees|attend(v); attendance(n)|
+attract|The festival [attracts] thousands of tourists every year.|attract customers; attract attention|attraction(n); attractive(adj)|
+authorize|Only [authorized] personnel may enter this area.|authorized personnel; authorize a payment|authorization(n); authority(n)|
+available|The manager is not [available] until Thursday.|readily available; available for|availability(n)|
+avoid|To [avoid] delays, please submit forms early.|avoid delays; avoid traffic|avoidable(adj); avoidance(n)|
+award|Ms. Choi won the Employee of the Year [award].|win an award; award ceremony; be awarded|award-winning(adj)|
+aware|Please be [aware] that the office will close early on Friday.|be aware of; be aware that|awareness(n)|
+balance|The remaining [balance] is due upon delivery.|outstanding balance; work-life balance|-|
+benefit|Full-time employees receive health [benefits].|benefit package; benefit from|beneficial(adj); beneficiary(n)|
+bill|The [bill] for the repairs will be sent next week.|pay a bill; utility bill|billing(n)|
+board|The [board] of directors will meet on Monday.|board of directors; on board; board a plane|boarding(n)|
+book|We [booked] a table for six at the restaurant.|book a flight; fully booked|booking(n)|
+branch|The bank is opening a new [branch] downtown.|branch office; branch manager|-|
+brochure|Please take a [brochure] for more details about the tour.|travel brochure; product brochure|-|
+budget|The project was completed under [budget].|budget for; tight budget; over budget|budgetary(adj)|
+candidate|We interviewed three [candidates] for the position.|qualified candidate; ideal candidate|candidacy(n)|
+cancel|The flight was [canceled] due to bad weather.|cancel an order; cancel a reservation|cancellation(n)|
+capacity|The stadium has a seating [capacity] of 50,000.|seating capacity; at full capacity; in one's capacity as|capable(adj)|
+career|He began his [career] as a sales representative.|career opportunity; career fair|-|
+cater|The company will [cater] the reception.|cater an event; cater to|catering(n); caterer(n)|
+catering|We use Fresh Table for all our [catering] needs.|catering service; catering company|cater(v); caterer(n)|
+charge|There is no [charge] for parking.|free of charge; in charge of; charge a fee|chargeable(adj)|
+client|Our [clients] include several major banks.|potential client; client meeting|clientele(n)|
+colleague|She discussed the proposal with her [colleagues].|former colleague; colleague at work|-|
+commercial|The building is zoned for [commercial] use.|commercial property; television commercial|commerce(n); commercially(adv)|
+committee|The planning [committee] meets every Tuesday.|planning committee; committee member|-|
+compare|[Compared] to last year, sales are up 10 percent.|compare A with B; compared to|comparison(n); comparable(adj); comparative(adj)|
+competitive|We offer a [competitive] salary and benefits.|competitive price; competitive salary; highly competitive|compete(v); competition(n); competitor(n); competitively(adv)|
+competitor|Our prices are lower than those of our [competitors].|main competitor; outperform competitors|compete(v); competitive(adj); competition(n)|
+complaint|The store received several [complaints] about the product.|file a complaint; customer complaint|complain(v)|
+complete|Please [complete] the survey by Friday.|complete a form; complete a project|completion(n); completely(adv)|
+complimentary|Guests receive a [complimentary] breakfast each morning.|complimentary breakfast; complimentary ticket|compliment(n)|
+comply|All employees must [comply] with the safety regulations.|comply with|compliance(n); compliant(adj)|
+compliance|The factory was found to be in full [compliance] with the rules.|in compliance with; compliance with regulations|comply(v); compliant(adj)|
+conduct|The marketing team [conducted] a survey of 500 customers.|conduct a survey; conduct research; conduct an interview|conductor(n)|
+conference|The [conference] will take place in Singapore.|annual conference; conference room; press conference|confer(v)|
+confirm|Please call to [confirm] your reservation.|confirm a reservation; confirm an appointment|confirmation(n)|
+confirmation|You will receive a [confirmation] e-mail shortly.|confirmation number; written confirmation|confirm(v)|
+consider|We are [considering] moving to a larger office.|consider -ing; be considered (to be)|consideration(n); considerable(adj); considerate(adj)|
+considerable|The renovation took a [considerable] amount of time.|considerable amount; considerable effort|considerably(adv); consider(v)|
+construction|[Construction] of the new bridge will begin in May.|under construction; construction site|construct(v); constructive(adj)|
+consult|Please [consult] the manual before using the machine.|consult a manual; consult with|consultant(n); consultation(n)|
+consultant|We hired a [consultant] to improve our operations.|management consultant; financial consultant|consult(v); consultation(n)|
+consumer|[Consumer] demand for electric cars is rising.|consumer demand; consumer survey|consume(v); consumption(n)|
+contact|For more information, [contact] our customer service team.|contact information; contact person; in contact with|-|
+contain|This package [contains] fragile items.|contain information; contain ingredients|container(n)|
+contract|The [contract] expires at the end of this year.|sign a contract; renew a contract; under contract|contractor(n); contractual(adj)|
+contractor|We hired a local [contractor] to renovate the kitchen.|general contractor; building contractor|contract(n)|
+contribute|Many factors [contributed] to the project's success.|contribute to; contribute money|contribution(n); contributor(n)|
+contribution|Thank you for your generous [contribution].|make a contribution; contribution to|contribute(v); contributor(n)|
+convenient|The hotel is in a [convenient] location near the station.|convenient location; convenient for|convenience(n); conveniently(adv)|
+coordinate|Mr. Lopez will [coordinate] the training sessions.|coordinate efforts; coordinate with|coordination(n); coordinator(n)|
+coordinator|Please contact our event [coordinator] for details.|event coordinator; project coordinator|coordinate(v); coordination(n)|
+cost|The repairs will [cost] about $500.|cost estimate; reduce costs; at no cost|costly(adj)|
+coverage|The event received extensive media [coverage].|media coverage; insurance coverage|cover(v)|
+customer|We value our [customers]' feedback.|customer service; loyal customer|custom(n)|
+deadline|The [deadline] for submissions is May 1.|meet a deadline; extend a deadline|-|
+deal|We got a great [deal] on the new printer.|deal with; make a deal; great deal|dealer(n); dealership(n)|
+decline|Sales [declined] sharply in the third quarter.|decline an offer; sharp decline|-|
+decrease|The number of visitors [decreased] by 20 percent.|decrease in; decrease by|-|
+dedicated|We have a [dedicated] team of customer service agents.|dedicated to; dedicated staff|dedicate(v); dedication(n)|
+delay|The shipment was [delayed] by a week.|without delay; flight delay; be delayed|-|
+deliver|The package will be [delivered] within three days.|deliver a speech; deliver a package|delivery(n)|
+delivery|We offer free [delivery] on orders over $50.|free delivery; express delivery; delivery date|deliver(v)|
+demand|[Demand] for organic food has increased.|demand for; meet demand; in demand|demanding(adj)|
+demonstrate|The sales rep [demonstrated] how to use the device.|demonstrate a product; demonstrate ability|demonstration(n)|
+demonstration|There will be a product [demonstration] at 2 P.M.|give a demonstration; product demonstration|demonstrate(v)|
+department|Please send your résumé to the personnel [department].|sales department; department store|departmental(adj)|
+departure|The [departure] time has been changed to 9 A.M.|departure gate; prior to departure|depart(v)|
+deposit|A [deposit] of $100 is required to reserve the room.|security deposit; make a deposit|-|
+describe|Please [describe] your previous work experience.|describe in detail|description(n); descriptive(adj)|
+description|A detailed job [description] is posted on our website.|job description; product description|describe(v)|
+despite|[Despite] the rain, the outdoor concert was a success.|despite the fact that|-|
+detail|Please refer to the brochure for more [details].|in detail; attention to detail|detailed(adj)|
+detailed|She gave a [detailed] explanation of the process.|detailed information; detailed report|detail(n)|
+determine|The survey will help us [determine] customer needs.|determine the cause; be determined to|determination(n)|
+develop|Our engineers are [developing] a new app.|develop a product; develop skills|development(n); developer(n)|
+device|Please turn off all electronic [devices].|electronic device; mobile device|-|
+direct|Please [direct] all questions to Ms. Sato.|direct A to B; direct flight; direct deposit|direction(n); directly(adv); director(n)|
+directions|Could you give me [directions] to the convention center?|give directions; follow directions|direct(v)|
+director|She was promoted to marketing [director].|board of directors; managing director|direct(v)|
+discount|Members receive a 10 percent [discount].|offer a discount; at a discount; discount coupon|discounted(adj)|
+discuss|We will [discuss] the budget at the next meeting.|discuss a plan|discussion(n)|
+display|New products are [displayed] near the entrance.|on display; display case|-|
+distribute|Volunteers [distributed] flyers to passersby.|distribute materials; distribute products|distribution(n); distributor(n)|
+distribution|The company handles the [distribution] of medical supplies.|distribution center; distribution network|distribute(v); distributor(n)|
+document|Please sign the [documents] and return them.|legal document; document a process|documentation(n)|
+due|The report is [due] next Monday.|due date; due to; be due to do|duly(adv)|
+duty|His [duties] include managing the budget.|job duties; on duty; duty-free|-|
+effective|The new policy will be [effective] from July 1.|effective immediately; effective method|effectively(adv); effectiveness(n)|
+efficient|The new system is more [efficient] than the old one.|energy-efficient; efficient way|efficiency(n); efficiently(adv)|
+efficiency|The upgrade improved production [efficiency] by 30 percent.|improve efficiency; energy efficiency|efficient(adj); efficiently(adv)|
+eligible|Employees are [eligible] for a bonus after one year.|be eligible for; be eligible to do|eligibility(n)|
+employee|All [employees] must wear ID badges.|full-time employee; employee benefits|employ(v); employer(n); employment(n)|
+employer|Our [employer] provides free lunch.|equal opportunity employer|employ(v); employee(n); employment(n)|
+employment|He found [employment] with a local bank.|employment opportunity; full-time employment|employ(v); employee(n); unemployment(n)|
+enclose|Please [enclose] a copy of your receipt.|enclosed document; please find enclosed|enclosure(n)|
+encourage|Employees are [encouraged] to submit ideas.|be encouraged to; encourage participation|encouragement(n); encouraging(adj)|
+ensure|Please [ensure] that all doors are locked.|ensure that; ensure safety|-|
+enroll|Over 200 students [enrolled] in the course.|enroll in|enrollment(n)|
+entire|The [entire] staff attended the party.|entire staff; the entire day|entirely(adv)|
+equipment|The gym has state-of-the-art [equipment].|office equipment; safety equipment|equip(v)|
+establish|The company was [established] in 1985.|establish a business; well-established|establishment(n)|
+estimate|The contractor gave us an [estimate] of $3,000.|cost estimate; rough estimate|estimated(adj); estimation(n)|
+evaluate|Managers [evaluate] staff performance every six months.|evaluate performance; evaluate options|evaluation(n)|
+evaluation|Your performance [evaluation] is scheduled for Friday.|performance evaluation; evaluation form|evaluate(v)|
+exceed|Sales [exceeded] our expectations.|exceed expectations; exceed the limit|excess(n); excessive(adj)|
+exchange|Items may be [exchanged] within 30 days.|exchange rate; in exchange for|exchangeable(adj)|
+exhibit|The museum is [exhibiting] works by local artists.|exhibit hall; on exhibit|exhibition(n); exhibitor(n)|
+exhibition|The photo [exhibition] runs until June 30.|art exhibition; trade exhibition|exhibit(v); exhibitor(n)|
+expand|We plan to [expand] into Asian markets.|expand a business; expand into|expansion(n); expansive(adj)|
+expansion|The [expansion] of the factory will create 200 jobs.|business expansion; expansion plan|expand(v)|
+expect|We [expect] the shipment to arrive tomorrow.|be expected to; than expected|expectation(n); expected(adj)|
+expense|Travel [expenses] will be reimbursed.|travel expenses; at one's expense|expend(v); expenditure(n); expensive(adj)|
+experienced|We are looking for an [experienced] accountant.|highly experienced; experienced in|experience(n)|
+expert|Dr. Mills is an [expert] in renewable energy.|expert in; expert advice|expertise(n); expertly(adv)|
+expertise|We need someone with [expertise] in marketing.|expertise in; technical expertise|expert(n)|
+expire|Your membership will [expire] next month.|expire soon; expired card|expiration(n)|
+extend|The store has [extended] its hours for the holidays.|extend a deadline; extend an invitation; extend gratitude|extension(n); extensive(adj)|
+extension|Please call me at [extension] 205.|deadline extension; extension number|extend(v)|
+facility|The [facility] includes a gym and a pool.|manufacturing facility; storage facility|facilitate(v)|
+feature|The new phone [features] a larger screen.|key feature; feature article|-|
+fee|There is a small [fee] for late returns.|registration fee; membership fee; late fee|-|
+figure|Sales [figures] for March are now available.|sales figures; figure out|-|
+finance|She has a degree in [finance].|finance department; finance a project|financial(adj); financially(adv); financing(n)|
+financial|The company is in a strong [financial] position.|financial report; financial advisor|finance(n); financially(adv)|
+firm|He works for a law [firm] in Boston.|law firm; consulting firm; firm commitment|firmly(adv)|
+fiscal|The [fiscal] year ends on March 31.|fiscal year; fiscal policy|fiscally(adv)|
+focus|The meeting will [focus] on next year's budget.|focus on; focus group|-|
+form|Please fill out this registration [form].|application form; fill out a form|formation(n)|
+former|The [former] CEO now serves as an advisor.|former employee; former president|formerly(adv)|
+forward|I'll [forward] your e-mail to the sales team.|forward an e-mail; look forward to|-|
+found|The company was [founded] in 1998.|be founded in|founder(n); foundation(n)|
+founder|The company's [founder] still runs the business.|co-founder|found(v); foundation(n)|
+fund|The museum [funds] its programs through donations.|raise funds; fund a project|funding(n); fundraising(n)|
+fundraising|The charity held a [fundraising] dinner.|fundraising event; fundraising campaign|fund(n); fund-raiser(n)|
+gather|Please [gather] in the lobby at 9 A.M.|gather information; gather data|gathering(n)|
+guarantee|We [guarantee] delivery within 24 hours.|money-back guarantee; be guaranteed to|-|
+guest|Hotel [guests] can use the pool for free.|hotel guest; guest speaker|-|
+guideline|Please follow the safety [guidelines].|follow guidelines; safety guidelines|guide(v)|
+handle|Ms. Ford will [handle] all customer inquiries.|handle complaints; handle with care|handling(n)|
+headquarters|The company's [headquarters] is in London.|corporate headquarters|-|
+hire|We plan to [hire] ten new employees.|hire staff; new hire|-|
+host|The city will [host] the international trade fair.|host an event; talk show host|-|
+identify|The survey [identified] several problems.|identify a problem; identify the cause|identification(n); identity(n)|
+immediately|Please report any damage [immediately].|immediately after; effective immediately|immediate(adj)|
+implement|The company will [implement] the new policy next month.|implement a plan; implement changes|implementation(n)|
+improve|We are working to [improve] customer service.|improve efficiency; improve quality|improvement(n)|
+improvement|There has been a significant [improvement] in sales.|improvement in; home improvement|improve(v)|
+include|The price [includes] tax and service.|include tax; including breakfast|inclusion(n); inclusive(adj); including(prep)|
+increase|We expect a sharp [increase] in sales.|increase in; increase by|increasingly(adv); increased(adj)|
+indicate|The survey [indicates] that customers want lower prices.|indicate that; as indicated|indication(n); indicator(n)|
+industry|She has worked in the tourism [industry] for ten years.|leading industry; industry expert|industrial(adj)|
+inform|We will [inform] you of any changes.|inform A of B; keep informed|information(n); informative(adj)|
+initial|The [initial] results were very promising.|initial stage; initial cost|initially(adv)|
+initiative|The company launched a new recycling [initiative].|take the initiative; new initiative|initiate(v)|
+inquire|I am writing to [inquire] about the job opening.|inquire about|inquiry(n)|
+inquiry|Thank you for your [inquiry] about our services.|customer inquiry; respond to an inquiry|inquire(v)|
+inspect|Inspectors will [inspect] the building next week.|inspect equipment; inspect a site|inspection(n); inspector(n)|
+inspection|The factory passed the safety [inspection].|safety inspection; routine inspection|inspect(v); inspector(n)|
+install|Technicians will [install] the new software tonight.|install equipment; install software|installation(n)|
+installation|[Installation] of the air conditioner takes about two hours.|free installation; installation fee|install(v)|
+instruction|Please read the [instructions] carefully.|follow instructions; detailed instructions|instruct(v); instructor(n); instructional(adj)|
+insurance|The policy includes health [insurance].|health insurance; insurance policy|insure(v)|
+interview|She has a job [interview] on Monday.|job interview; interview candidates|interviewer(n); interviewee(n)|
+inventory|We take [inventory] at the end of each month.|take inventory; inventory control|-|
+invest|The firm [invested] $5 million in new equipment.|invest in|investment(n); investor(n)|
+investment|The new machinery was a wise [investment].|investment in; return on investment|invest(v); investor(n)|
+invoice|Please pay the [invoice] within 30 days.|send an invoice; invoice number|-|
+issue|The next [issue] of the magazine comes out in May.|address an issue; issue a refund; latest issue|-|
+item|This [item] is currently out of stock.|menu item; agenda item|itemize(v)|
+itinerary|Your travel [itinerary] is attached.|travel itinerary; detailed itinerary|-|
+launch|The company will [launch] its new product in April.|launch a product; product launch|-|
+lease|We signed a five-year [lease] on the office.|sign a lease; lease agreement|-|
+local|The festival supports [local] businesses.|local business; local resident|locally(adv)|
+locate|The office is [located] on the third floor.|be located in; locate a file|location(n)|
+location|The restaurant has a new [location] on Main Street.|convenient location; on location|locate(v)|
+maintain|It is important to [maintain] good relationships with clients.|maintain quality; maintain equipment|maintenance(n)|
+maintenance|The elevator is closed for [maintenance].|routine maintenance; maintenance department|maintain(v)|
+manage|Mr. Han [manages] a team of 20 people.|manage a team; manage to do|management(n); manager(n); manageable(adj)|
+management|[Management] has approved the plan.|senior management; time management|manage(v); manager(n); managerial(adj)|
+manufacture|The company [manufactures] auto parts.|manufacture products|manufacturer(n); manufacturing(n)|
+manufacturer|Contact the [manufacturer] for warranty repairs.|car manufacturer; leading manufacturer|manufacture(v)|
+material|All training [materials] will be provided.|raw materials; training materials|materialize(v)|
+merchandise|All [merchandise] is 20 percent off this week.|return merchandise; merchandise display|merchandiser(n); merchant(n)|
+merger|The [merger] of the two banks was announced today.|merger with; merger and acquisition|merge(v)|
+method|We use a new [method] to test our products.|payment method; effective method|methodical(adj)|
+monitor|Supervisors [monitor] the production process closely.|monitor progress; closely monitor|-|
+negotiate|We [negotiated] a lower price with the supplier.|negotiate a contract; negotiate with|negotiation(n); negotiator(n)|
+negotiation|[Negotiations] with the union are ongoing.|under negotiation; contract negotiation|negotiate(v)|
+notify|Please [notify] us of any change of address.|notify A of B|notification(n)|
+notice|The office will be closed until further [notice].|advance notice; until further notice; short notice|noticeable(adj); noticeably(adv)|
+numerous|The hotel has received [numerous] awards.|numerous times; numerous complaints|-|
+objective|Our main [objective] is to increase market share.|main objective; achieve an objective|objectively(adv)|
+obtain|You must [obtain] a permit before construction.|obtain permission; obtain a permit|obtainable(adj)|
+offer|We [offer] free shipping on all orders.|special offer; job offer; offer a discount|offering(n)|
+operate|The shop [operates] seven days a week.|operate a machine; operate a business|operation(n); operator(n); operational(adj)|
+operation|The factory will begin [operation] next month.|in operation; business operations|operate(v); operational(adj)|
+opportunity|This is a great [opportunity] to learn new skills.|job opportunity; take the opportunity|-|
+option|You have the [option] of paying by credit card.|payment option; have the option to|optional(adj)|
+order|Your [order] will be shipped tomorrow.|place an order; in order to; out of order|orderly(adj)|
+organize|Ms. Brown [organized] the company picnic.|organize an event; well-organized|organization(n); organizer(n)|
+organization|She works for a non-profit [organization].|non-profit organization|organize(v); organizational(adj)|
+outstanding|The [outstanding] balance must be paid by Friday.|outstanding performance; outstanding balance|outstandingly(adv)|뛰어난, 미지불된, 미해결의 (outstanding balance: 미지급 잔액)
+overseas|The company is expanding its [overseas] operations.|overseas market; travel overseas|-|
+oversee|Mr. Grant will [oversee] the construction project.|oversee a project; oversee operations|overseer(n)|
+participant|Each [participant] will receive a certificate.|workshop participant|participate(v); participation(n)|
+participate|Over 100 companies [participated] in the trade fair.|participate in|participant(n); participation(n)|
+participation|Thank you for your [participation] in the survey.|participation in; active participation|participate(v); participant(n)|
+payment|[Payment] is due within 30 days.|make a payment; payment method; down payment|pay(v); payable(adj)|
+perform|The new system [performs] well under pressure.|perform a task; perform well|performance(n); performer(n)|
+performance|Her [performance] this year has been excellent.|job performance; performance review|perform(v)|
+permit|A parking [permit] is required.|parking permit; building permit; permit A to do|permission(n); permissible(adj)|
+permission|You need [permission] to use the conference room.|written permission; ask for permission|permit(v)|
+personnel|All [personnel] must attend the safety meeting.|personnel department; authorized personnel|-|
+policy|Please read our return [policy] before purchasing.|return policy; company policy; insurance policy|-|
+position|We are hiring for the [position] of sales manager.|apply for a position; open position|-|
+postpone|The meeting was [postponed] until next week.|postpone a meeting; postpone until|postponement(n)|
+potential|We are meeting with [potential] investors.|potential customer; potential for|potentially(adv)|
+prefer|Most customers [prefer] online shopping.|prefer A to B; prefer to do|preference(n); preferable(adj); preferred(adj)|
+preparation|[Preparations] for the event are underway.|in preparation for|prepare(v); preparatory(adj)|
+prepare|Please [prepare] a short presentation.|prepare a report; be prepared to|preparation(n)|
+present|Please [present] your ticket at the entrance.|present an award; present a proposal; at present|presentation(n); presently(adv)|
+presentation|She gave an excellent [presentation] on sales trends.|give a presentation; make a presentation|present(v)|
+previous|[Previous] experience is required.|previous experience; previous year|previously(adv)|
+previously|He [previously] worked at a bank.|-|previous(adj)|
+price|[Prices] are subject to change without notice.|competitive price; price range; reasonably priced|pricing(n); pricey(adj)|
+procedure|Please follow the standard [procedures].|safety procedure; follow a procedure|procedural(adj)|
+proceed|Passengers should [proceed] to Gate 12.|proceed to; proceed with|procedure(n); proceeds(n)|
+proceeds|All [proceeds] from the event will go to charity.|proceeds from|-|
+process|The application [process] takes about two weeks.|application process; process an order|processing(n); processor(n)|
+produce|The factory [produces] 10,000 units a day.|produce goods; fresh produce|product(n); production(n); productive(adj); producer(n)|
+production|[Production] has increased by 15 percent.|production line; mass production|produce(v); productive(adj); productivity(n)|
+productivity|The new software increased [productivity].|increase productivity; employee productivity|productive(adj); produce(v)|
+professional|We offer [professional] cleaning services.|professional development; professional advice|profession(n); professionally(adv)|
+profit|The company made a [profit] of $2 million.|make a profit; profit margin|profitable(adj); profitability(n)|
+profitable|The new branch has become very [profitable].|highly profitable|profit(n); profitability(n)|
+promote|Ms. Lee was [promoted] to director.|be promoted to; promote a product|promotion(n); promotional(adj)|
+promotion|He received a [promotion] last month.|get a promotion; sales promotion|promote(v); promotional(adj)|
+promotional|We are offering [promotional] discounts this week.|promotional event; promotional materials|promote(v); promotion(n)|
+proposal|The board rejected the [proposal].|submit a proposal; budget proposal|propose(v)|
+propose|The manager [proposed] a new marketing strategy.|propose a plan; propose that|proposal(n)|
+provide|We [provide] free Wi-Fi to all guests.|provide A with B; provide B for A|provider(n); provision(n); provided(conj)|
+provider|We are switching to a new Internet service [provider].|service provider; health care provider|provide(v)|
+purchase|You can [purchase] tickets online.|make a purchase; proof of purchase|purchaser(n)|
+qualified|Only [qualified] applicants will be contacted.|highly qualified; qualified for|qualify(v); qualification(n)|
+qualification|Please list your [qualifications] in your cover letter.|job qualifications; meet the qualifications|qualify(v); qualified(adj)|
+quality|We use only high-[quality] ingredients.|high-quality; quality control|-|
+quarter|Profits rose in the second [quarter].|first quarter; quarter of|quarterly(adj)|
+quarterly|The [quarterly] report will be released next week.|quarterly report; quarterly meeting|quarter(n)|
+receipt|Please keep your [receipt] for returns.|original receipt; upon receipt of|receive(v)|
+receive|You will [receive] a confirmation e-mail.|receive a refund; receive an award|receipt(n); recipient(n); reception(n)|
+recent|[Recent] studies show that exercise improves productivity.|recent survey; recent years|recently(adv)|
+recently|The company [recently] opened a branch in Busan.|-|recent(adj)|
+reception|A [reception] will be held after the ceremony.|welcome reception; reception desk|receptionist(n); receive(v)|
+receptionist|Please check in with the [receptionist].|front desk receptionist|reception(n)|
+recommend|I highly [recommend] this restaurant.|highly recommend; recommend that|recommendation(n)|
+recommendation|We hired her on the [recommendation] of a colleague.|letter of recommendation; on the recommendation of|recommend(v)|
+record|Sales reached a [record] high this year.|record high; keep records; record a message|recording(n)|
+recruit|The firm is [recruiting] new engineers.|recruit employees; new recruit|recruitment(n); recruiter(n)|
+reduce|We need to [reduce] operating costs.|reduce costs; reduce by|reduction(n); reduced(adj)|
+reduction|There will be a [reduction] in staff.|price reduction; cost reduction|reduce(v)|
+refer|Please [refer] to the manual for details.|refer to; refer A to B|reference(n); referral(n)|
+reference|Please provide two professional [references].|letter of reference; for reference; with reference to|refer(v)|
+refund|Customers may request a full [refund].|full refund; issue a refund|refundable(adj)|
+regarding|I have a question [regarding] my order.|-|regard(v)|
+region|Sales in the northern [region] are increasing.|-|regional(adj); regionally(adv)|
+regional|She was promoted to [regional] manager.|regional manager; regional office|region(n)|
+register|Please [register] for the conference online.|register for; cash register|registration(n)|
+registration|[Registration] closes on Friday.|registration fee; registration form|register(v)|
+regular|[Regular] maintenance extends the life of the machine.|regular customer; on a regular basis|regularly(adv)|
+regulation|All vehicles must meet safety [regulations].|safety regulations; comply with regulations|regulate(v); regulatory(adj)|
+reimburse|Employees will be [reimbursed] for travel expenses.|reimburse expenses; be reimbursed for|reimbursement(n)|
+reimbursement|Submit receipts for [reimbursement].|request reimbursement; reimbursement form|reimburse(v)|
+release|The company will [release] its new album next month.|press release; release a product|-|
+relocate|The office will [relocate] to a larger building.|relocate to|relocation(n)|
+relocation|The [relocation] of the headquarters is scheduled for May.|relocation package|relocate(v)|
+remind|Please [remind] staff that the meeting starts at 9.|remind A of B; remind A to do|reminder(n)|
+renovate|The hotel lobby is being [renovated].|renovate a building|renovation(n)|
+renovation|The library is closed for [renovations].|under renovation; renovation project|renovate(v)|
+rent|We [rent] office space downtown.|rent a car; monthly rent|rental(n)|
+repair|The roof needs [repair].|under repair; repair shop|repairable(adj)|
+replace|We need to [replace] the old printer.|replace A with B|replacement(n)|
+replacement|We will send you a [replacement] at no charge.|replacement part; find a replacement|replace(v)|
+report|Please [report] to the front desk upon arrival.|annual report; report to; report on|reporter(n); reportedly(adv)|
+represent|Ms. Kim will [represent] the company at the conference.|represent a company|representative(n); representation(n)|
+representative|A sales [representative] will contact you soon.|sales representative; customer service representative|represent(v)|
+request|We received your [request] for information.|upon request; request for; request that|-|
+require|All visitors are [required] to sign in.|be required to; require that|requirement(n)|
+requirement|A degree is a [requirement] for this job.|meet the requirements; job requirements|require(v)|
+reservation|I'd like to make a [reservation] for two.|make a reservation; confirm a reservation|reserve(v)|
+reserve|The company [reserves] the right to change prices.|reserve a room; reserve the right to|reservation(n); reserved(adj)|
+resident|[Residents] are invited to the town meeting.|local residents|reside(v); residence(n); residential(adj)|
+resign|Mr. Clark [resigned] from his position.|resign from|resignation(n)|
+resource|We have limited [resources] for this project.|human resources; natural resources|resourceful(adj)|
+respond|Please [respond] to this e-mail by Friday.|respond to|response(n); responsive(adj)|
+response|We received a positive [response] from customers.|in response to; response rate|respond(v); responsive(adj)|
+responsibility|It is your [responsibility] to lock the door.|take responsibility for|responsible(adj)|
+responsible|Ms. Ortiz is [responsible] for hiring.|be responsible for|responsibility(n); responsibly(adv)|
+result|The delay [resulted] in higher costs.|as a result; result in; result from|resulting(adj)|
+retail|He has ten years of [retail] experience.|retail store; retail price|retailer(n)|
+retailer|The [retailer] has 200 stores nationwide.|online retailer; major retailer|retail(n)|
+retire|Mr. Smith will [retire] at the end of the year.|retire from|retirement(n); retiree(n)|
+retirement|A party will be held to celebrate her [retirement].|retirement party; retirement plan|retire(v); retiree(n)|
+revenue|Annual [revenue] reached $10 million.|generate revenue; annual revenue|-|
+review|Please [review] the contract before signing.|under review; performance review; customer review|reviewer(n)|
+revise|Please [revise] the report and send it back.|revised schedule; revise a plan|revision(n)|
+revision|The editor made several [revisions] to the article.|make revisions|revise(v)|
+sale|The house is for [sale].|for sale; on sale|sales(n)|
+sales|[Sales] increased by 10 percent last quarter.|sales figures; sales representative|sell(v)|
+schedule|The meeting is [scheduled] for 3 P.M.|ahead of schedule; behind schedule; be scheduled to|-|
+secure|We [secured] funding for the new project.|secure funding; secure a contract|security(n); securely(adv)|
+security|Please show your ID to the [security] guard.|security guard; security deposit|secure(v)|
+select|We [selected] a new supplier.|select from; carefully selected|selection(n); selective(adj)|
+selection|The store offers a wide [selection] of shoes.|wide selection; selection process|select(v)|
+serve|Breakfast is [served] from 7 to 10 A.M.|serve as; serve customers|service(n); server(n)|
+session|The training [session] lasts two hours.|training session; question-and-answer session|-|
+ship|Orders are [shipped] within 24 hours.|ship an order; ship overseas|shipment(n); shipping(n)|
+shipment|The [shipment] arrived damaged.|shipment of; track a shipment|ship(v)|
+shipping|[Shipping] is free for orders over $30.|shipping cost; free shipping|ship(v)|
+significant|There was a [significant] increase in sales.|significant increase; significant change|significantly(adv); significance(n)|
+significantly|Costs have [significantly] decreased.|-|significant(adj)|
+specific|Please provide [specific] details.|specific information; specific to|specifically(adv); specify(v)|
+specifically|The program is designed [specifically] for beginners.|-|specific(adj)|
+staff|The hotel [staff] were very helpful.|staff meeting; staff member|staffing(n)|
+submit|Please [submit] your report by Monday.|submit an application; submit a proposal|submission(n)|
+submission|The deadline for [submissions] is June 1.|submission deadline|submit(v)|
+subscribe|I [subscribe] to several business magazines.|subscribe to|subscription(n); subscriber(n)|
+subscription|Your [subscription] will expire next month.|renew a subscription; subscription fee|subscribe(v); subscriber(n)|
+supervisor|Please ask your [supervisor] for approval.|immediate supervisor|supervise(v); supervision(n)|
+supply|Office [supplies] are kept in the storage room.|office supplies; in short supply|supplier(n)|
+supplier|We are looking for a new [supplier].|main supplier|supply(v)|
+survey|Please complete the customer [survey].|conduct a survey; customer survey|surveyor(n)|
+task|This [task] must be completed by noon.|perform a task; assign a task|-|
+temporary|The road closure is [temporary].|temporary worker; temporary position|temporarily(adv)|
+transfer|Ms. Yoon was [transferred] to the Tokyo office.|transfer to; bank transfer|transferable(adj)|
+upcoming|Please prepare for the [upcoming] meeting.|upcoming event|-|
+update|We will [update] you on the project's progress.|software update; update A on B|updated(adj)|
+valid|The coupon is [valid] until May 31.|valid ID; valid for|validity(n); validate(v)|
+vendor|Many [vendors] sell food at the festival.|street vendor; approved vendor|-|
+venue|The [venue] for the concert has been changed.|event venue|-|
+warranty|The laptop comes with a two-year [warranty].|under warranty; warranty period|warrant(v)|

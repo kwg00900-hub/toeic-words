@@ -1,0 +1,466 @@
+word|example|collocation|derivatives|meaning_fix
+abide|All members must [abide] by the rules.|abide by|-|
+abolish|The company [abolished] the dress code.|-|abolition(n)|
+abridged|An [abridged] version of the report is available.|abridged version|abridge(v)|
+abrupt|The [abrupt] change surprised everyone.|abrupt change|abruptly(adv)|
+abundance|The region has an [abundance] of water.|an abundance of|abundant(adj)|
+accessory|The store sells phone [accessories].|-|-|
+accolade|The restaurant received many [accolades].|-|-|
+accrue|Interest [accrues] monthly.|accrued interest|accrual(n)|
+acquisitive|The firm is known for its [acquisitive] strategy.|-|acquire(v); acquisition(n)|
+acutely|We are [acutely] aware of the problem.|acutely aware|acute(adj)|
+adamant|She was [adamant] that the plan would work.|-|adamantly(adv)|
+addendum|An [addendum] was added to the contract.|-|-|
+adept|He is [adept] at solving problems.|adept at|-|
+adjourn|The meeting was [adjourned] at noon.|-|adjournment(n)|
+adverse|The weather had an [adverse] effect on sales.|adverse effect|adversely(adv)|
+advisable|It is [advisable] to book early.|-|advise(v)|
+aesthetic|The building has [aesthetic] appeal.|-|aesthetically(adv)|
+affix|Please [affix] a stamp to the envelope.|affix a label|-|
+affluent|The store is in an [affluent] area.|-|affluence(n)|
+aftermath|In the [aftermath] of the storm, prices rose.|in the aftermath of|-|
+allegedly|The firm [allegedly] broke the rules.|-|allege(v); alleged(adj)|
+alleviate|The new road will [alleviate] traffic.|alleviate congestion|alleviation(n)|
+allot|Each speaker is [allotted] ten minutes.|allotted time|allotment(n)|
+amass|He [amassed] a large fortune.|-|-|
+ambiguous|The instructions were [ambiguous].|-|ambiguity(n)|
+amicable|The two sides reached an [amicable] agreement.|-|amicably(adv)|
+amplify|The microphone [amplifies] sound.|-|amplifier(n)|
+annex|The meeting is in the [annex] building.|-|-|
+annually|The report is published [annually].|-|annual(adj)|
+annul|The contract was [annulled].|-|annulment(n)|
+antique|The shop sells [antique] furniture.|-|-|
+apprehensive|Staff are [apprehensive] about the changes.|apprehensive about|apprehension(n)|
+apprentice|He works as an [apprentice] carpenter.|-|apprenticeship(n)|
+appraise|The house was [appraised] at $300,000.|-|appraisal(n)|
+appreciably|Costs have risen [appreciably].|-|appreciable(adj)|
+arbitrary|The decision seemed [arbitrary].|-|arbitrarily(adv)|
+arbitration|The dispute went to [arbitration].|-|arbitrate(v)|
+archive|Old files are stored in the [archive].|-|archival(adj)|
+articulate|She [articulated] her ideas clearly.|-|articulation(n)|
+ascertain|We need to [ascertain] the cause.|-|-|
+aspiration|She has [aspirations] to lead the company.|-|aspire(v)|
+assertive|Sales staff must be [assertive].|-|assert(v); assertion(n)|
+assiduous|She is an [assiduous] worker.|-|assiduously(adv)|
+astute|He is an [astute] businessman.|-|astutely(adv)|
+attest|Many customers can [attest] to the quality.|attest to|-|
+augment|She works nights to [augment] her income.|-|augmentation(n)|
+austerity|The government announced [austerity] measures.|austerity measures|-|
+avert|Quick action [averted] a crisis.|avert a crisis|-|
+backlog|We have a [backlog] of orders.|-|-|
+banner|A [banner] hangs over the entrance.|-|-|
+benchmark|The product set a new [benchmark].|-|-|
+bestow|The award was [bestowed] on the founder.|bestow A on B|-|
+bewildered|Customers were [bewildered] by the new rules.|-|bewilder(v)|
+bilateral|The countries signed a [bilateral] agreement.|bilateral agreement|-|
+binding|The contract is legally [binding].|legally binding|bind(v)|
+bolster|The ad campaign [bolstered] sales.|-|-|
+bona fide|Only [bona fide] members may vote.|-|-|
+bottleneck|The machine caused a [bottleneck].|-|-|
+bountiful|The farm had a [bountiful] harvest.|-|-|
+brisk|Sales were [brisk] this weekend.|brisk sales|briskly(adv)|
+buoyant|The market remains [buoyant].|-|buoyancy(n)|
+bureaucracy|Too much [bureaucracy] slows progress.|-|bureaucratic(adj)|
+by-product|Heat is a [by-product] of the process.|-|-|
+bylaw|The club's [bylaws] were revised.|-|-|
+cancellation|[Cancellations] must be made 24 hours in advance.|cancellation fee; cancellation policy|cancel(v)|
+candid|She gave a [candid] answer.|-|candidly(adv)|
+capitalize|We should [capitalize] on the trend.|capitalize on|capital(n)|
+captivate|The show [captivated] the audience.|-|captivating(adj)|
+cardholder|[Cardholders] receive special discounts.|-|-|
+cautious|Investors are [cautious].|cautious about|caution(n); cautiously(adv)|
+cease|The factory [ceased] operations.|cease operations|-|
+censorship|The film faced [censorship].|-|censor(v)|
+centerpiece|The fountain is the [centerpiece] of the park.|-|-|
+chronic|The firm faces [chronic] staff shortages.|chronic shortage|chronically(adv)|
+circumstance|Under no [circumstances] should you open this.|under no circumstances|-|
+circumvent|The firm tried to [circumvent] the rules.|-|-|
+clarification|Please ask for [clarification] if needed.|ask for clarification|clarify(v)|
+clause|The contract has a [clause] about payment.|-|-|
+coherent|The plan is [coherent].|-|coherence(n)|
+cohesive|We have a [cohesive] team.|-|cohesion(n)|
+collaborative|It was a [collaborative] effort.|collaborative effort|collaborate(v)|
+commensurate|Salary is [commensurate] with experience.|commensurate with|-|
+commendable|Her effort was [commendable].|-|commend(v)|
+commemorate|The event [commemorates] the founding.|-|commemoration(n)|
+commendation|He received a [commendation] for bravery.|-|commend(v)|
+commencement|The [commencement] ceremony is in June.|-|commence(v)|
+complacent|We cannot become [complacent].|-|complacency(n)|
+complement|The wine [complements] the meal.|-|complementary(adj)|
+concession|The union made [concessions].|make concessions; concession stand|concede(v)|
+conducive|The office is [conducive] to work.|conducive to|-|
+confer|She [conferred] with her lawyer.|confer with|conference(n)|
+confiscate|Security [confiscated] the item.|-|confiscation(n)|
+conform|The product [conforms] to safety standards.|conform to|conformity(n)|
+congenial|The office has a [congenial] atmosphere.|-|-|
+conscientious|He is a [conscientious] employee.|-|conscientiously(adv)|
+consecutively|She won the award twice [consecutively].|-|consecutive(adj)|
+conserve|Please [conserve] water.|conserve energy|conservation(n)|
+consign|The goods were [consigned] to a dealer.|-|consignment(n)|
+consignment|The store sells items on [consignment].|on consignment|consign(v)|
+constitute|Women [constitute] half of the staff.|-|constitution(n)|
+contemplate|We are [contemplating] a move.|-|contemplation(n)|
+contingency|We have a [contingency] plan.|contingency plan|contingent(adj)|
+contractually|The firm is [contractually] obligated to pay.|-|contract(n)|
+conversely|[Conversely], sales fell in Asia.|-|converse(adj)|
+cordial|The meeting was [cordial].|-|cordially(adv)|
+corrective|The firm took [corrective] action.|corrective action|correct(v)|
+corroborate|The data [corroborates] our theory.|-|corroboration(n)|
+counterfeit|Police seized [counterfeit] goods.|counterfeit goods|-|
+crate|The fruit is packed in [crates].|-|-|
+credible|The report is [credible].|-|credibility(n)|
+creditor|The firm paid its [creditors].|-|credit(n)|
+culminate|The festival [culminates] in a concert.|culminate in|culmination(n)|
+cumbersome|The process is [cumbersome].|-|-|
+cumulative|The [cumulative] effect was large.|-|cumulatively(adv)|
+curtail|The firm [curtailed] spending.|-|curtailment(n)|
+custodian|The [custodian] locked the building.|-|custody(n)|
+customs|Your bags will be checked at [customs].|go through customs|-|
+debris|Workers cleared the [debris].|-|-|
+decisive|The vote was [decisive].|-|decide(v); decision(n); decisively(adv)|
+decommission|The plant was [decommissioned].|-|-|
+dedication|Thank you for your [dedication].|-|dedicate(v)|
+default|The borrower [defaulted] on the loan.|default on|-|
+defray|The company will [defray] travel costs.|defray costs|-|
+deliberate|The error was not [deliberate].|-|deliberately(adv); deliberation(n)|
+deliberation|After much [deliberation], we chose her.|-|deliberate(v)|
+demolish|The old building will be [demolished].|-|demolition(n)|
+demolition|[Demolition] begins next week.|-|demolish(v)|
+dependency|We want to reduce our [dependency] on oil.|-|depend(v)|
+deposition|The lawyer took a [deposition].|-|depose(v)|
+detrimental|Smoking is [detrimental] to health.|detrimental to|-|
+deviate|Do not [deviate] from the plan.|deviate from|deviation(n)|
+devise|We [devised] a new plan.|-|device(n)|
+diminish|Demand has [diminished].|-|-|
+discern|It is hard to [discern] the difference.|-|discernible(adj)|
+disburse|Funds will be [disbursed] next week.|-|disbursement(n)|
+discerning|The shop serves [discerning] customers.|-|discern(v)|
+discharge|The patient was [discharged].|-|-|
+disclaimer|Read the [disclaimer] carefully.|-|disclaim(v)|
+discontinued|The model is [discontinued].|-|discontinue(v)|
+discreet|Please be [discreet].|-|discretion(n)|
+disperse|The crowd [dispersed].|-|dispersal(n)|
+disposable|The café no longer uses [disposable] cups.|disposable cups|dispose(v)|
+disposal|Proper waste [disposal] is required.|waste disposal; at one's disposal|dispose(v)|
+disrupt|The strike [disrupted] service.|-|disruption(n); disruptive(adj)|
+dissatisfied|Some customers were [dissatisfied].|-|dissatisfaction(n)|
+dissemination|The [dissemination] of information is fast.|-|disseminate(v)|
+dissolve|The partnership was [dissolved].|-|dissolution(n)|
+distinctive|The car has a [distinctive] design.|-|distinct(adj)|
+distinguish|It is hard to [distinguish] the two.|distinguish A from B|distinction(n); distinguished(adj)|
+diversification|Product [diversification] reduces risk.|-|diversify(v)|
+divert|Traffic was [diverted].|-|diversion(n)|
+divest|The firm [divested] its retail unit.|-|divestment(n)|
+dormant|The account has been [dormant] for years.|-|-|
+dwindle|Funds are [dwindling].|-|-|
+earmark|The money is [earmarked] for training.|be earmarked for|-|
+eclectic|The shop has an [eclectic] mix of goods.|-|-|
+elevate|The award [elevated] her status.|-|elevation(n)|
+elicit|The survey [elicited] many responses.|-|-|
+eloquent|She gave an [eloquent] speech.|-|eloquence(n)|
+embargo|The country imposed an [embargo].|-|-|
+embellish|He [embellished] the story.|-|embellishment(n)|
+emit|The car [emits] little carbon.|-|emission(n)|
+empower|The program [empowers] employees.|-|empowerment(n)|
+enclosed|Please see the [enclosed] form.|enclosed document|enclose(v)|
+enclosure|The [enclosure] includes a brochure.|-|enclose(v)|
+encroach|The new building [encroaches] on the park.|encroach on|-|
+endowment|The university has a large [endowment].|-|endow(v)|
+enforcement|Law [enforcement] arrived quickly.|law enforcement|enforce(v)|
+enlighten|The talk was [enlightening].|-|enlightenment(n)|
+ensuing|In the [ensuing] weeks, sales rose.|-|ensue(v)|
+entrust|She was [entrusted] with the project.|entrust A with B|-|
+enumerate|The report [enumerates] the risks.|-|-|
+envelope|Please put the check in the [envelope].|-|-|
+equitable|We want an [equitable] solution.|-|equitably(adv)|
+eradicate|The plan aims to [eradicate] waste.|-|eradication(n)|
+escalate|Costs [escalated] quickly.|-|escalation(n)|
+escort|Guests will be [escorted] to their seats.|-|-|
+expedient|It was [expedient] to hire more staff.|-|expediency(n)|
+exponentially|Sales grew [exponentially].|-|exponential(adj)|
+expound|The CEO [expounded] on the plan.|expound on|-|
+extract|The juice is [extracted] from fruit.|-|extraction(n)|
+fabricate|The factory [fabricates] steel parts.|-|fabrication(n)|
+facade|The [facade] of the building was restored.|-|-|
+facsimile|Send a [facsimile] of the contract.|-|-|
+fallout|The economic [fallout] was severe.|-|-|
+fatigue|Driver [fatigue] causes accidents.|-|-|
+fervent|He is a [fervent] supporter.|-|fervently(adv)|
+fidelity|The speakers offer high [fidelity].|-|-|
+finalist|She was a [finalist] for the award.|-|final(adj)|
+fine print|Read the [fine print] carefully.|-|-|
+fiscal year|The [fiscal year] ends in March.|-|-|
+fixed|The loan has a [fixed] interest rate.|fixed rate|fix(v)|
+fledgling|The [fledgling] company needs funding.|-|-|
+fluctuation|Price [fluctuations] are common.|-|fluctuate(v)|
+foreseeable|Prices will rise for the [foreseeable] future.|foreseeable future|foresee(v)|
+formidable|The firm faces [formidable] competition.|-|formidably(adv)|
+formulate|We [formulated] a new strategy.|-|formula(n)|
+forthright|She is [forthright] about problems.|-|-|
+fortify|The wall was [fortified].|-|-|
+foster|The program [fosters] teamwork.|-|-|
+fragment|[Fragments] of glass were on the floor.|-|fragmented(adj)|
+frugal|They live a [frugal] life.|-|frugality(n)|
+furlough|Workers were placed on [furlough].|-|-|
+garner|The plan [garnered] support.|garner support|-|
+glitch|A technical [glitch] delayed the launch.|technical glitch|-|
+goodwill|The gift built [goodwill].|-|-|
+grievance|Employees filed a [grievance].|file a grievance|-|
+gross margin|The [gross margin] improved.|-|-|
+guardrail|A [guardrail] runs along the road.|-|-|
+haphazard|The files were stored in a [haphazard] way.|-|haphazardly(adv)|
+hazard|Wet floors are a safety [hazard].|safety hazard|hazardous(adj)|
+heighten|The ad [heightened] interest.|heighten awareness|-|
+hinder|Bad weather [hindered] the work.|-|hindrance(n)|
+hindsight|In [hindsight], we should have waited.|in hindsight|-|
+holdings|The firm sold some of its [holdings].|-|hold(v)|
+homogeneous|The market is not [homogeneous].|-|-|
+hostility|There was [hostility] between the two firms.|-|hostile(adj)|
+hub|The city is a transport [hub].|-|-|
+hurdle|The main [hurdle] is funding.|-|-|
+idle|The machines are [idle].|-|idly(adv)|
+illuminate|The lights [illuminate] the building.|-|illumination(n)|
+impartial|The judge was [impartial].|-|impartially(adv)|
+impeccable|The service was [impeccable].|-|impeccably(adv)|
+impede|The rain [impeded] progress.|-|impediment(n)|
+impetus|The grant gave [impetus] to the project.|-|-|
+implicit|There was an [implicit] agreement.|-|implicitly(adv)|
+inadvertently|I [inadvertently] deleted the file.|-|inadvertent(adj)|
+inaugurate|The new mayor was [inaugurated].|-|inauguration(n); inaugural(adj)|
+incessant|The [incessant] noise bothered us.|-|incessantly(adv)|
+incidence|The [incidence] of errors has dropped.|-|-|
+incline|The road has a steep [incline].|be inclined to|inclination(n)|
+incompatible|The software is [incompatible] with my computer.|incompatible with|-|
+inconsistent|The data is [inconsistent].|-|inconsistency(n)|
+incremental|There was an [incremental] increase.|-|incrementally(adv)|
+indebted|We are [indebted] to our volunteers.|indebted to|-|
+indemnify|The firm will [indemnify] you for losses.|-|indemnity(n)|
+indicative|The results are [indicative] of success.|indicative of|indicate(v)|
+indigenous|The museum has [indigenous] art.|-|-|
+indulge|[Indulge] in our desserts.|indulge in|indulgence(n)|
+industrious|He is an [industrious] worker.|-|industry(n)|
+inflate|Prices were [inflated].|-|inflation(n)|
+inflict|The storm [inflicted] damage.|-|-|
+influx|The city saw an [influx] of tourists.|influx of|-|
+infringe|The design [infringes] on a patent.|infringe on|infringement(n)|
+infringement|They were sued for patent [infringement].|patent infringement|infringe(v)|
+ingenious|It was an [ingenious] idea.|-|ingenuity(n)|
+inhabit|Few people [inhabit] the island.|-|inhabitant(n)|
+inherit|She [inherited] the business.|-|inheritance(n)|
+injunction|The court issued an [injunction].|-|-|
+innate|She has an [innate] talent.|-|-|
+inquisitive|He is an [inquisitive] reporter.|-|-|
+insolvent|The firm was declared [insolvent].|-|insolvency(n)|
+instill|The coach [instilled] confidence.|-|-|
+insurmountable|The problem is not [insurmountable].|-|-|
+intake|Reduce your sugar [intake].|-|-|
+intangible|Brand value is an [intangible] asset.|intangible asset|-|
+intermediary|He acted as an [intermediary].|-|-|
+intermittent|There will be [intermittent] rain.|-|intermittently(adv)|
+intrinsic|The ring has little [intrinsic] value.|-|intrinsically(adv)|
+invariably|He [invariably] arrives early.|-|invariable(adj)|
+irreversible|The damage is [irreversible].|-|-|
+itinerant|He is an [itinerant] salesman.|-|-|
+jargon|Avoid technical [jargon].|technical jargon|-|
+judicious|We need [judicious] use of funds.|-|judiciously(adv)|
+jurisdiction|The case is outside our [jurisdiction].|-|-|
+kickoff|The [kickoff] meeting is on Monday.|kickoff meeting|kick off(v)|
+lavish|They held a [lavish] party.|-|lavishly(adv)|
+leverage|We can [leverage] our network.|-|-|
+lenient|The rules are [lenient].|-|leniency(n)|
+liaison|She is the [liaison] between the two teams.|-|liaise(v)|
+liquidate|The firm [liquidated] its assets.|-|liquidation(n)|
+liquidity|The bank has enough [liquidity].|-|liquid(adj)|
+litigation|The case is in [litigation].|-|litigate(v)|
+lodge|The customer [lodged] a complaint.|lodge a complaint|lodging(n)|
+lucid|She gave a [lucid] explanation.|-|lucidly(adv)|
+lull|There was a [lull] in sales.|-|-|
+magnitude|We did not expect a problem of this [magnitude].|-|-|
+mainstream|The product is now [mainstream].|-|-|
+malfunction|The machine [malfunctioned].|-|-|
+mandate|The law [mandates] safety training.|-|mandatory(adj)|
+manifest|The problem [manifested] itself early.|-|manifestation(n)|
+markup|The store has a high [markup].|-|mark up(v)|
+mediator|A [mediator] helped settle the dispute.|-|mediate(v)|
+memento|She kept the ticket as a [memento].|-|-|
+mentorship|The program offers [mentorship].|-|mentor(n)|
+merchandiser|She works as a [merchandiser].|-|merchandise(n)|
+meteorologist|The [meteorologist] predicted snow.|-|meteorology(n)|
+methodical|She is [methodical] in her work.|-|method(n); methodically(adv)|
+meticulously|The plans were [meticulously] prepared.|-|meticulous(adj)|
+mitigate|We must [mitigate] the risks.|mitigate risks|mitigation(n)|
+moderately|The hotel is [moderately] priced.|moderately priced|moderate(adj)|
+modernize|We need to [modernize] our factories.|-|modern(adj); modernization(n)|
+monetary|There is a [monetary] reward.|monetary reward|-|
+monopoly|The firm has a [monopoly].|-|monopolize(v)|
+moratorium|There is a [moratorium] on hiring.|-|-|
+mundane|The work is [mundane].|-|-|
+negligence|The accident was due to [negligence].|-|negligent(adj)|
+niche|The firm targets a [niche] market.|niche market|-|
+nominal|There is a [nominal] fee.|nominal fee|nominally(adv)|
+nomination|She received a [nomination] for the award.|-|nominate(v); nominee(n)|
+nonrefundable|The deposit is [nonrefundable].|-|-|
+notably|Sales rose, [notably] in Asia.|-|notable(adj)|
+noteworthy|The results are [noteworthy].|-|-|
+notwithstanding|[Notwithstanding] the rain, the event went ahead.|-|-|
+nullify|The contract was [nullified].|-|-|
+oblige|We are [obliged] to inform you.|be obliged to|obligation(n)|
+obscure|The sign was [obscured] by trees.|-|obscurity(n)|
+onboarding|The [onboarding] process takes a week.|-|onboard(v)|
+onerous|The rules are [onerous].|-|-|
+opt|Many customers [opt] for online delivery.|opt for; opt out|option(n)|
+ornate|The hall has an [ornate] ceiling.|-|ornately(adv)|
+outweigh|The benefits [outweigh] the costs.|-|-|
+overestimate|We [overestimated] demand.|-|-|
+overrule|The judge [overruled] the decision.|-|-|
+oversupply|There is an [oversupply] of oil.|-|-|
+overture|The firm made [overtures] to investors.|-|-|
+pamper|[Pamper] yourself at our spa.|-|-|
+paramount|Safety is [paramount].|-|-|
+pare|We [pared] down the budget.|pare down|-|
+patronize|Thank you for [patronizing] our store.|-|patron(n); patronage(n)|
+payable|The invoice is [payable] within 30 days.|accounts payable|pay(v)|
+per diem|Employees receive a [per diem] for meals.|-|-|
+periphery|The office is on the [periphery] of the city.|-|peripheral(adj)|
+perk|Free lunch is a [perk] of the job.|-|-|
+perpetual|The firm has a [perpetual] license.|-|perpetually(adv)|
+persevere|She [persevered] despite the problems.|-|perseverance(n)|
+pervasive|Mobile phones are [pervasive].|-|-|
+philanthropist|The [philanthropist] donated $1 million.|-|philanthropy(n)|
+pinpoint|We [pinpointed] the cause of the error.|-|-|
+pivotal|She played a [pivotal] role.|pivotal role|-|
+placement|The agency helps with job [placement].|job placement|place(v)|
+plummet|Prices [plummeted].|-|-|
+pragmatic|We need a [pragmatic] approach.|-|pragmatically(adv)|
+preclude|The rules [preclude] staff from accepting gifts.|preclude A from -ing|-|
+predetermined|The price is [predetermined].|-|-|
+preemptive|We took [preemptive] action.|-|-|
+premise|The plan is based on a false [premise].|-|-|
+pressing|We have a [pressing] issue.|pressing issue|-|
+prestige|The brand has [prestige].|-|prestigious(adj)|
+pretext|He left on the [pretext] of illness.|-|-|
+prioritize|Please [prioritize] your tasks.|-|priority(n)|
+pristine|The car is in [pristine] condition.|-|-|
+proactive|We take a [proactive] approach.|-|proactively(adv)|
+probation|New staff are on [probation] for three months.|on probation|probationary(adj)|
+procure|We [procure] materials from Asia.|-|procurement(n)|
+procurement|She works in [procurement].|-|procure(v)|
+prodigious|He has a [prodigious] memory.|-|-|
+profound|The change had a [profound] effect.|-|profoundly(adv)|
+prohibitive|The cost is [prohibitive].|-|prohibit(v)|
+proliferation|There has been a [proliferation] of cafés.|-|proliferate(v)|
+prolific|She is a [prolific] writer.|-|-|
+promissory|He signed a [promissory] note.|promissory note|promise(n)|
+prompted|The complaints [prompted] a review.|-|prompt(v)|
+propel|The ad [propelled] sales.|-|propeller(n)|
+propensity|Consumers have a [propensity] to spend.|-|-|
+proponent|She is a [proponent] of remote work.|-|-|
+proprietary|The software is [proprietary].|proprietary information|proprietor(n)|
+prorate|Rent will be [prorated].|-|-|
+prospectus|Read the [prospectus] before investing.|-|-|
+provisionally|The date is [provisionally] set.|-|provisional(adj)|
+prudent|It would be [prudent] to wait.|-|prudence(n); prudently(adv)|
+quell|The CEO tried to [quell] fears.|-|-|
+rapport|She has good [rapport] with clients.|build rapport|-|
+ratify|The agreement was [ratified].|-|ratification(n)|
+rebound|Sales [rebounded] in May.|-|-|
+recede|The floodwaters [receded].|-|recession(n)|
+reciprocal|We have a [reciprocal] agreement.|-|reciprocate(v)|
+reconciliation|Account [reconciliation] is done monthly.|-|reconcile(v)|
+rectify|We will [rectify] the error.|-|rectification(n)|
+redundancy|The firm announced [redundancies].|-|redundant(adj)|
+redundant|The step is [redundant].|-|redundancy(n)|
+referendum|The city held a [referendum].|-|-|
+reformulate|The drink was [reformulated].|-|reformulation(n)|
+rejuvenate|The plan will [rejuvenate] the area.|-|rejuvenation(n)|
+relinquish|He [relinquished] control.|-|-|
+remit|Please [remit] payment by Friday.|remit payment|remittance(n)|
+remuneration|[Remuneration] is based on experience.|-|remunerate(v)|
+renounce|He [renounced] his claim.|-|-|
+repercussion|The decision had [repercussions].|-|-|
+replete|The report is [replete] with errors.|replete with|-|
+reprimand|He was [reprimanded] for being late.|-|-|
+rescind|The offer was [rescinded].|-|-|
+respite|The rain gave a brief [respite].|-|-|
+retrospective|The museum has a [retrospective] of her work.|-|retrospectively(adv)|
+revert|The system [reverted] to the old setting.|revert to|reversion(n)|
+rudimentary|He has a [rudimentary] knowledge of French.|-|-|
+salvage|We [salvaged] some of the data.|-|-|
+sanction|The plan was [sanctioned] by the board.|-|-|
+saturated|The market is [saturated].|-|saturation(n)|
+scarce|Resources are [scarce].|-|scarcity(n); scarcely(adv)|
+scarcity|There is a [scarcity] of skilled workers.|-|scarce(adj)|
+seamless|The transition was [seamless].|-|seamlessly(adv)|
+seasoned|She is a [seasoned] professional.|seasoned professional|-|
+secluded|The resort is [secluded].|-|seclusion(n)|
+segregate|Waste must be [segregated].|-|segregation(n)|
+shortlist|Five candidates were [shortlisted].|-|-|
+simulate|The program [simulates] real conditions.|-|simulation(n)|
+skyrocket|Prices [skyrocketed].|-|-|
+slash|The store [slashed] prices.|slash prices|-|
+sluggish|Sales have been [sluggish].|-|sluggishly(adv)|
+solicit|We [solicit] feedback from customers.|solicit feedback|solicitation(n)|
+solvency|The bank's [solvency] is in doubt.|-|solvent(adj)|
+spearhead|She [spearheaded] the project.|-|-|
+speculate|Analysts [speculate] about a merger.|speculate about|speculation(n)|
+sporadic|There were [sporadic] complaints.|-|sporadically(adv)|
+stagnation|The economy is in [stagnation].|-|stagnant(adj)|
+stakeholder|We consulted all [stakeholders].|-|-|
+standardize|We [standardized] the process.|-|standard(n)|
+staggering|The cost is [staggering].|-|stagger(v)|
+statute|The [statute] was passed in 2010.|-|statutory(adj)|
+steer|She [steered] the company through the crisis.|-|-|
+stimulus|The government passed a [stimulus] package.|stimulus package|stimulate(v)|
+strenuous|Avoid [strenuous] exercise.|-|strenuously(adv)|
+subcontract|The work was [subcontracted].|-|subcontractor(n)|
+subdivision|They live in a new [subdivision].|-|subdivide(v)|
+subdue|The music had a [subdued] tone.|-|subdued(adj)|
+subscriber|The magazine has 50,000 [subscribers].|-|subscribe(v)|
+succinct|Please be [succinct].|-|succinctly(adv)|
+supersede|The new rules [supersede] the old ones.|-|-|
+surmount|We [surmounted] many obstacles.|-|-|
+surveillance|The building has [surveillance] cameras.|-|-|
+sustain|The building [sustained] damage.|sustain damage|sustainable(adj)|
+synergy|The merger created [synergy].|-|synergistic(adj)|
+tabulate|The results were [tabulated].|-|tabulation(n)|
+tally|Please [tally] the votes.|-|-|
+tardy|He is often [tardy].|-|tardiness(n)|
+tenacious|She is a [tenacious] negotiator.|-|tenacity(n)|
+testify|He [testified] in court.|-|testimony(n)|
+thrifty|They are [thrifty] shoppers.|-|thrift(n)|
+tout|The ad [touts] the product's benefits.|-|-|
+tradeoff|There is a [tradeoff] between cost and quality.|-|-|
+transcribe|Please [transcribe] the interview.|-|transcript(n); transcription(n)|
+transient|The problem was [transient].|-|-|
+turnaround|The [turnaround] time is two days.|turnaround time|-|
+unanimously|The plan was approved [unanimously].|-|unanimous(adj)|
+unbiased|We give [unbiased] advice.|-|-|
+uncover|The audit [uncovered] errors.|-|-|
+underscore|The report [underscores] the need for change.|-|-|
+undervalue|The house was [undervalued].|-|-|
+underwrite|The bank [underwrote] the loan.|-|underwriter(n)|
+unforeseen|Due to [unforeseen] circumstances, the event is canceled.|unforeseen circumstances|-|
+unparalleled|The view is [unparalleled].|-|-|
+unveil|The company [unveiled] its new model.|unveil a product|-|
+upheaval|The industry is in [upheaval].|-|-|
+uphold|We [uphold] high standards.|uphold standards|-|
+upswing|The economy is on an [upswing].|-|-|
+utmost|We will do our [utmost].|of the utmost importance|-|
+vacate|Please [vacate] the room by noon.|vacate the premises|vacant(adj); vacancy(n)|
+validity|Please check the [validity] of your passport.|-|valid(adj)|
+verdict|The jury reached a [verdict].|-|-|
+vested|They have a [vested] interest in the deal.|vested interest|vest(v)|
+veteran|She is a [veteran] journalist.|-|-|
+vie|The firms [vie] for market share.|vie for|-|
+vigilant|Please remain [vigilant].|-|vigilance(n)|
+volatile|The market is [volatile].|-|volatility(n)|
+wane|Interest is [waning].|-|-|
+warrant|The situation [warrants] attention.|-|warranty(n)|
+wary|Investors are [wary] of risk.|wary of|warily(adv)|
+waver|Support for the plan [wavered].|-|-|
+whereabouts|His [whereabouts] are unknown.|-|-|
+windfall|The firm received a [windfall].|-|-|
+withhold|Taxes are [withheld] from your pay.|-|withholding(n)|
+workaround|We found a [workaround].|-|-|
+working capital|The firm needs more [working capital].|-|-|
+zealous|He is a [zealous] supporter.|-|zeal(n)|

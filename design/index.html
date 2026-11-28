@@ -1,0 +1,724 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>토익 단어 앱 · 화면 설계안</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<style>
+/* ── TDS 토큰 (tossmini-docs.toss.im/tds-mobile/foundation) ── */
+:root{
+  --grey50:#f9fafb;--grey100:#f2f4f6;--grey200:#e5e8eb;--grey300:#d1d6db;--grey400:#b0b8c1;
+  --grey500:#8b95a1;--grey600:#6b7684;--grey700:#4e5968;--grey800:#333d4b;--grey900:#191f28;
+  --blue50:#e8f3ff;--blue100:#c9e2ff;--blue500:#3182f6;--blue600:#2272eb;--blue700:#1b64da;
+  --red50:#ffeeee;--red500:#f04452;--red600:#e42939;
+  --green50:#f0faf6;--green500:#03b26c;--green600:#02a262;
+  --orange50:#fff3e0;--orange500:#fe9800;
+  --greyOpacity100:rgba(2,32,71,.05);--greyOpacity200:rgba(0,27,55,.1);
+  /* typography: size / line-height */
+  --t1:30px/40px var(--font);--st2:28px/37px var(--font);--t2:26px/35px var(--font);--t3:22px/31px var(--font);--t4:20px/29px var(--font);
+  --t5:17px/25.5px var(--font);--t6:15px/22.5px var(--font);--t7:13px/19.5px var(--font);--st12:12px/18px var(--font);
+  --font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font);background:var(--grey100);color:var(--grey900);-webkit-font-smoothing:antialiased}
+.doc{max-width:1240px;margin:0 auto;padding:56px 32px 96px}
+.doc h1{font:700 var(--t1);letter-spacing:-.02em}
+.doc .lead{font:400 var(--t5);color:var(--grey700);margin-top:8px;max-width:720px}
+.doc h2{font:700 var(--t3);margin:64px 0 16px;letter-spacing:-.01em}
+.doc h2 small{font:500 var(--t6);color:var(--grey600);margin-left:8px}
+.panel{background:#fff;border-radius:20px;padding:24px 28px}
+
+/* flow */
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.flow .node{background:var(--grey50);border:1px solid var(--grey200);border-radius:12px;padding:10px 14px;font:600 var(--t6)}
+.flow .node b{color:var(--blue500);font-weight:700;margin-right:6px}
+.flow .arrow{color:var(--grey400);font:600 var(--t6)}
+.flow .loop{border:1.5px dashed var(--blue100);background:var(--blue50);border-radius:16px;padding:10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.flow .loop-label{font:600 var(--st12);color:var(--blue700);width:100%}
+.flow-note{font:400 var(--t7);color:var(--grey600);margin-top:14px}
+
+/* tokens */
+.tokens{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.swatches{display:flex;flex-wrap:wrap;gap:10px}
+.sw{width:96px;font:500 var(--st12);color:var(--grey700)}
+.sw i{display:block;height:40px;border-radius:10px;margin-bottom:6px;border:1px solid var(--greyOpacity100)}
+.typescale p{display:flex;align-items:baseline;gap:12px;padding:4px 0}
+.typescale code{font:500 var(--st12);color:var(--grey500);width:96px;flex:none;font-family:ui-monospace,monospace}
+
+/* screen grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(409px,1fr));gap:48px 32px}
+.spec header{display:flex;align-items:baseline;gap:10px;margin-bottom:12px}
+.spec .no{font:700 var(--t6);color:var(--blue500)}
+.spec h3{font:700 var(--t4)}
+.rules{list-style:none;margin-top:14px;display:flex;flex-direction:column;gap:8px}
+.rules li{font:400 var(--t7);color:var(--grey700);background:#fff;border-radius:12px;padding:10px 12px}
+.rules li b{display:inline-block;font:700 var(--st12);color:var(--blue600);background:var(--blue50);border-radius:6px;padding:1px 7px;margin-right:6px}
+
+/* ── phone + TDS-like components ── */
+/* iPhone 14 Pro: 393×852pt, 위 안전 영역 59pt(다이나믹 아일랜드 포함), 아래 34pt(홈 인디케이터) */
+.phone{width:409px;height:868px;background:#fff;border-radius:55px;border:8px solid #000;overflow:hidden;position:relative;display:flex;flex-direction:column}
+.phone::before{content:"";position:absolute;z-index:20;top:11px;left:50%;transform:translateX(-50%);width:126px;height:37px;border-radius:19px;background:#000}
+.phone::after{content:"";position:absolute;z-index:20;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:3px;background:var(--grey900)}
+.phone.island-open::before{display:none}
+.status{height:59px;flex:none;display:flex;justify-content:space-between;align-items:center;padding:2px 34px 0 50px}
+.status .time{font:600 17px/22px var(--font);letter-spacing:-.01em}
+.status .sys{display:flex;gap:6px;align-items:center}
+.status .sys svg{width:18px;height:12px}
+.status .sys svg.bat{width:27px;height:13px}
+/* 앱 안 피드백: 아일랜드 자리에서 커지는 검은 알약 */
+.island-live{position:absolute;z-index:21;top:11px;left:50%;transform:translateX(-50%);width:361px;height:48px;border-radius:24px;background:#000;color:#fff;display:flex;align-items:center;gap:10px;padding:0 20px 0 12px}
+.island-live svg{width:28px;height:28px;flex:none}
+.island-live .txt{flex:1;min-width:0}
+.island-live .txt{display:flex;align-items:baseline;gap:8px}.island-live .txt p:first-child{font:700 var(--t6)}
+.island-live .txt p+p{font:500 var(--t7);color:var(--grey400)}
+.island-live .streak{font:700 var(--t6);color:var(--orange500)}
+.navbar{height:48px;display:flex;align-items:center;gap:12px;padding:0 12px;flex:none}
+.icon-btn{width:40px;height:40px;border:0;background:none;border-radius:12px;display:grid;place-items:center;color:var(--grey700)}
+.icon-btn svg{width:24px;height:24px}
+.progress{flex:1;display:flex;align-items:center;gap:10px}
+.progress .bar{flex:1;height:6px;background:var(--grey100);border-radius:3px;overflow:hidden}
+.progress .bar i{display:block;height:100%;background:var(--blue500);border-radius:3px}
+.progress span{font:600 var(--t7);color:var(--grey600);min-width:36px;text-align:right}
+.body{flex:1;padding:0 20px;overflow:hidden;display:flex;flex-direction:column}
+.top{padding:24px 0}
+.top .title{font:700 var(--t2);letter-spacing:-.02em;white-space:pre-line}
+.top .title.t3{font:700 var(--t3)}
+.top .sub{font:500 var(--t5);color:var(--grey600);margin-top:8px}
+.badge{display:inline-block;font:600 var(--st12);border-radius:8px;padding:3px 8px;margin-bottom:10px}
+.badge.blue{background:var(--blue50);color:var(--blue600)}
+.badge.green{background:var(--green50);color:var(--green600)}
+.badge.grey{background:var(--grey100);color:var(--grey600)}
+.kv{display:flex;flex-direction:column}
+.kv div{display:flex;justify-content:space-between;padding:14px 0;font:500 var(--t5)}
+.kv div span:first-child{color:var(--grey600)}
+.kv div span:last-child{font-weight:600}
+.card{background:var(--grey50);border-radius:20px;padding:20px}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;height:56px;border:0;border-radius:16px;font:600 var(--t5);font-family:var(--font)}
+.btn.primary{background:var(--blue500);color:#fff}
+.btn.primary:disabled,.btn.primary.disabled{background:var(--blue100);color:#fff}
+.btn.weak{background:var(--greyOpacity100);color:var(--grey800)}
+.btn.small{height:38px;border-radius:10px;font:600 var(--t6);width:auto;padding:0 14px}
+.cta{padding:12px 20px 42px;flex:none}
+.cta.double{display:flex;gap:8px}
+.text-btn{background:none;border:0;font:600 var(--t6);color:var(--grey600);font-family:var(--font);padding:10px 4px;display:inline-flex;align-items:center;gap:4px}
+.text-btn.blue{color:var(--blue500)}
+.word{font:700 var(--t1);letter-spacing:-.01em}
+.prompt{font:500 var(--t6);color:var(--grey600);margin-bottom:8px}
+.pos{font:500 var(--t6);color:var(--grey500);margin-top:4px}
+.options{display:flex;flex-direction:column;gap:10px;margin-top:28px}
+.opt{display:flex;align-items:center;gap:10px;min-height:56px;padding:0 16px;border:1.5px solid var(--grey200);border-radius:14px;font:500 var(--t5);background:#fff}
+.opt.selected{border-color:var(--blue500);background:var(--blue50);color:var(--blue700);font-weight:600}
+.opt.wrong{border-color:var(--red500);background:var(--red50);color:var(--red600);font-weight:600}
+.opt.right{border-color:var(--green500);background:var(--green50);color:var(--green600);font-weight:600}
+.opt.dim{color:var(--grey400);border-color:var(--grey100)}
+.opt .tag{margin-left:auto;font:600 var(--st12)}
+.opt svg{width:20px;height:20px;flex:none}
+.sentence{font:600 var(--t5);background:var(--grey50);border-radius:16px;padding:16px 18px}
+.options.compact{gap:8px}.options.compact .opt{min-height:50px}
+.sentence u{text-decoration:none;display:inline-block;min-width:96px;border-bottom:2px solid var(--grey900);height:24px;vertical-align:-2px}
+.ex{font:400 var(--t5);color:var(--grey800)}
+.ex b{color:var(--blue600);font-weight:700}
+.hint{background:var(--orange50);border-radius:14px;padding:14px 16px;font:500 var(--t6);color:var(--grey800);margin-top:12px}
+.hint em{font-style:normal;font:700 var(--st12);color:var(--orange500);display:block;margin-bottom:2px}
+.divider{height:1px;background:var(--grey100);margin:20px 0}
+.row{display:flex;align-items:center;gap:12px;padding:14px 0}
+.row .main{flex:1;min-width:0}
+.row .main p:first-child{font:600 var(--t5)}
+.row .main p+p{font:400 var(--t7);color:var(--grey600);margin-top:2px}
+.row .state{font:600 var(--t7);display:flex;align-items:center;gap:4px}
+.row .state svg{width:16px;height:16px}
+.ok{color:var(--green600)}.doing{color:var(--blue600)}.locked{color:var(--grey500)}
+.mini-bar{height:4px;background:var(--grey100);border-radius:2px;margin-top:8px;overflow:hidden}
+.mini-bar i{display:block;height:100%;background:var(--blue500)}
+.stat{display:flex;gap:12px;margin-top:12px}
+.stat div{flex:1;background:var(--grey50);border-radius:16px;padding:16px}
+.stat p:first-child{font:500 var(--t7);color:var(--grey600)}
+.stat p+p{font:700 var(--t4);margin-top:4px}
+.tabbar{height:83px;padding-bottom:30px;border-top:1px solid var(--grey100);display:flex;flex:none}
+.tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font:500 11px/16px var(--font);color:var(--grey400);text-decoration:none}
+.tabbar a.on{color:var(--grey900)}
+.tabbar svg{width:22px;height:22px}
+.dim-layer{position:absolute;inset:0;background:rgba(0,12,30,.35)}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:28px 28px 0 0;padding:28px 20px 42px}
+.fb-head{display:flex;align-items:center;gap:10px;font:700 var(--t4)}
+.fb-head svg{width:28px;height:28px;flex:none}
+.fb-body{font:400 var(--t6);color:var(--grey700);margin:12px 0 4px}
+.fb-body b{color:var(--grey900)}
+.fb-note{font:500 var(--t7);color:var(--grey500);margin-bottom:16px}
+.toast{position:absolute;left:16px;right:16px;bottom:99px;background:var(--grey800);color:#fff;border-radius:14px;padding:14px 16px;font:500 var(--t6);display:flex;gap:10px;align-items:center}
+.toast svg{width:20px;height:20px;flex:none}
+.big-speaker{width:120px;height:120px;border-radius:60px;background:var(--blue50);color:var(--blue500);display:grid;place-items:center;margin:40px auto 16px;border:0}
+.big-speaker svg{width:52px;height:52px}
+.center{text-align:center}
+.score{font:700 48px/56px var(--font);letter-spacing:-.02em}
+.score small{font:600 var(--t4);color:var(--grey500)}
+
+/* Live Activity mockups */
+.la-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(409px,1fr));gap:32px}
+.la-card h4{font:700 var(--t5);margin-bottom:4px}
+.la-card .cap{font:400 var(--t7);color:var(--grey600);margin-bottom:12px}
+.la-stage{width:393px;border-radius:28px;background:linear-gradient(160deg,#9db8d9,#c9b8de);position:relative;overflow:hidden}
+.la-pill{position:absolute;top:11px;left:50%;transform:translateX(-50%);height:37px;border-radius:19px;background:#000;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 14px}
+.ring{--p:56;width:22px;height:22px;border-radius:50%;background:conic-gradient(var(--blue500) calc(var(--p)*1%),rgba(255,255,255,.18) 0);display:grid;place-items:center}
+.ring::after{content:"";width:14px;height:14px;border-radius:50%;background:#000}
+.ring.big{width:52px;height:52px}.ring.big::after{width:42px;height:42px}
+.ring-wrap{position:relative;display:grid;place-items:center}
+.ring-wrap span{position:absolute;font:700 var(--st12);color:#fff}
+.la-pill .num{font:600 15px/20px var(--font)}
+.la-expanded{position:absolute;top:11px;left:8px;right:8px;border-radius:44px;background:#000;color:#fff;padding:22px 24px 20px}
+.la-expanded .head{display:flex;align-items:center;gap:14px}
+.la-expanded .head .t{flex:1}
+.la-expanded .head .t p:first-child{font:500 var(--t7);color:var(--grey400)}
+.la-expanded .head .t p+p{font:700 var(--t5)}
+.la-bar{height:6px;border-radius:3px;background:rgba(255,255,255,.18);margin:16px 0 14px;overflow:hidden}
+.la-bar i{display:block;height:100%;width:56%;background:var(--blue500)}
+.la-foot{display:flex;align-items:center;justify-content:space-between;font:500 var(--t7);color:var(--grey400)}
+.la-btn{background:var(--blue500);color:#fff;border:0;border-radius:18px;height:36px;padding:0 16px;font:600 var(--t7);font-family:var(--font)}
+.la-lock{position:absolute;left:16px;right:16px;bottom:24px;border-radius:22px;background:rgba(255,255,255,.82);backdrop-filter:blur(20px);padding:16px 18px}
+.la-lock .head{display:flex;align-items:center;gap:12px}
+.la-lock .head .t{flex:1}
+.la-lock .head .t p:first-child{font:500 var(--t7);color:var(--grey600)}
+.la-lock .head .t p+p{font:700 var(--t5);color:var(--grey900)}
+.la-lock .ring::after{background:#f4f2f8}
+.la-lock .ring-wrap span{color:var(--grey900)}
+.la-lock .la-bar{background:var(--greyOpacity200);margin:12px 0 10px}
+.la-lock .la-foot{color:var(--grey600)}
+.lock-time{text-align:center;color:#fff;padding-top:70px}
+.lock-time p:first-child{font:600 var(--t6)}
+.lock-time p+p{font:700 82px/90px var(--font);letter-spacing:-.02em}
+.callout{background:var(--orange50);border-radius:16px;padding:16px 20px;font:500 var(--t6);color:var(--grey800);margin-bottom:24px}
+.callout b{color:var(--grey900)}
+
+/* matrix */
+table.matrix{width:100%;border-collapse:collapse;background:#fff;border-radius:20px;overflow:hidden;font:500 var(--t7)}
+.matrix th,.matrix td{padding:10px 8px;border-bottom:1px solid var(--grey100);text-align:center}
+.matrix th:first-child,.matrix td:first-child{text-align:left;padding-left:20px}
+.matrix thead th{background:var(--grey50);color:var(--grey600);font-weight:600}
+.matrix td.y{color:var(--blue600);font-weight:700}
+.matrix td.n{color:var(--grey300)}
+.notes li{font:400 var(--t6);color:var(--grey700);margin:6px 0 6px 20px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-signal" viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1" fill="currentColor"/><rect x="5" y="5.5" width="3" height="6.5" rx="1" fill="currentColor"/><rect x="10" y="3" width="3" height="9" rx="1" fill="currentColor"/><rect x="15" y="0" width="3" height="12" rx="1" fill="currentColor"/></symbol>
+  <symbol id="i-wifi" viewBox="0 0 18 12"><path d="M9 11.5l2.4-2.6a3.4 3.4 0 00-4.8 0zM4.4 6.6a6.5 6.5 0 019.2 0l1.6-1.7a8.9 8.9 0 00-12.4 0zM1.4 3.4a10.8 10.8 0 0115.2 0L18 1.9A12.8 12.8 0 000 1.9z" fill="currentColor"/></symbol>
+  <symbol id="i-battery" viewBox="0 0 27 13"><rect x=".5" y=".5" width="23" height="12" rx="3.5" fill="none" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="20" height="9" rx="2" fill="currentColor"/><path d="M25 4.5v4a2 2 0 000-4z" fill="currentColor" opacity=".4"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-speaker" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path d="M15.5 9a4 4 0 010 6M18 6.5a7.5 7.5 0 010 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M8.5 8.5l7 7M15.5 8.5l-7 7" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5" fill="currentColor"/><path d="M8 10.5V8a4 4 0 018 0v2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-dot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12 3a9 9 0 019 9h-9z" fill="currentColor"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 10.5L12 4l8 6.5V20h-5.5v-5.5h-5V20H4z" fill="currentColor"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4.5h9.5A3.5 3.5 0 0118 8v11.5H8.5A3.5 3.5 0 015 16z" fill="currentColor"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><rect x="4" y="12" width="4" height="8" rx="1.2" fill="currentColor"/><rect x="10" y="7" width="4" height="13" rx="1.2" fill="currentColor"/><rect x="16" y="4" width="4" height="16" rx="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.6.4 1 1.1 1 1.8V16h5v-.3c0-.7.4-1.4 1-1.8A6 6 0 0012 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+</svg>
+
+<main class="doc">
+  <h1>토익 단어 앱 — 화면 설계안</h1>
+  <p class="lead">아이폰 14 Pro 풀스크린(393×852pt, 위 안전 영역 59pt · 아래 34pt) 기준입니다. 토스 디자인 시스템(TDS Mobile)의 색·타이포 토큰과 컴포넌트 구성(Top, Button, FixedBottomCTA, ListRow, Badge, Toast, BottomSheet)을 그대로 따랐습니다. 화면마다 아래에 적용한 학습 UX 지침 번호를 표시했습니다.</p>
+
+  <h2>학습 흐름</h2>
+  <div class="panel">
+    <div class="flow">
+      <span class="node"><b>01</b>진단 안내</span><span class="arrow">→</span>
+      <span class="node"><b>02</b>진단 문제</span><span class="arrow">→</span>
+      <span class="node"><b>03</b>홈</span><span class="arrow">→</span>
+      <span class="node"><b>04</b>레슨 시작</span><span class="arrow">→</span>
+      <div class="loop">
+        <span class="loop-label">레슨 1회 = 카드 10장, 3~5분 · 단어마다 아래 순서로 한 단계씩 올라감</span>
+        <span class="node"><b>05</b>첫 만남</span><span class="arrow">→</span>
+        <span class="node"><b>06</b>뜻 고르기</span><span class="arrow">→</span>
+        <span class="node"><b>07</b>피드백 (정답은 아일랜드)</span><span class="arrow">→</span>
+        <span class="node"><b>08</b>빈칸 채우기</span><span class="arrow">→</span>
+        <span class="node"><b>09</b>문장 듣고 고르기</span>
+      </div>
+      <span class="arrow">→</span>
+      <span class="node"><b>10</b>레슨 결과</span><span class="arrow">→</span>
+      <span class="node">다음 레슨 또는 홈</span>
+    </div>
+    <p class="flow-note">탭 바: 학습(03) · 단어장(11) · 기록(통계 전용 화면, 이번 설계안에서는 제외). 진단은 처음 한 번만 하고, 이후에는 홈에서 바로 시작합니다.</p>
+  </div>
+
+  <h2>사용한 토큰 <small>TDS foundation 값 그대로 · 폰트는 Toss Product Sans 대신 Pretendard</small></h2>
+  <div class="tokens">
+    <div class="panel">
+      <div class="swatches">
+        <div class="sw"><i style="background:#3182f6"></i>blue500 · 주요 행동</div>
+        <div class="sw"><i style="background:#e8f3ff"></i>blue50 · 선택됨</div>
+        <div class="sw"><i style="background:#03b26c"></i>green500 · 정답</div>
+        <div class="sw"><i style="background:#f04452"></i>red500 · 오답</div>
+        <div class="sw"><i style="background:#fe9800"></i>orange500 · 힌트</div>
+        <div class="sw"><i style="background:#191f28"></i>grey900 · 본문</div>
+        <div class="sw"><i style="background:#6b7684"></i>grey600 · 보조</div>
+        <div class="sw"><i style="background:#f2f4f6"></i>grey100 · 면</div>
+      </div>
+    </div>
+    <div class="panel typescale">
+      <p><code>Typography 1</code><span style="font:700 var(--t1)">comply</span></p>
+      <p><code>Typography 2</code><span style="font:700 var(--t2)">화면 제목</span></p>
+      <p><code>Typography 4</code><span style="font:700 var(--t4)">피드백 제목</span></p>
+      <p><code>Typography 5</code><span style="font:500 var(--t5)">본문 · 선택지 · 버튼</span></p>
+      <p><code>Typography 7</code><span style="font:500 var(--t7);color:var(--grey600)">보조 설명</span></p>
+    </div>
+  </div>
+
+  <h2>화면</h2>
+  <div class="grid">
+
+    <!-- 01 -->
+    <section class="spec">
+      <header><span class="no">01</span><h3>진단 안내</h3></header>
+      <div class="phone">
+        <div class="status"><span class="time">9:41</span><span class="sys"><svg><use href="#i-signal"/></svg><svg><use href="#i-wifi"/></svg><svg class="bat"><use href="#i-battery"/></svg></span></div><div class="navbar"></div>
+        <div class="body">
+          <div class="top">
+            <p class="title">아는 단어부터
+골라낼게요</p>
+            <p class="sub">이미 아는 단어는 건너뛰고, 모르는 단어만 공부해요.</p>
+          </div>
+          <div class="kv">
+            <div><span>확인할 단어</span><span>60개</span></div>
+            <div><span>예상 시간</span><span>약 3분</span></div>
+            <div><span>중간에 멈추면</span><span>이어서 할 수 있어요</span></div>
+          </div>
+        </div>
+        <div class="cta"><button class="btn primary">시작하기</button></div>
+      </div>
+      <ul class="rules">
+        <li><b>지침 3</b>"이번에 할 것" 한 줄(제목)과 예상 시간(약 3분)을 시작 화면에 보여줌</li>
+        <li><b>지침 1</b>Primary 버튼은 '시작하기' 하나. 장식 일러스트 없음</li>
+      </ul>
+    </section>
+
+    <!-- 02 -->
+    <section class="spec">
+      <header><span class="no">02</span><h3>진단 문제</h3></header>
+      <div class="phone">
+        <div class="status"><span class="time">9:41</span><span class="sys"><svg><use href="#i-signal"/></svg><svg><use href="#i-wifi"/></svg><svg class="bat"><use href="#i-battery"/></svg></span></div>
+        <div class="navbar">
+          <button class="icon-btn" aria-label="그만하기"><svg><use href="#i-close"/></svg></button>
+          <div class="progress"><div class="bar"><i style="width:20%"></i></div><span>12/60</span></div>
+        </div>
+        <div class="body" style="justify-content:center;text-align:center;padding-bottom:80px">
+          <p class="prompt">이 단어의 뜻을 아나요?</p>
+          <p class="word">accommodate</p>
+          <p class="pos">동사</p>
+        </div>
+        <div class="cta double">
+          <button class="btn weak">몰라요</button>
+          <button class="btn primary">알아요</button>
+        </div>
+      </div>
+      <ul class="rules">
+        <li><b>지침 6</b>상단 진행률 바 + 12/60 숫자. 닫기는 왼쪽 위 같은 자리</li>
+        <li><b>지침 1</b>보이는 것은 단어 하나와 답 두 개뿐. '알아요'만 Primary 색</li>
+        <li><b>지침 5</b>'알아요'를 누르면 뜻 4지선다로 한 번 확인해서, 실제로 아는지 검증함 (아는 척 방지)</li>
+      </ul>
+    </section>
+
+    <!-- 03 -->
+    <section class="spec">
+      <header><span class="no">03</span><h3>홈</h3></header>
+      <div class="phone">
+        <div class="status"><span class="time">9:41</span><span class="sys"><svg><use href="#i-signal"/></svg><svg><use href="#i-wifi"/></svg><svg class="bat"><use href="#i-battery"/></svg></span></div>
+        <div class="body">
+          <div class="top" style="padding-top:20px">
+            <p class="sub" style="margin:0 0 4px;font-size:15px">6일째 공부하고 있어요</p>
+            <p class="title t3">오늘 공부할 단어 32개</p>
+          </div>
+          <div class="card">
+            <div class="kv">
+              <div style="padding-top:0"><span>복습</span><span>12개</span></div>
+              <div><span>새 단어</span><span>20개</span></div>
+              <div style="padding-bottom:18px"><span>예상 시간</span><span>약 14분 · 레슨 4개</span></div>
+            </div>
+            <button class="btn primary">오늘 학습 시작</button>
+          </div>
+          <div class="stat">
+            <div><p>기억하고 있는 단어</p><p>412개</p></div>
+            <div><p>지금 단계</p><p>S 최빈출</p></div>
+          </div>
+          <button class="text-btn" style="margin-top:8px">학습 기록 더 보기 ›</button>
+        </div>
+        <nav class="tabbar">
+          <a class="on"><svg><use href="#i-home"/></svg>학습</a>
+          <a><svg><use href="#i-book"/></svg>단어장</a>
+          <a><svg><use href="#i-chart"/></svg>기록</a>
+        </nav>
+      </div>
+      <ul class="rules">
+        <li><b>지침 1</b>오늘 할 일 하나(32개)와 Primary 버튼 하나</li>
+        <li><b>지침 2</b>통계는 숫자 두 개만 보여주고 나머지는 '학습 기록 더 보기'로 미룸</li>
+        <li><b>지침 3</b>하루 분량을 레슨 4개(각 3~5분)로 쪼개서 보여줌</li>
+        <li><b>지침 7</b>하단 탭 바는 플랫폼 관례. 모든 탭 화면에서 같은 위치</li>
+      </ul>
+    </section>
+
+    <!-- 04 -->
+    <section class="spec">
+      <header><span class="no">04</span><h3>레슨 시작</h3></header>
+      <div class="phone">
+        <div class="status"><span class="time">9:41</span><span class="sys"><svg><use href="#i-signal"/></svg><svg><use href="#i-wifi"/></svg><svg class="bat"><use href="#i-battery"/></svg></span></div>
+        <div class="navbar"><button class="icon-btn" aria-label="뒤로"><svg><use href="#i-back"/></svg></button></div>
+        <div class="body">
+          <div class="top">
+            <span class="badge blue">레슨 1 / 4</span>
+            <p class="title">계약·일정 단어
+10개를 익혀요</p>
+            <p class="sub">쉬운 복습 단어부터 시작해요.</p>
+          </div>
+          <div class="kv">
+            <div><span>복습</span><span>4개</span></div>
+            <div><span>새 단어</span><span>6개</span></div>
+            <div><span>예상 시간</span><span>약 4분</span></div>
+          </div>
+        </div>
+        <div class="cta"><button class="btn primary">시작하기</button></div>
+      </div>
+      <ul class="rules">
+        <li><b>지침 3</b>"이번에 배울 것" 한 줄 + 예상 시간. 복습(쉬움) → 새 단어(어려움) 순서로 배치</li>
+        <li><b>지침 6</b>뱃지로 오늘 레슨 중 몇 번째인지 표시</li>
+        <li><b>지침 7</b>01 진단 안내와 같은 구성(Top + 표 + 하단 고정 CTA)을 재사용</li>
+      </ul>
+    </section>
+
+    <!-- 05 -->
+    <section class="spec">
+      <header><span class="no">05</span><h3>첫 만남 (새 단어)</h3></header>
+      <div class="phone">
+        <div class="status"><span class="time">9:41</span><span class="sys"><svg><use href="#i-signal"/></svg><svg><use href="#i-wifi"/></svg><svg class="bat"><use href="#i-battery"/></svg></span></div>
+        <div class="navbar">
+          <button class="icon-btn" aria-label="그만하기"><svg><use href="#i-close"/></svg></button>
+          <div class="progress"><div class="bar"><i style="width:50%"></i></div><span>5/10</span></div>
+        </div>
+        <div class="body">
+          <span class="badge green" style="align-self:flex-start;margin-top:16px">새 단어</span>
+          <div style="display:flex;align-items:center;gap:6px">
+            <p class="word">comply</p>
+            <button class="icon-btn" aria-label="발음 듣기" style="color:var(--blue500)"><svg><use href="#i-speaker"/></svg></button>
+          </div>
+          <p style="font:700 var(--t3);margin-top:12px">준수하다</p>
+          <p class="pos" style="margin-top:2px">동사 · 주로 with와 함께</p>
+          <div class="divider"></div>
+          <p class="ex">All employees must <b>comply</b> with the safety regulations.</p>
+          <p class="pos" style="margin-top:12px">자주 쓰는 표현 · comply with ~을 준수하다</p>
+          <button class="text-btn" style="margin-top:8px;align-self:flex-start">파생어 보기 ›</button>
+        </div>
+        <div class="cta"><button class="btn primary">문제로 확인하기</button></div>
+      </div>
+      <ul class="rules">
+        <li><b>지침 4</b>강조는 예문 속 목표 단어 한 곳(파랑 굵게)만. 뜻은 크기로만 구분</li>
+        <li><b>지침 4</b>발음은 누를 때만 재생. 글과 소리를 동시에 자동으로 내보내지 않음</li>
+        <li><b>지침 2</b>파생어(compliance, compliant)는 '파생어 보기'로 숨김</li>
+        <li><b>지침 1</b>보여주는 화면은 이것 하나. 바로 문제로 넘어가 기억을 꺼내게 함</li>
+      </ul>
+    </section>
+
+    <!-- 06 -->
+    <section class="spec">
+      <header><span class="no">06</span><h3>뜻 고르기 (영 → 한)</h3></header>
+      <div class="phone">
+        <div class="status"><span class="time">9:41</span><span class="sys"><svg><use href="#i-signal"/></svg><svg><use href="#i-wifi"/></svg><svg class="bat"><use href="#i-battery"/></svg></span></div>
+        <div class="navbar">
+          <button class="icon-btn" aria-label="그만하기"><svg><use href="#i-close"/></svg></button>
+          <div class="progress"><div class="bar"><i style="width:60%"></i></div><span>6/10</span></div>
+        </div>
+        <div class="body">
+          <p class="prompt" style="margin-top:24px">뜻을 골라 주세요</p>
+          <p class="word">comply</p>
+          <div class="options">
+            <div class="opt">준수하다</div>
+            <div class="opt">완료하다</div>
+            <div class="opt">불평하다</div>
+            <div class="opt">칭찬하다</div>
+          </div>
+          <button class="text-btn" style="margin-top:12px;align-self:center"><svg width="18" height="18"><use href="#i-bulb"/></svg>힌트 보기</button>
+        </div>
+      </div>
+      <ul class="rules">
+        <li><b>지침 1</b>문제 · 선택지 4개 · 진행률만 있음. 확인 버튼 없이 누르는 순간 채점</li>
+        <li><b>지침 5</b>누른 즉시 07 피드백이 뜸. 누를 때까지 걸린 시간이 그대로 반응 시간</li>
+        <li><b>지침 2</b>힌트는 처음엔 숨김. 누르면 예문 → 첫 글자 순서로 단계별로 열림 (힌트를 쓰면 채점은 Hard)</li>
+        <li><b>지침 7</b>오답 선택지는 철자가 비슷한 단어(complete, complain, compliment)라서 찍기 어려움</li>
+      </ul>
+    </section>
+
+    <!-- 07 -->
+    <section class="spec">
+      <header><span class="no">07</span><h3>오답 피드백</h3></header>
+      <div class="phone">
+        <div class="status"><span class="time">9:41</span><span class="sys"><svg><use href="#i-signal"/></svg><svg><use href="#i-wifi"/></svg><svg class="bat"><use href="#i-battery"/></svg></span></div>
+        <div class="navbar">
+          <button class="icon-btn" aria-label="그만하기"><svg><use href="#i-close"/></svg></button>
+          <div class="progress"><div class="bar"><i style="width:60%"></i></div><span>6/10</span></div>
+        </div>
+        <div class="body">
+          <p class="prompt" style="margin-top:24px">뜻을 골라 주세요</p>
+          <p class="word">comply</p>
+          <div class="options">
+            <div class="opt right"><svg><use href="#i-check"/></svg>준수하다<span class="tag">정답</span></div>
+            <div class="opt wrong"><svg><use href="#i-x"/></svg>완료하다<span class="tag">내 답</span></div>
+            <div class="opt dim">불평하다</div>
+            <div class="opt dim">칭찬하다</div>
+          </div>
+        </div>
+        <div class="sheet" style="box-shadow:0 -8px 24px rgba(0,12,30,.08)">
+          <p class="fb-head" style="color:var(--red500)"><svg><use href="#i-x"/></svg><span style="color:var(--grey900)">정답은 '준수하다'예요</span></p>
+          <p class="fb-body">고른 '완료하다'는 <b>complete</b>예요. 철자가 비슷해서 헷갈리기 쉬워요. comply는 <b>with</b>와 함께 '규칙을 지키다'로 써요.</p>
+          <p class="fb-note">이 단어는 레슨이 끝나기 전에 한 번 더 나와요.</p>
+          <button class="btn primary">다음</button>
+        </div>
+      </div>
+      <ul class="rules">
+        <li><b>지침 5</b>제출 즉시(0.5초 안에) 결과 표시. 정답/오답은 색 + 아이콘(✓ ✕) + 글자('정답', '내 답')로 구분</li>
+        <li><b>지침 5</b>왜 틀렸는지 두 문장 + 정답 근거. "틀렸습니다" 대신 다음 행동을 알려주는 말투</li>
+        <li><b>지침 1</b>시트는 틀렸을 때만 올라옴. 맞혔을 때는 07-2처럼 위쪽 아일랜드로 짧게 알려줌</li>
+      </ul>
+    </section>
+
+    <!-- 07-2 -->
+    <section class="spec">
+      <header><span class="no">07-2</span><h3>정답 피드백 (아일랜드 확장)</h3></header>
+      <div class="phone island-open">
+        <div class="island-live" role="status" aria-live="polite">
+          <svg style="color:var(--green500)"><use href="#i-check"/></svg>
+          <div class="txt"><p>정답이에요</p><p>comply · 준수하다</p></div>
+          <span class="streak">3연속</span>
+        </div>
+        <div class="status"><span class="time">9:41</span><span class="sys"><svg><use href="#i-signal"/></svg><svg><use href="#i-wifi"/></svg><svg class="bat"><use href="#i-battery"/></svg></span></div>
+        <div class="navbar">
+          <button class="icon-btn" aria-label="그만하기"><svg><use href="#i-close"/></svg></button>
+          <div class="progress"><div class="bar"><i style="width:60%"></i></div><span>6/10</span></div>
+        </div>
+        <div class="body">
+          <p class="prompt" style="margin-top:24px">뜻을 골라 주세요</p>
+          <p class="word">comply</p>
+          <div class="options">
+            <div class="opt right"><svg><use href="#i-check"/></svg>준수하다<span class="tag">정답</span></div>
+            <div class="opt dim">완료하다</div>
+            <div class="opt dim">불평하다</div>
+            <div class="opt dim">칭찬하다</div>
+          </div>
+        </div>
+      </div>
+      <ul class="rules">
+        <li><b>지침 5</b>맞히면 다이나믹 아일랜드 자리에서 검은 알약이 커지며 ✓ 정답 + 뜻을 0.9초 보여주고 다음 문제로 자동으로 넘어감. 탭이 필요 없음</li>
+        <li><b>지침 1</b>맞힌 문제는 설명이 필요 없으니 화면을 가리지 않고 위쪽 가장자리만 씀. 틀린 문제만 07처럼 아래 시트로 설명함</li>
+        <li><b>지침 5</b>색 + 아이콘 + 글자. 화면 낭독기용 aria-live, '동작 줄이기' 설정이면 커지는 애니메이션 없이 나타나기만 함</li>
+        <li><b>구현</b>앱 안에서 그리는 화면 효과라서 웹앱으로도 가능함 (실제 아일랜드를 조작하는 게 아니라 같은 모양·위치에 겹쳐 그림)</li>
+      </ul>
+    </section>
+
+    <!-- 08 -->
+    <section class="spec">
+      <header><span class="no">08</span><h3>빈칸 채우기 (Part 5형)</h3></header>
+      <div class="phone">
+        <div class="status"><span class="time">9:41</span><span class="sys"><svg><use href="#i-signal"/></svg><svg><use href="#i-wifi"/></svg><svg class="bat"><use href="#i-battery"/></svg></span></div>
+        <div class="navbar">
+          <button class="icon-btn" aria-label="그만하기"><svg><use href="#i-close"/></svg></button>
+          <div class="progress"><div class="bar"><i style="width:80%"></i></div><span>8/10</span></div>
+        </div>
+        <div class="body">
+          <p class="prompt" style="margin-top:24px">빈칸에 알맞은 단어를 골라 주세요</p>
+          <p class="sentence">The factory was found to be in full <u></u> with the rules.</p>
+          <div class="hint"><em>힌트 1</em>빈칸 앞에 full이 있어요. 명사가 들어갈 자리예요.</div>
+          <div class="options compact" style="margin-top:14px">
+            <div class="opt">comply</div>
+            <div class="opt">compliance</div>
+            <div class="opt">compliant</div>
+            <div class="opt">complying</div>
+          </div>
+        </div>
+      </div>
+      <ul class="rules">
+        <li><b>지침 2</b>힌트를 연 상태. 힌트 1(문법 단서) → 힌트 2(뜻) → 해설 순서로 열림</li>
+        <li><b>지침 1</b>선택지 4개는 같은 단어의 파생어. 품사 감각을 훈련함</li>
+        <li><b>지침 5</b>누르는 순간 채점하고, 07과 같은 시트로 "full 뒤는 명사 자리" 같은 근거를 보여줌</li>
+      </ul>
+    </section>
+
+    <!-- 09 -->
+    <section class="spec">
+      <header><span class="no">09</span><h3>문장 듣고 단어 고르기 (LC형)</h3></header>
+      <div class="phone">
+        <div class="status"><span class="time">9:41</span><span class="sys"><svg><use href="#i-signal"/></svg><svg><use href="#i-wifi"/></svg><svg class="bat"><use href="#i-battery"/></svg></span></div>
+        <div class="navbar">
+          <button class="icon-btn" aria-label="그만하기"><svg><use href="#i-close"/></svg></button>
+          <div class="progress"><div class="bar"><i style="width:90%"></i></div><span>9/10</span></div>
+        </div>
+        <div class="body">
+          <p class="prompt center" style="margin-top:24px">문장을 듣고, 들린 단어를 골라 주세요</p>
+          <button class="big-speaker" aria-label="문장 다시 듣기" style="width:96px;height:96px;margin:20px auto 4px"><svg><use href="#i-speaker"/></svg></button>
+          <button class="text-btn" style="align-self:center">천천히 듣기</button>
+          <div class="options" style="margin-top:16px">
+            <div class="opt">complain</div>
+            <div class="opt">comply</div>
+            <div class="opt">compile</div>
+            <div class="opt">complete</div>
+          </div>
+        </div>
+      </div>
+      <ul class="rules">
+        <li><b>지침 4</b>문장은 소리로만 들려주고 글자는 숨김. 선택지에는 단어만 보여서 글과 소리가 겹치지 않음</li>
+        <li><b>지침 5</b>누르는 순간 채점. 피드백 시트에서 문장 원문(목표 단어 강조)과 뜻을 보여주고, 다시 듣기 버튼을 둠</li>
+        <li><b>지침 2</b>'천천히 듣기'(0.8배속)는 작은 텍스트 버튼으로만 둠. 쓰면 채점은 Hard</li>
+        <li><b>왜 이 문제인가</b>단어 하나가 아니라 문장 속에서 알아듣는 연습. 선택지는 발음이 비슷한 단어라서 LC Part 2의 유사 발음 함정을 그대로 훈련함</li>
+      </ul>
+    </section>
+
+    <!-- 10 -->
+    <section class="spec">
+      <header><span class="no">10</span><h3>레슨 결과</h3></header>
+      <div class="phone">
+        <div class="status"><span class="time">9:41</span><span class="sys"><svg><use href="#i-signal"/></svg><svg><use href="#i-wifi"/></svg><svg class="bat"><use href="#i-battery"/></svg></span></div><div class="navbar"></div>
+        <div class="body">
+          <div class="top">
+            <span class="badge blue">레슨 1 / 4 완료</span>
+            <p class="score">8<small> / 10</small></p>
+            <p class="sub">10개 중 8개를 한 번에 맞혔어요.</p>
+          </div>
+          <p style="font:600 var(--t6);color:var(--grey600)">다시 볼 단어 2개</p>
+          <div class="row"><div class="main"><p>comply</p><p>준수하다 · 내일 다시 나와요</p></div></div>
+          <div class="row" style="border-top:1px solid var(--grey100)"><div class="main"><p>adjacent</p><p>인접한 · 내일 다시 나와요</p></div></div>
+        </div>
+        <div class="cta">
+          <button class="btn primary">다음 레슨 · 약 4분</button>
+          <button class="text-btn" style="width:100%;justify-content:center;margin-top:4px">오늘은 여기까지 할게요</button>
+        </div>
+      </div>
+      <ul class="rules">
+        <li><b>지침 6</b>결과 요약(맞힌 개수, 틀린 단어, 다음 레슨)을 한 화면에 모음</li>
+        <li><b>지침 1</b>Primary는 '다음 레슨' 하나. 그만하기는 텍스트 버튼으로 낮춤</li>
+        <li><b>지침 5</b>틀린 단어마다 언제 다시 나오는지 알려줌</li>
+      </ul>
+    </section>
+
+    <!-- 11 -->
+    <section class="spec">
+      <header><span class="no">11</span><h3>단어장 (단계 목록)</h3></header>
+      <div class="phone">
+        <div class="status"><span class="time">9:41</span><span class="sys"><svg><use href="#i-signal"/></svg><svg><use href="#i-wifi"/></svg><svg class="bat"><use href="#i-battery"/></svg></span></div>
+        <div class="body">
+          <div class="top" style="padding-top:20px"><p class="title t3">단어장</p></div>
+          <div class="row">
+            <div class="main"><p>S 최빈출</p><p>627개 · 600~700점</p></div>
+            <span class="state ok"><svg><use href="#i-check"/></svg>완료</span>
+          </div>
+          <div class="row" style="border-top:1px solid var(--grey100)">
+            <div class="main"><p>A 고빈출</p><p>856개 · 750~850점</p><div class="mini-bar"><i style="width:41%"></i></div></div>
+            <span class="state doing"><svg><use href="#i-dot"/></svg>41%</span>
+          </div>
+          <div class="row" style="border-top:1px solid var(--grey100)">
+            <div class="main"><p>P1 사진 묘사</p><p>39개 · LC Part 1</p><div class="mini-bar"><i style="width:15%"></i></div></div>
+            <span class="state doing"><svg><use href="#i-dot"/></svg>15%</span>
+          </div>
+          <div class="row" style="border-top:1px solid var(--grey100)">
+            <div class="main"><p style="color:var(--grey500)">B 중빈출</p><p>A를 절반 익히면 열려요</p></div>
+            <span class="state locked"><svg><use href="#i-lock"/></svg>잠김</span>
+          </div>
+          <div class="row" style="border-top:1px solid var(--grey100)">
+            <div class="main"><p style="color:var(--grey500)">C 고난도</p><p>B를 절반 익히면 열려요</p></div>
+            <span class="state locked"><svg><use href="#i-lock"/></svg>잠김</span>
+          </div>
+        </div>
+        <div class="toast" role="status"><svg style="color:var(--grey400)"><use href="#i-lock"/></svg>B단계는 A단계를 절반 익히면 열려요</div>
+        <nav class="tabbar">
+          <a><svg><use href="#i-home"/></svg>학습</a>
+          <a class="on"><svg><use href="#i-book"/></svg>단어장</a>
+          <a><svg><use href="#i-chart"/></svg>기록</a>
+        </nav>
+      </div>
+      <ul class="rules">
+        <li><b>지침 6</b>완료 / 진행 중 / 잠김을 색 + 아이콘 + 글자로 구분</li>
+        <li><b>지침 6</b>잠긴 단계를 누르면 열리는 조건을 토스트로 알려줌(그림은 누른 직후 상태)</li>
+        <li><b>지침 3</b>단계 → 레슨 → 카드 구조. 쉬운 단계(S)부터 열림</li>
+      </ul>
+    </section>
+  </div>
+
+  <h2>다이나믹 아일랜드 · Live Activity <small>앱을 나간 뒤에도 오늘 학습이 보이게</small></h2>
+  <div class="callout"><b>구현 조건:</b> 실제 다이나믹 아일랜드와 잠금 화면에 표시하는 Live Activity는 <b>네이티브 iOS 앱</b>(SwiftUI + ActivityKit)에서만 됩니다. 웹앱(PWA)으로는 불가능합니다. 앱 안에서 쓰는 07-2 정답 피드백은 화면 효과라서 웹앱에서도 됩니다. 이 섹션을 쓰려면 앱 형태를 iOS 네이티브로 정해야 합니다.</div>
+  <div class="la-grid">
+    <section class="la-card">
+      <h4>① 축소형 (Compact)</h4>
+      <p class="cap">레슨 도중 홈으로 나가면 표시됩니다. 왼쪽은 오늘 진도 링, 오른쪽은 푼 개수입니다.</p>
+      <div class="la-stage" style="height:120px">
+        <div class="la-pill" style="width:250px"><div class="ring-wrap"><div class="ring" style="--p:56"></div></div><span class="num">18/32</span></div>
+      </div>
+    </section>
+    <section class="la-card">
+      <h4>② 최소형 (Minimal)</h4>
+      <p class="cap">다른 앱의 Live Activity(타이머, 음악 등)와 겹치면 아일랜드 옆에 작은 원으로 줄어듭니다.</p>
+      <div class="la-stage" style="height:120px">
+        <div class="la-pill" style="width:126px;left:calc(50% - 26px)"></div>
+        <div class="la-pill" style="width:37px;padding:0;justify-content:center;left:calc(50% + 66px)"><div class="ring-wrap"><div class="ring" style="--p:56"></div></div></div>
+      </div>
+    </section>
+    <section class="la-card">
+      <h4>③ 확장형 (Expanded)</h4>
+      <p class="cap">아일랜드를 길게 누르면 펼쳐집니다. '이어서 하기'를 누르면 하던 레슨의 다음 문제로 바로 돌아갑니다.</p>
+      <div class="la-stage" style="height:220px">
+        <div class="la-expanded">
+          <div class="head"><div class="ring-wrap"><div class="ring big" style="--p:56"></div><span>56%</span></div><div class="t"><p>오늘 학습 · 레슨 3 / 4</p><p>14개 남았어요</p></div></div>
+          <div class="la-bar"><i></i></div>
+          <div class="la-foot"><span>약 6분 · 3연속 정답 중</span><button class="la-btn">이어서 하기</button></div>
+        </div>
+      </div>
+    </section>
+    <section class="la-card">
+      <h4>④ 잠금 화면</h4>
+      <p class="cap">같은 정보를 잠금 화면 아래에 보여줍니다. 오늘 목표를 다 채우면 "오늘 32개 완료"로 바뀐 뒤 사라집니다.</p>
+      <div class="la-stage" style="height:420px;background:linear-gradient(170deg,#4a5d84,#8a76a8)">
+        <div class="la-pill" style="width:126px"></div>
+        <div class="lock-time"><p>11월 28일 금요일</p><p>9:41</p></div>
+        <div class="la-lock">
+          <div class="head"><div class="ring-wrap"><div class="ring big" style="--p:56"></div><span>56%</span></div><div class="t"><p>토익 단어 · 오늘 학습</p><p>18 / 32개 · 14개 남았어요</p></div></div>
+          <div class="la-bar"><i></i></div>
+          <div class="la-foot"><span>레슨 3 / 4 · 약 6분</span><span>3연속 정답 중</span></div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <div class="panel" style="margin-top:24px">
+    <ul class="notes">
+      <li><b>언제 켜지나:</b> 그날 첫 레슨을 시작할 때 켜지고, 오늘 목표를 다 채우거나 자정이 되면 꺼집니다(Live Activity는 최대 8시간까지 켜져 있을 수 있음).</li>
+      <li><b>무엇을 보여주나:</b> 오늘 진도 하나만 보여줍니다. 단어나 문제를 아일랜드에 띄우지 않습니다. 작은 영역이라 읽기 어렵고, 지침 1(한 화면에 한 가지)에도 맞지 않습니다.</li>
+      <li><b>앱을 보고 있을 때는:</b> iOS는 앱이 열려 있으면 그 앱의 Live Activity를 아일랜드에 띄우지 않습니다. 앱 안에서는 07-2 정답 피드백만 아일랜드 모양을 씁니다.</li>
+      <li><b>복습 알림은 여기서 하지 않음:</b> "복습할 단어가 쌓였어요" 같은 알림은 진행 중인 활동이 아니라서 Live Activity가 아닌 일반 푸시 알림으로 보냅니다.</li>
+    </ul>
+  </div>
+
+  <h2>지침 × 화면 요약</h2>
+  <table class="matrix">
+    <thead><tr><th>지침</th><th>01</th><th>02</th><th>03</th><th>04</th><th>05</th><th>06</th><th>07</th><th>07-2</th><th>08</th><th>09</th><th>10</th><th>11</th></tr></thead>
+    <tbody>
+      <tr><td>1. 한 화면에 한 가지</td><td class="y">●</td><td class="y">●</td><td class="y">●</td><td class="n">–</td><td class="y">●</td><td class="y">●</td><td class="n">–</td><td class="y">●</td><td class="y">●</td><td class="y">●</td><td class="y">●</td><td class="n">–</td></tr>
+      <tr><td>2. 점진적 공개</td><td class="n">–</td><td class="n">–</td><td class="y">●</td><td class="n">–</td><td class="y">●</td><td class="y">●</td><td class="n">–</td><td class="n">–</td><td class="y">●</td><td class="y">●</td><td class="n">–</td><td class="n">–</td></tr>
+      <tr><td>3. 작게 쪼갠 학습 단위</td><td class="y">●</td><td class="n">–</td><td class="y">●</td><td class="y">●</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="y">●</td></tr>
+      <tr><td>4. 글과 그림은 함께, 가까이</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="y">●</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="y">●</td><td class="n">–</td><td class="n">–</td></tr>
+      <tr><td>5. 즉각적이고 구체적인 피드백</td><td class="n">–</td><td class="y">●</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="y">●</td><td class="y">●</td><td class="y">●</td><td class="y">●</td><td class="y">●</td><td class="y">●</td><td class="n">–</td></tr>
+      <tr><td>6. 진도가 항상 보이게</td><td class="n">–</td><td class="y">●</td><td class="n">–</td><td class="y">●</td><td class="y">●</td><td class="y">●</td><td class="y">●</td><td class="y">●</td><td class="y">●</td><td class="y">●</td><td class="y">●</td><td class="y">●</td></tr>
+      <tr><td>7. 일관성</td><td class="n">–</td><td class="n">–</td><td class="y">●</td><td class="y">●</td><td class="n">–</td><td class="y">●</td><td class="y">●</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td></tr>
+    </tbody>
+  </table>
+
+  <h2>설계 결정</h2>
+  <div class="panel">
+    <ul class="notes">
+      <li><b>공통 틀은 세 가지:</b> 안내형(Top + 표 + 하단 CTA: 01·04·10), 문제형(닫기 + 진행률 + 문제 + 하단 CTA: 02·05~09), 탭형(Top + 리스트 + 탭 바: 03·11). 새 화면도 이 셋 중 하나로 만듭니다(지침 7).</li>
+      <li><b>누르는 순간 채점:</b> 문제 화면(06·08·09)에는 확인 버튼이 없습니다. 선택지를 누르면 바로 채점하고 피드백 시트가 올라옵니다. 지침 1의 '제출 버튼'은 선택지 자체가 대신합니다. 탭이 한 번 줄고, 누를 때까지 걸린 시간을 반응 시간으로 그대로 씁니다.</li>
+      <li><b>정답·오답 피드백을 나눔:</b> 맞히면 위쪽 아일랜드에 0.9초 띄우고 자동으로 넘어갑니다(07-2). 틀리면 아래 시트로 이유를 설명하고 '다음'을 누르게 합니다(07). 맞힌 문제에서 탭을 아끼고, 틀린 문제에서는 충분히 멈춰 읽게 합니다.</li>
+      <li><b>자기 채점 없음:</b> '알았어요/몰랐어요'처럼 스스로 판정하는 버튼은 진단(02) 말고는 쓰지 않습니다. 모든 문제가 자동 채점이라 기록이 정확합니다.</li>
+      <li><b>한→영 작문은 없음:</b> 토익은 영어를 보고 뜻을 알아보는 시험이라, 문제는 영→한 인식(06), 문맥 빈칸(08), 문장 속 소리 인식(09)만 씁니다.</li>
+      <li><b>색 사용:</b> 파랑은 주요 행동과 선택됨, 초록은 정답, 빨강은 오답, 주황은 힌트에만 씁니다. 같은 색을 다른 뜻으로 쓰지 않습니다.</li>
+      <li><b>문구:</b> 전부 해요체이고, 버튼은 동작으로 끝납니다(시작하기, 확인, 다음, 정답 보기).</li>
+    </ul>
+  </div>
+</main>
+</body>
+</html>

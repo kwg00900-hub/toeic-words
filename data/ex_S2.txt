@@ -1,0 +1,221 @@
+word|example|collocation|derivatives|meaning_fix
+accessible|The building is [accessible] to wheelchair users.|easily accessible; accessible by public transportation|access(n); accessibility(n)|
+amenity|The hotel offers [amenities] such as a spa and a gym.|hotel amenities; modern amenities|-|
+assess|The inspector will [assess] the damage.|assess the situation; assess performance|assessment(n)|
+asset|Our employees are our greatest [asset].|valuable asset; assets and liabilities|-|
+beverage|Food and [beverages] are not allowed in the lab.|food and beverages; complimentary beverage|-|
+campaign|The new advertising [campaign] was a big success.|advertising campaign; marketing campaign|-|
+certificate|Participants will receive a [certificate] of completion.|gift certificate; certificate of completion|certify(v); certification(n); certified(adj)|
+certification|Nurses must renew their [certification] every two years.|professional certification|certify(v); certificate(n)|
+collaborate|The two firms [collaborated] on the project.|collaborate with; collaborate on|collaboration(n); collaborative(adj)|
+collaboration|The film was made in [collaboration] with a local studio.|in collaboration with|collaborate(v); collaborative(adj)|
+commute|Most employees [commute] to work by subway.|daily commute; commute to work|commuter(n)|
+compensation|We offer a competitive [compensation] package.|compensation package; compensation for|compensate(v)|
+component|The factory produces electronic [components].|key component; electronic components|-|
+concern|Customers raised [concerns] about the price increase.|raise concerns; concern about|concerned(adj); concerning(prep)|
+consist|The committee [consists] of five members.|consist of|-|
+consistent|The company has shown [consistent] growth.|consistent with; consistent quality|consistently(adv); consistency(n)|
+convention|The sales [convention] will be held in Las Vegas.|convention center; annual convention|conventional(adj)|
+correspondence|Please keep copies of all [correspondence].|business correspondence|correspond(v); correspondent(n)|
+currently|The position is [currently] vacant.|-|current(adj)|
+delegate|More than 300 [delegates] attended the summit.|delegate tasks; delegate authority|delegation(n)|
+donate|The firm [donated] $10,000 to the hospital.|donate to; donate money|donation(n); donor(n)|
+donation|All [donations] are tax-deductible.|make a donation; generous donation|donate(v); donor(n)|
+draft|Please review the first [draft] of the report.|first draft; draft a proposal|-|
+durable|These boots are made of [durable] material.|durable material; durable goods|durability(n)|
+earn|She [earned] a degree in economics.|earn a degree; earn money; earn a reputation|earnings(n)|
+enhance|The new lighting [enhances] the store's appearance.|enhance quality; enhance performance|enhancement(n)|
+entrance|Please use the side [entrance].|main entrance; entrance fee|enter(v); entry(n)|
+essential|Teamwork is [essential] to our success.|essential to; essential for|essentially(adv)|
+executive|She is a senior [executive] at the bank.|chief executive officer; senior executive|execute(v)|
+extensive|He has [extensive] experience in sales.|extensive experience; extensive research|extend(v); extensively(adv)|
+fare|Bus [fares] will increase next month.|bus fare; air fare|-|
+finalize|We hope to [finalize] the contract this week.|finalize a deal; finalize plans|final(adj); finally(adv)|
+frequent|[Frequent] flyers can earn free tickets.|frequent flyer; frequent visitor|frequently(adv); frequency(n)|
+frequently|The manager [frequently] travels abroad.|frequently asked questions|frequent(adj); frequency(n)|
+generous|Thank you for your [generous] donation.|generous offer; generous donation|generously(adv); generosity(n)|
+grant|The university received a research [grant].|research grant; grant permission|-|
+hesitate|Please do not [hesitate] to contact me.|don't hesitate to|hesitation(n); hesitant(adj)|
+highly|Ms. Lim is [highly] recommended by her former boss.|highly recommended; highly qualified|high(adj)|
+inconvenience|We apologize for the [inconvenience].|apologize for the inconvenience|inconvenient(adj)|
+ingredient|We use only fresh [ingredients].|fresh ingredients; key ingredient|-|
+intend|We [intend] to open two new stores.|intend to do; be intended for|intention(n); intended(adj)|
+lecture|Professor Wu will give a [lecture] on economics.|give a lecture; lecture hall|lecturer(n)|
+likely|Prices are [likely] to rise next year.|be likely to; most likely|likelihood(n); unlikely(adj)|
+limited|Seating is [limited], so register early.|limited time; limited edition|limit(v); limitation(n)|
+luggage|Please do not leave your [luggage] unattended.|carry-on luggage; luggage tag|-|
+mandatory|Attendance at the orientation is [mandatory].|mandatory training; mandatory for|mandate(n)|
+minimum|A [minimum] of three years' experience is required.|minimum wage; minimum order|minimal(adj); minimize(v)|
+modify|We [modified] the design based on feedback.|modify a plan; slightly modified|modification(n)|
+nominate|She was [nominated] for the award.|nominate A for B|nomination(n); nominee(n)|
+outline|The CEO [outlined] the plan for next year.|outline a plan; brief outline|-|
+overtime|Staff worked [overtime] to finish the order.|work overtime; overtime pay|-|
+parcel|The [parcel] was delivered to the wrong address.|deliver a parcel|-|
+patron|Library [patrons] can borrow up to five books.|library patrons; restaurant patrons|patronage(n); patronize(v)|
+period|The trial [period] lasts 30 days.|trial period; for a period of|periodic(adj); periodically(adv)|
+permanent|She was offered a [permanent] position.|permanent position; permanent resident|permanently(adv)|
+preference|Please indicate your seating [preference].|preference for; dietary preferences|prefer(v); preferable(adj)|
+premises|Smoking is not allowed on the [premises].|on the premises; off the premises|-|
+preserve|The city works to [preserve] its historic buildings.|preserve the environment|preservation(n)|
+prior|[Prior] to the meeting, please read the report.|prior to; prior experience|priority(n)|
+priority|Customer safety is our top [priority].|top priority; give priority to|prioritize(v)|
+promptly|The meeting will start [promptly] at 9 A.M.|respond promptly; promptly at|prompt(adj)|
+property|The company owns several [properties] downtown.|rental property; property manager|-|
+prospective|We are meeting with [prospective] clients today.|prospective client; prospective employee|prospect(n)|
+publication|The [publication] of the book was delayed.|date of publication|publish(v); publisher(n)|
+publicize|We need to [publicize] the event more widely.|publicize an event|publicity(n); public(adj)|
+publish|The results will be [published] next month.|publish a book; publish an article|publication(n); publisher(n)|
+pursue|She decided to [pursue] a career in law.|pursue a career; pursue a goal|pursuit(n)|
+reasonable|The hotel offers rooms at [reasonable] rates.|reasonable price; reasonable request|reasonably(adv)|
+recognize|The company [recognized] her for 20 years of service.|be recognized for; widely recognized|recognition(n); recognizable(adj)|
+recognition|He received [recognition] for his hard work.|in recognition of; receive recognition|recognize(v)|
+refreshment|[Refreshments] will be served after the talk.|light refreshments|refresh(v); refreshing(adj)|
+reject|The client [rejected] our proposal.|reject an offer; reject a proposal|rejection(n)|
+relevant|Please include all [relevant] information.|relevant to; relevant experience|relevance(n)|
+reliable|We need a [reliable] supplier.|reliable source; highly reliable|reliability(n); reliably(adv); rely(v)|
+remain|The store will [remain] open during renovations.|remain open; remain the same|remainder(n); remaining(adj)|
+remove|Please [remove] your shoes before entering.|remove from|removal(n)|
+renew|You can [renew] your membership online.|renew a contract; renew a subscription|renewal(n); renewable(adj)|
+reputation|The restaurant has an excellent [reputation].|earn a reputation; reputation for|reputable(adj)|
+restore|The old theater was [restored] to its original condition.|restore power; restore a building|restoration(n)|
+restriction|There are no [restrictions] on the number of guests.|travel restrictions; impose restrictions|restrict(v); restrictive(adj)|
+retain|We want to [retain] our best employees.|retain customers; retain staff|retention(n)|
+reward|The program [rewards] loyal customers.|reward program; reward for|rewarding(adj)|
+routine|The machine is checked as part of [routine] maintenance.|routine maintenance; daily routine|routinely(adv)|
+satisfy|The new product [satisfies] customer needs.|satisfy demand; satisfy requirements|satisfaction(n); satisfactory(adj); satisfied(adj)|
+satisfaction|Customer [satisfaction] is our top priority.|customer satisfaction; job satisfaction|satisfy(v); satisfactory(adj)|
+seek|The company is [seeking] a new marketing director.|seek advice; seek employment|-|
+solution|We offer software [solutions] for small businesses.|find a solution; solution to|solve(v)|
+sponsor|The bank will [sponsor] the music festival.|corporate sponsor; sponsor an event|sponsorship(n)|
+statement|You will receive a monthly bank [statement].|bank statement; official statement|state(v)|
+storage|The boxes are kept in the [storage] room.|storage space; storage facility|store(v)|
+strategy|We need a new marketing [strategy].|marketing strategy; develop a strategy|strategic(adj); strategically(adv)|
+substantial|The company made a [substantial] profit.|substantial increase; substantial amount|substantially(adv)|
+sufficient|We do not have [sufficient] funds.|sufficient time; sufficient funds|sufficiently(adv); insufficient(adj)|
+suggest|The data [suggests] that sales will rise.|suggest that; suggest -ing|suggestion(n)|
+suitable|This room is [suitable] for small meetings.|suitable for; suitable candidate|suit(v); suitably(adv)|
+summary|Please write a brief [summary] of the report.|brief summary; in summary|summarize(v)|
+technician|A [technician] will repair the copier this afternoon.|computer technician; lab technician|technical(adj); technique(n)|
+tenant|The [tenants] complained about the noise.|current tenant; tenant of|-|
+term|Please read the [terms] and conditions carefully.|terms and conditions; in terms of; long-term|-|
+terminate|The contract was [terminated] early.|terminate a contract; terminate an agreement|termination(n)|
+transaction|All [transactions] are recorded electronically.|online transaction; business transaction|transact(v)|
+transportation|Public [transportation] is available near the hotel.|public transportation; transportation costs|transport(v)|
+unable|The manager is [unable] to attend the meeting.|be unable to do|inability(n)|
+utility|Rent includes [utilities] such as water and electricity.|utility bill; utility company|utilize(v)|
+vacancy|We have a [vacancy] for a sales assistant.|job vacancy; no vacancy|vacant(adj); vacate(v)|
+valuable|Thank you for your [valuable] feedback.|valuable information; valuable experience|value(n); valuables(n)|
+verify|Please [verify] your address before ordering.|verify information; verify identity|verification(n)|
+volunteer|[Volunteers] are needed for the charity event.|volunteer to do; volunteer work|voluntary(adj)|
+workshop|She attended a [workshop] on leadership.|attend a workshop; hold a workshop|-|
+workforce|Women make up half of our [workforce].|skilled workforce; reduce the workforce|-|
+achievement|The award recognizes her [achievements] in science.|outstanding achievement; lifetime achievement|achieve(v)|
+admission|[Admission] to the museum is free on Sundays.|admission fee; free admission|admit(v)|
+analysis|The report includes a detailed [analysis] of sales data.|data analysis; market analysis|analyze(v); analyst(n); analytical(adj)|
+analyze|The team will [analyze] the survey results.|analyze data|analysis(n); analyst(n)|
+appliance|The store sells kitchen [appliances].|home appliances; kitchen appliances|-|
+applicable|Please fill in all [applicable] fields.|if applicable; applicable to|apply(v)|
+assure|I [assure] you that the problem will be fixed.|assure A that; rest assured|assurance(n)|
+assembly|The [assembly] of the furniture takes ten minutes.|assembly line; assembly instructions|assemble(v)|
+authority|Only managers have the [authority] to approve refunds.|have the authority to; local authorities|authorize(v); authorization(n)|
+auditorium|The lecture will be held in the main [auditorium].|main auditorium|-|
+automatically|The lights turn off [automatically].|-|automatic(adj); automate(v)|
+bid|Three companies submitted [bids] for the project.|submit a bid; winning bid|bidder(n)|
+broadcast|The game will be [broadcast] live.|live broadcast; broadcast a program|broadcaster(n)|
+claim|Please [claim] your baggage at carousel 3.|baggage claim; file a claim|-|
+compete|Small shops find it hard to [compete] with large chains.|compete with; compete for|competition(n); competitive(adj); competitor(n)|
+comprehensive|We offer [comprehensive] training for new staff.|comprehensive guide; comprehensive insurance|comprehensively(adv)|
+confident|We are [confident] that sales will improve.|be confident that; confident in|confidence(n); confidently(adv)|
+critical|Customer feedback is [critical] to our success.|critical to; critical review|critic(n); criticism(n); critically(adv)|
+critic|The film received praise from [critics].|film critic; food critic|critical(adj); criticize(v)|
+custom|We make [custom] furniture to order.|custom-made; custom design|customize(v); customary(adj)|
+decade|The company has grown steadily over the past [decade].|over the past decade|-|
+destination|Jeju is a popular tourist [destination].|tourist destination; final destination|-|
+dine|Guests can [dine] on the rooftop terrace.|dine out; dine in|dining(n); diner(n)|
+dining|The hotel has several [dining] options.|dining room; fine dining|dine(v); diner(n)|
+domestic|[Domestic] flights depart from Terminal 2.|domestic flight; domestic market|domestically(adv)|
+economic|[Economic] growth slowed last year.|economic growth; economic conditions|economy(n); economist(n)|
+economical|This car is very [economical] to run.|economical choice|economically(adv); economize(v)|
+emphasize|The speaker [emphasized] the importance of teamwork.|emphasize the importance of|emphasis(n)|
+enable|The software [enables] users to work remotely.|enable A to do|-|
+encounter|Please call us if you [encounter] any problems.|encounter a problem; encounter difficulties|-|
+enterprise|The program supports small [enterprises].|small and medium-sized enterprises|enterprising(adj)|
+entry|The contest is open for [entries] until May 1.|entry fee; data entry; contest entry|enter(v); entrance(n)|
+facilitate|The new system will [facilitate] communication.|facilitate communication; facilitate a meeting|facilitator(n); facility(n)|
+familiar|Are you [familiar] with this software?|be familiar with; familiar to|familiarity(n); familiarize(v)|
+fill|The position has already been [filled].|fill a position; fill an order; fill out|-|
+flexible|We offer [flexible] working hours.|flexible schedule; flexible hours|flexibility(n)|
+fragile|Please handle with care; the contents are [fragile].|fragile items|fragility(n)|
+gain|The company [gained] a lot of new customers.|gain experience; gain popularity|-|
+goal|Our [goal] is to double sales in five years.|achieve a goal; set a goal|-|
+growth|The company has experienced rapid [growth].|rapid growth; economic growth|grow(v)|
+increasingly|Online shopping is becoming [increasingly] popular.|-|increase(v); increasing(adj)|
+innovative|The company is known for its [innovative] products.|innovative design; innovative approach|innovation(n); innovate(v)|
+input|We welcome your [input] on the new design.|input from; valuable input|-|
+inspire|Her speech [inspired] many young people.|inspire A to do|inspiration(n); inspiring(adj)|
+instead|We took the train [instead] of driving.|instead of|-|
+intern|The firm hires several [interns] every summer.|summer intern|internship(n)|
+internship|She completed an [internship] at a law firm.|paid internship; internship program|intern(n)|
+involve|The job [involves] a lot of travel.|involve -ing; be involved in|involvement(n); involved(adj)|
+journalist|The [journalist] interviewed the mayor.|-|journal(n); journalism(n)|
+lack|The project failed due to a [lack] of funding.|lack of; lack experience|lacking(adj)|
+latest|Our [latest] model is now available.|latest model; latest news|-|
+leading|We are a [leading] manufacturer of solar panels.|leading company; leading provider|lead(v); leader(n)|
+license|You need a [license] to operate this machine.|driver's license; business license|licensed(adj)|
+loan|The bank approved the [loan].|apply for a loan; take out a loan|-|
+loyal|We offer discounts to [loyal] customers.|loyal customer|loyalty(n)|
+measure|The city introduced new safety [measures].|take measures; safety measures|measurement(n)|
+membership|[Membership] includes free parking.|membership fee; renew a membership|member(n)|
+minutes|Mr. Park will take the [minutes] of the meeting.|take minutes; meeting minutes|-|
+mission|Our [mission] is to provide affordable health care.|mission statement|-|
+newsletter|Sign up for our monthly [newsletter].|monthly newsletter; company newsletter|-|
+occupy|The firm [occupies] the top three floors.|be occupied; occupy a space|occupancy(n); occupant(n)|
+occasion|The restaurant is perfect for special [occasions].|special occasion; on occasion|occasional(adj); occasionally(adv)|
+offering|The shop has expanded its [offerings] of organic foods.|product offerings|offer(v)|
+on-site|The hotel has an [on-site] restaurant.|on-site parking; on-site training|-|
+ongoing|[Ongoing] construction may cause delays.|ongoing project; ongoing support|-|
+opening|There are several [openings] in the sales department.|job opening; grand opening|open(v)|
+outlet|The company has 50 retail [outlets].|retail outlet; electrical outlet|-|
+patient|The clinic sees 100 [patients] a day.|-|patience(n); patiently(adv)|
+pharmacy|You can pick up your medicine at the [pharmacy].|-|pharmacist(n); pharmaceutical(adj)|
+photocopy|Please make ten [photocopies] of this handout.|make a photocopy|photocopier(n)|
+plant|The company will build a new manufacturing [plant].|manufacturing plant; power plant|-|
+practice|It is standard [practice] to check references.|common practice; business practice|practical(adj); practitioner(n)|
+predict|Experts [predict] that prices will rise.|predict that; difficult to predict|prediction(n); predictable(adj)|
+press|The CEO answered questions from the [press].|press conference; the press|-|
+press release|The company issued a [press release] about the merger.|issue a press release|-|
+prize|The winner will receive a cash [prize].|win a prize; first prize|-|
+progress|The project is making good [progress].|make progress; in progress|progressive(adj)|
+proof|Please bring [proof] of purchase.|proof of purchase; proof of identity|prove(v)|
+punctual|Please be [punctual] for the meeting.|-|punctuality(n); punctually(adv)|
+quote|The supplier sent us a price [quote].|price quote; get a quote|quotation(n)|
+rate|The hotel offers special [rates] for groups.|interest rate; at a rate of; group rate|rating(n)|
+reach|You can [reach] me at my office number.|reach an agreement; reach a goal|reachable(adj)|
+recipient|The [recipient] of the award will be announced tomorrow.|award recipient|receive(v)|
+reduced|Tickets are available at [reduced] prices.|reduced price; reduced rate|reduce(v); reduction(n)|
+reflect|The price [reflects] the high quality of the product.|reflect changes; reflect on|reflection(n)|
+remodel|We are [remodeling] the kitchen.|remodel a store|remodeling(n)|
+resolve|The technician [resolved] the issue quickly.|resolve a problem; resolve a dispute|resolution(n)|
+safety|[Safety] is our top concern.|safety regulations; safety inspection|safe(adj); safely(adv)|
+sample|Free [samples] will be handed out at the store.|free sample; product sample|-|
+seminar|The [seminar] covers investment strategies.|attend a seminar|-|
+share|Please [share] your ideas with the team.|share information; market share|shareholder(n)|
+shift|He works the night [shift] at the hospital.|night shift; work a shift|-|
+showcase|The fair will [showcase] new technology.|showcase products|-|
+skill|The job requires strong communication [skills].|communication skills; technical skills|skilled(adj); skillful(adj)|
+spacious|The apartment has a [spacious] living room.|spacious room|space(n)|
+specialize|The firm [specializes] in tax law.|specialize in|specialist(n); specialized(adj); specialty(n)|
+stock|The item is currently out of [stock].|in stock; out of stock; stock price|-|
+stop by|Please [stop by] my office this afternoon.|stop by the office|-|
+suggestion|Do you have any [suggestions] for improvement?|make a suggestion; suggestion box|suggest(v)|
+supervise|Ms. Kang [supervises] the night staff.|supervise employees|supervisor(n); supervision(n)|
+take place|The ceremony will [take place] on Friday.|-|-|
+tax|The price does not include [tax].|sales tax; tax return|taxation(n); taxable(adj)|
+technical|Please contact [technical] support.|technical support; technical problem|technician(n); technically(adv); technique(n)|
+trainee|Each [trainee] is assigned a mentor.|management trainee|train(v); trainer(n); training(n)|
+training|All new employees must complete [training].|training session; on-the-job training|train(v); trainee(n); trainer(n)|
+trial|You can try the software free during the [trial] period.|free trial; trial period|try(v)|
+unfortunately|[Unfortunately], the item is no longer available.|-|unfortunate(adj)|
+upgrade|We [upgraded] our computer systems.|upgrade software; free upgrade|-|
+vehicle|Please do not leave your [vehicle] unattended.|delivery vehicle; electric vehicle|-|
+visitor|All [visitors] must sign in at the front desk.|visitor pass; visitor center|visit(v)|

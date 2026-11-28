@@ -1,0 +1,19 @@
+word|example|collocation|derivatives|meaning_fix
+run|Ms. Han [runs] a small catering business.|run a business; run out of; run late|runner(n)|
+check|Payment can be made by cash or [check].|pay by check; check in; check out|checkup(n)|
+cover|Can you [cover] my shift on Friday?|cover a shift; cover the cost; cover a story|coverage(n)|
+return|Please [return] the form by Monday.|return a call; return policy; in return|returnable(adj)|
+matter|We will discuss the [matter] at the next meeting.|as a matter of fact; no matter what|-|
+party|Both [parties] signed the contract.|both parties; third party|-|
+line|The company launched a new [line] of shoes.|product line; hold the line; production line|-|
+last|The meeting [lasted] three hours.|last for|lasting(adj)|
+close|The store is [close] to the station.|close to; close a deal; closely monitor|closely(adv); closure(n)|
+move|The company will [move] to a new office.|move to; move forward|movement(n)|
+carry|The store [carries] a wide range of products.|carry a product; carry out|carrier(n)|
+stand|The booth [stands] near the entrance.|stand for; information stand|-|
+sign|Please [sign] the contract on page 3.|sign a contract; sign up for|signature(n)|
+file|Please [file] the documents by date.|file a complaint; file a report; on file|filing(n)|
+skip|Do not [skip] the safety training.|skip a meeting|-|
+turn|It is your [turn] to give the presentation.|turn in; turn out; turn down|turnout(n); turnover(n)|
+drive|The new campaign is [driving] sales.|fund-raising drive; drive sales|driver(n)|
+draw|The concert [drew] a large crowd.|draw a crowd; draw attention|drawing(n)|
