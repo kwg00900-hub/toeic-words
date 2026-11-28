@@ -229,5 +229,11 @@ html[data-nav=next]::view-transition-new(root){animation-name:glide-in;animation
 @keyframes fade-in-bg{from{background:transparent}}
 .sheet{animation:up .34s cubic-bezier(.2,.9,.3,1.1)}
 .fresh .word{animation:rise .3s cubic-bezier(.2,.8,.2,1)}
+/* 스와이프 뒤 들어오는 화면 */
+.screen.enter-under{animation:in-left .3s cubic-bezier(.2,.8,.2,1)}
+.body.enter-from-right{animation:from-right .5s cubic-bezier(.2,1.25,.35,1)}
+.body.enter-from-left{animation:from-left .5s cubic-bezier(.2,1.25,.35,1)}
+@keyframes from-right{from{transform:translateX(70%);opacity:.3}}
+@keyframes from-left{from{transform:translateX(-70%);opacity:.3}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:0s!important}}
 @media (prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}

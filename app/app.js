@@ -616,6 +616,12 @@ function render() {
   const id = `${name}:${sub}`;
   const prev = lastScreen;
   lastScreen = { name, id };
+  if (gestureEnter) { // a swipe already moved the old screen away; just bring the new one in from the matching side
+    draw(true);
+    $app.querySelector(gestureEnter.sel)?.classList.add(gestureEnter.cls);
+    gestureEnter = null;
+    return;
+  }
   if (!prev || prev.id === id || reduceMotion.matches) return draw(prev?.id !== id);
   const d0 = DEPTH[prev.name] ?? 1, d1 = DEPTH[name] ?? 1;
   const nav = prev.name === name ? "next" : d0 === 0 && d1 === 0 ? "tab" : d1 > d0 ? "push" : "back";
@@ -627,6 +633,64 @@ function render() {
   document.documentElement.dataset.nav = nav;
   document.startViewTransition(() => draw(true));
 }
+
+// ── swipe gestures: drag from the left edge to go back; drag sideways on a tab to move between tabs ──
+const TABS = ["home", "book", "stats"];
+let g = null, gestureEnter = null;
+$app.addEventListener("touchstart", (e) => {
+  g = null;
+  if (lesson || diag || !st.onboarded || e.touches.length > 1 || document.querySelector(".sheet")) return;
+  const t = e.touches[0];
+  const back = $app.querySelector('.navbar [aria-label="뒤로"]');
+  const tab = TABS.indexOf(ui.view);
+  const mode = back && t.clientX < 32 ? "back" : tab >= 0 ? "tab" : null;
+  if (!mode) return;
+  const el = mode === "back" ? $app.querySelector(".screen") : $app.querySelector(".screen > .body");
+  g = { mode, back, tab, el, x0: t.clientX, y0: t.clientY, axis: mode === "back" ? "x" : null, dx: 0, lx: t.clientX, lt: e.timeStamp, v: 0 };
+}, { passive: true });
+$app.addEventListener("touchmove", (e) => {
+  if (!g) return;
+  const t = e.touches[0], dx = t.clientX - g.x0, dy = t.clientY - g.y0;
+  if (!g.axis) {
+    if (Math.hypot(dx, dy) < 10) return;
+    g.axis = Math.abs(dx) > Math.abs(dy) * 1.2 ? "x" : "y";
+  }
+  if (g.axis === "y") return void (g = null);
+  e.preventDefault();
+  const edge = g.mode === "back" ? dx < 0 : (dx > 0 && g.tab === 0) || (dx < 0 && g.tab === TABS.length - 1);
+  g.dx = g.mode === "back" ? Math.max(0, dx) : edge ? dx * 0.25 : dx; // rubber band where there is nowhere to go
+  g.blocked = edge;
+  if (e.timeStamp > g.lt) { g.v = (t.clientX - g.lx) / (e.timeStamp - g.lt); g.lx = t.clientX; g.lt = e.timeStamp; }
+  g.el.style.transition = "none";
+  g.el.style.transform = `translateX(${g.dx}px)`;
+  if (g.mode === "back") g.el.style.boxShadow = "-12px 0 32px rgba(0,0,0,.18)";
+}, { passive: false });
+const endSwipe = () => {
+  if (!g || g.axis !== "x") return void (g = null);
+  const { el, dx, v, mode } = g, w = innerWidth;
+  const go = !g.blocked && (Math.abs(dx) > w * 0.3 || (Math.abs(v) > 0.4 && Math.sign(v) === Math.sign(dx))) && dx !== 0;
+  const done = g;
+  g = null;
+  if (!go) { // spring back
+    el.style.transition = "transform .45s cubic-bezier(.2,1.5,.4,1)";
+    el.style.transform = "";
+    el.addEventListener("transitionend", () => { el.style.boxShadow = ""; }, { once: true });
+    return;
+  }
+  el.style.transition = "transform .18s cubic-bezier(.3,0,.6,1)";
+  el.style.transform = `translateX(${Math.sign(dx) * w}px)`;
+  setTimeout(() => {
+    if (mode === "back") {
+      gestureEnter = { sel: ".screen", cls: "enter-under" };
+      done.back.click();
+    } else {
+      gestureEnter = { sel: ".screen > .body", cls: dx < 0 ? "enter-from-right" : "enter-from-left" };
+      act[TABS[done.tab + (dx < 0 ? 1 : -1)]]();
+    }
+  }, 170);
+};
+$app.addEventListener("touchend", endSwipe);
+$app.addEventListener("touchcancel", endSwipe);
 
 function countUp(el) {
   const end = +el.dataset.count, t0 = performance.now();
