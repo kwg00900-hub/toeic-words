@@ -325,7 +325,64 @@ function renderBook() {
     }
     return `<div class="row"><div class="main"><p>${E.TIER_LABEL[t]}</p><p>${p.total}개 · ${TIER_SUB[t]} · ${p.done}개 익힘</p><div class="mini-bar"><i style="width:${pct}%"></i></div></div><span class="state doing">${icon("dot")}${pct}%</span></div>`;
   }).join("");
-  $app.innerHTML = `<div class="screen"><div class="body"><div class="top" style="padding-top:20px"><p class="title t3">단어장</p></div>${rows}</div>${tabbar("book")}</div>`;
+  $app.innerHTML = `<div class="screen"><div class="body"><div class="top" style="padding-top:20px"><p class="title t3">단어장</p></div>${rows}
+    <p class="section-label" style="margin-top:32px">학습 기록 백업</p>
+    <button class="row" data-act="exportData"><div class="main"><p>기록 내보내기</p><p>파일로 저장해 두면 앱을 지우거나 폰을 바꿔도 되살릴 수 있어요</p></div></button>
+    <button class="row" data-act="importData"><div class="main"><p>기록 불러오기</p><p>내보낸 파일로 지금 기록을 바꿔요</p></div></button>
+    <input type="file" id="importFile" accept="application/json,.json" hidden>
+    </div>${tabbar("book")}</div>`;
+}
+
+// ── backup ──
+async function exportData() {
+  const name = `toeic-words-${E.dayKey(Date.now())}.json`;
+  const blob = new Blob([JSON.stringify(st)], { type: "application/json" });
+  const file = new File([blob], name, { type: "application/json" });
+  if (navigator.canShare?.({ files: [file] })) { // iOS: share sheet → "파일에 저장"
+    try {
+      await navigator.share({ files: [file], title: name });
+      return toast("기록을 내보냈어요");
+    } catch (e) {
+      if (e.name === "AbortError") return;
+    }
+  }
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = name;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  toast("기록 파일을 저장했어요");
+}
+
+/** imported file is untrusted: accept only a well-formed state for this word list */
+function parseBackup(text) {
+  let x;
+  try { x = JSON.parse(text); } catch { return null; }
+  if (!x || typeof x !== "object" || !x.cards || typeof x.cards !== "object" || Array.isArray(x.cards)) return null;
+  const okCard = ([id, c]) => /^\d+$/.test(id) && +id >= 1 && +id <= words.length
+    && ["s", "d", "due", "last", "reps", "lapses"].every((k) => Number.isFinite(c?.[k]));
+  if (!Object.entries(x.cards).every(okCard)) return null;
+  const fresh = E.freshState();
+  return {
+    ...fresh,
+    cards: x.cards,
+    onboarded: true,
+    unlocked: Array.isArray(x.unlocked) ? x.unlocked.filter((t) => ["A", "B", "C"].includes(t)) : [],
+    daily: Array.isArray(x.daily?.newIds) && x.daily.newIds.every(Number.isInteger) && typeof x.daily.date === "string" ? x.daily : fresh.daily,
+    streak: typeof x.streak?.last === "string" && Number.isInteger(x.streak?.count) ? x.streak : fresh.streak,
+  };
+}
+
+async function importData(file) {
+  const next = parseBackup(await file.text());
+  if (!next) return toast("이 파일은 토익 단어 기록이 아니에요");
+  const now = Object.keys(st.cards).length, n = Object.keys(next.cards).length;
+  if (!confirm(`지금 기록(단어 ${now}개)을 파일의 기록(단어 ${n}개)으로 바꿀까요?`)) return;
+  localStorage.setItem(`${KEY}-before-import-${Date.now()}`, JSON.stringify(st)); // keep the replaced record
+  st = next;
+  save();
+  render();
+  toast(`단어 ${n}개의 기록을 불러왔어요`);
 }
 
 // ── actions ──
@@ -364,7 +421,13 @@ const act = {
   hint: () => { lesson.cur.hintsShown++; lesson.cur.hinted = true; render(); },
   play: () => speak(lesson.cur.audio),
   slow: () => { lesson.cur.hinted = true; speak(lesson.cur.audio, 0.7); },
+  exportData,
+  importData: () => document.getElementById("importFile").click(),
 };
+
+$app.addEventListener("change", (e) => {
+  if (e.target.id === "importFile" && e.target.files[0]) importData(e.target.files[0]);
+});
 
 $app.addEventListener("click", (e) => {
   const b = e.target.closest("[data-act]");
@@ -404,4 +467,5 @@ async function init() {
   E.rollDay(st, Date.now());
   render();
 }
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {}); // offline is a bonus; app works without it
 init();
