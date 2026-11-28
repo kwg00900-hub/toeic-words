@@ -11,10 +11,27 @@
   --t1:30px/40px var(--font);--t2:26px/35px var(--font);--t3:22px/31px var(--font);--t4:20px/29px var(--font);
   --t5:17px/25.5px var(--font);--t6:15px/22.5px var(--font);--t7:13px/19.5px var(--font);--st12:12px/18px var(--font);
   --safe-b:env(safe-area-inset-bottom,0px);
+  --bg:#ffffff;--surface:#ffffff;--toast-bg:#333d4b;
+  color-scheme:light dark;
+}
+/* 다크 모드: 시스템 설정을 따름. 회색 단계를 뒤집고, 옅은 색 배경은 반투명으로 바꿈 */
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#17171c;--surface:#202027;--toast-bg:#3c3c47;
+    --grey50:#202027;--grey100:#2c2c35;--grey200:#3c3c47;--grey300:#4d4d59;--grey400:#62626d;
+    --grey500:#7e7e87;--grey600:#9e9ea4;--grey700:#c3c3c6;--grey800:#e4e4e5;--grey900:#ffffff;
+    --blue50:rgba(49,130,246,.18);--blue100:rgba(49,130,246,.32);--blue600:#4593fc;--blue700:#64a8ff;
+    --red50:rgba(240,68,82,.16);--red600:#f66570;
+    --green50:rgba(3,178,108,.16);--green600:#15c47e;
+    --orange50:rgba(254,152,0,.14);
+    --greyOpacity100:rgba(255,255,255,.08);
+  }
+  .sheet{box-shadow:0 -8px 24px rgba(0,0,0,.4)}
+  #island{box-shadow:0 0 0 1px rgba(255,255,255,.08)}
 }
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 html,body{height:100%}
-body{font-family:var(--font);background:#fff;color:var(--grey900);-webkit-font-smoothing:antialiased;overscroll-behavior:none}
+body{font-family:var(--font);background:var(--bg);color:var(--grey900);-webkit-font-smoothing:antialiased;overscroll-behavior:none}
 button{font-family:var(--font);color:inherit;cursor:pointer}
 #app{max-width:430px;margin:0 auto;height:100dvh;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px)}
 .screen{flex:1;display:flex;flex-direction:column;min-height:0}
@@ -54,7 +71,7 @@ button{font-family:var(--font);color:inherit;cursor:pointer}
 .prompt{font:500 var(--t6);color:var(--grey600);margin:24px 0 8px}
 .pos{font:500 var(--t6);color:var(--grey500);margin-top:4px}
 .options{display:flex;flex-direction:column;gap:10px;margin-top:28px}
-.opt{display:flex;align-items:center;gap:10px;min-height:56px;padding:12px 16px;border:1.5px solid var(--grey200);border-radius:14px;font:500 var(--t5);background:#fff;text-align:left;width:100%}
+.opt{display:flex;align-items:center;gap:10px;min-height:56px;padding:12px 16px;border:1.5px solid var(--grey200);border-radius:14px;font:500 var(--t5);background:var(--bg);text-align:left;width:100%}
 .opt:active:not([disabled]){background:var(--grey50)}
 .opt.wrong{border-color:var(--red500);background:var(--red50);color:var(--red600);font-weight:600}
 .opt.right{border-color:var(--green500);background:var(--green50);color:var(--green600);font-weight:600}
@@ -83,12 +100,12 @@ button{font-family:var(--font);color:inherit;cursor:pointer}
 .stat div{flex:1;background:var(--grey50);border-radius:16px;padding:16px}
 .stat p:first-child{font:500 var(--t7);color:var(--grey600)}
 .stat p+p{font:700 var(--t4);margin-top:4px}
-.tabbar{display:flex;flex:none;border-top:1px solid var(--grey100);padding-bottom:var(--safe-b);background:#fff}
+.tabbar{display:flex;flex:none;border-top:1px solid var(--grey100);padding-bottom:var(--safe-b);background:var(--bg)}
 .tabbar button{flex:1;height:52px;border:0;background:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font:500 11px/16px var(--font);color:var(--grey400)}
 .tabbar button.on{color:var(--grey900)}
 .tabbar svg{width:22px;height:22px}
 .sheet-wrap{position:fixed;inset:0;display:flex;align-items:flex-end;justify-content:center;pointer-events:none}
-.sheet{pointer-events:auto;width:100%;max-width:430px;background:#fff;border-radius:28px 28px 0 0;padding:28px 20px calc(16px + var(--safe-b));box-shadow:0 -8px 24px rgba(0,12,30,.08);animation:up .22s ease-out}
+.sheet{pointer-events:auto;width:100%;max-width:430px;background:var(--surface);border-radius:28px 28px 0 0;padding:28px 20px calc(16px + var(--safe-b));box-shadow:0 -8px 24px rgba(0,12,30,.08);animation:up .22s ease-out}
 @keyframes up{from{transform:translateY(40px);opacity:0}}
 .fb-head{display:flex;align-items:center;gap:10px;font:700 var(--t4)}
 .fb-head svg{width:28px;height:28px;flex:none;color:var(--red500)}
@@ -114,10 +131,10 @@ button{font-family:var(--font);color:inherit;cursor:pointer}
 #island svg{width:28px;height:28px;flex:none}
 #island .txt{flex:1;min-width:0;display:flex;align-items:baseline;gap:8px;overflow:hidden}
 #island .txt b{font:700 var(--t6)}
-#island .txt span{font:500 var(--t7);color:var(--grey400);overflow:hidden;text-overflow:ellipsis}
+#island .txt span{font:500 var(--t7);color:#b0b8c1;overflow:hidden;text-overflow:ellipsis}
 #island .streak{font:700 var(--t6);color:var(--orange500);padding-right:8px}
 @media (prefers-reduced-motion:reduce){#island,#island > *{transition:opacity .15s}.sheet{animation:none}}
 
-#toast{position:fixed;z-index:40;left:50%;bottom:calc(76px + var(--safe-b));transform:translate(-50%,8px);width:calc(100% - 32px);max-width:398px;background:var(--grey800);color:#fff;border-radius:14px;padding:14px 16px;font:500 var(--t6);display:flex;gap:10px;align-items:center;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
+#toast{position:fixed;z-index:40;left:50%;bottom:calc(76px + var(--safe-b));transform:translate(-50%,8px);width:calc(100% - 32px);max-width:398px;background:var(--toast-bg);color:#fff;border-radius:14px;padding:14px 16px;font:500 var(--t6);display:flex;gap:10px;align-items:center;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
 #toast.show{opacity:1;transform:translate(-50%,0)}
-#toast svg{width:20px;height:20px;flex:none;color:var(--grey400)}
+#toast svg{width:20px;height:20px;flex:none;color:#b0b8c1}
