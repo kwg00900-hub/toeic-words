@@ -625,13 +625,21 @@ function render() {
   if (!prev || prev.id === id || reduceMotion.matches) return draw(prev?.id !== id);
   const d0 = DEPTH[prev.name] ?? 1, d1 = DEPTH[name] ?? 1;
   const nav = prev.name === name ? "next" : d0 === 0 && d1 === 0 ? "tab" : d1 > d0 ? "push" : "back";
-  if (nav === "tab" || !document.startViewTransition) {
-    draw(true);
-    $app.querySelector(".screen")?.classList.add(`enter-${nav}`);
-    return;
-  }
-  document.documentElement.dataset.nav = nav;
-  document.startViewTransition(() => draw(true));
+  // iOS Safari misplaces View Transition snapshots (screen lands off by the safe area, then jumps), so slide real DOM instead
+  const old = nav === "tab" ? null : $app.querySelector(".screen");
+  const ghost = old?.cloneNode(true), top = old?.offsetTop, scroll = old?.querySelector(".body")?.scrollTop;
+  draw(true);
+  $app.querySelector(".screen")?.classList.add(`enter-${nav}`);
+  if (!ghost) return;
+  ghost.classList.add("ghost", `leave-${nav}`);
+  ghost.classList.remove("fresh", "enter-push", "enter-back", "enter-next", "enter-tab");
+  ghost.setAttribute("aria-hidden", "true");
+  ghost.inert = true;
+  ghost.style.top = `${top}px`;
+  $app.append(ghost); // after the live screen so $app.querySelector(".screen") keeps finding the real one
+  const b = ghost.querySelector(".body");
+  if (b) b.scrollTop = scroll;
+  ghost.addEventListener("animationend", (e) => e.target === ghost && ghost.remove());
 }
 
 // ── swipe gestures: drag from the left edge to go back; drag sideways on a tab to move between tabs ──

@@ -185,28 +185,22 @@ button.row:active{background:var(--greyOpacity100);box-shadow:0 0 0 8px var(--gr
 @keyframes pop{0%{transform:scale(.96)}60%{transform:scale(1.03)}100%{transform:scale(1)}}
 @keyframes shake{0%,100%{transform:none}20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
 
-/* ── 화면 전환 ── */
-#island{view-transition-name:island}
-#toast{view-transition-name:toast}
-.tabbar{view-transition-name:tabbar}
-::view-transition-group(root){animation-duration:.34s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
-::view-transition-old(root),::view-transition-new(root){animation-duration:.34s;animation-timing-function:cubic-bezier(.2,.8,.2,1);mix-blend-mode:normal}
-html[data-nav=push]::view-transition-old(root){animation-name:out-left}
-html[data-nav=push]::view-transition-new(root){animation-name:in-right;box-shadow:-8px 0 24px rgba(0,0,0,.12)}
-html[data-nav=back]::view-transition-old(root){animation-name:out-right;z-index:1;box-shadow:-8px 0 24px rgba(0,0,0,.12)}
-html[data-nav=back]::view-transition-new(root){animation-name:in-left}
-html[data-nav=next]::view-transition-old(root){animation-name:glide-out;animation-duration:.22s}
-html[data-nav=next]::view-transition-new(root){animation-name:glide-in;animation-duration:.3s}
+/* ── 화면 전환: 새 화면이 진짜 DOM으로 들어오고, 이전 화면 복제본(.ghost)이 빠져나감 ── */
+#app{position:relative;overflow:hidden}
+.screen{position:relative;z-index:1;background:var(--bg)}
+.screen.ghost{position:absolute;left:0;right:0;bottom:0;pointer-events:none}
+.screen.enter-push{animation:in-right .34s cubic-bezier(.2,.8,.2,1);box-shadow:-8px 0 24px rgba(0,0,0,.12)}
+.screen.ghost.leave-push{z-index:0;animation:out-left .34s cubic-bezier(.2,.8,.2,1) forwards}
+.screen.enter-back{z-index:0;animation:in-left .34s cubic-bezier(.2,.8,.2,1)}
+.screen.ghost.leave-back{z-index:2;animation:out-right .34s cubic-bezier(.2,.8,.2,1) forwards;box-shadow:-8px 0 24px rgba(0,0,0,.12)}
+.screen.enter-next{animation:glide-in .3s cubic-bezier(.2,.8,.2,1)}
+.screen.ghost.leave-next{z-index:0;animation:glide-out .22s cubic-bezier(.2,.8,.2,1) forwards}
 @keyframes in-right{from{transform:translateX(100%)}}
 @keyframes out-left{to{transform:translateX(-28%);opacity:.5}}
 @keyframes out-right{to{transform:translateX(100%)}}
 @keyframes in-left{from{transform:translateX(-28%);opacity:.5}}
 @keyframes glide-in{from{transform:translateX(48px);opacity:0}}
 @keyframes glide-out{to{transform:translateX(-48px);opacity:0}}
-/* View Transitions가 없는 iOS(17 이하)용 */
-.screen.enter-push,.screen.enter-next{animation:glide-in .3s cubic-bezier(.2,.8,.2,1)}
-.screen.enter-back{animation:in-left-soft .3s cubic-bezier(.2,.8,.2,1)}
-@keyframes in-left-soft{from{transform:translateX(-48px);opacity:0}}
 /* 탭 전환: 내용이 차례로 떠오름 */
 .screen.enter-tab .body > *{animation:rise .45s cubic-bezier(.2,.8,.2,1) both}
 .screen.enter-tab .body > :nth-child(2){animation-delay:.04s}
@@ -231,9 +225,8 @@ html[data-nav=next]::view-transition-new(root){animation-name:glide-in;animation
 .fresh .word{animation:rise .3s cubic-bezier(.2,.8,.2,1)}
 /* 스와이프 뒤 들어오는 화면 */
 .screen.enter-under{animation:in-left .3s cubic-bezier(.2,.8,.2,1)}
-.body.enter-from-right{animation:from-right .5s cubic-bezier(.2,1.25,.35,1)}
-.body.enter-from-left{animation:from-left .5s cubic-bezier(.2,1.25,.35,1)}
+.body.enter-from-right{animation:from-right .4s cubic-bezier(.2,.8,.2,1)}
+.body.enter-from-left{animation:from-left .4s cubic-bezier(.2,.8,.2,1)}
 @keyframes from-right{from{transform:translateX(70%);opacity:.3}}
 @keyframes from-left{from{transform:translateX(-70%);opacity:.3}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:0s!important}}
-@media (prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
